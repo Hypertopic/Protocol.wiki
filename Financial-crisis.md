@@ -1,4 +1,3 @@
-[[financial_crisis_2.png]]
 
 In 2010, the platform for qualitative research [[KWALON|http://www.kwalon.nl/]] proposed an experiment to selected Qualitative Data Analysis [QDA] software designers. Participants were asked to analyse a dataset, gathered by organizers. The dataset was composed of on-line documents, press articles and websites (discussion forums) on the 2008 financial crisis. 
 
@@ -9,3 +8,6 @@ The analysis is available on-line : connect to [[Cassandre/Porphyry 2008 Financi
 ## Reference
 
 Christophe Lejeune (2011), [[From Normal Business to Financial Crisis... and Back Again. An Illustration of the Benefits of Cassandre for Qualitative Analysis|http://nbn-resolving.de/urn:nbn:de:0114-fqs1101247]], ''Forum Qualitative Sozialforschung / Forum: Qualitative Social Research'', Vol 12, No 1.
+
+[[financial_crisis_2.png|frame|width=640px]]
+
