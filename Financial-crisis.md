@@ -1,4 +1,4 @@
-[[File:Porphyry crisis2.png|frame]]
+[[File:Porphyry crisis2.png]]
 
 In 2010, the platform for qualitative research [[KWALON|http://www.kwalon.nl/]] proposed an experiment to selected Qualitative Data Analysis [QDA] software designers. Participants were asked to analyse a dataset, gathered by organizers. The dataset was composed of on-line documents, press articles and websites (discussion forums) on the 2008 financial crisis. 
 
