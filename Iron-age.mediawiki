@@ -1,6 +1,6 @@
 This case study is about the use by art historians (Pr. Jean-Marc Luce and his Master students, CRATA Laboratory, University of Toulouse II, France) of our collaborative picture analysis software suite.
 
-## Document
+== Document==
 
 [[porphyry_ironage_items.png|Fig. 1 – Vases photographs named after their storage location and inventory identifier|width=640px]]
 
