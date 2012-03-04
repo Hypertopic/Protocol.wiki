@@ -5,4 +5,4 @@ The [[Spiral|http://www.spiral.ulg.ac.be/]] team is specialised in the study and
 
 Christophe Lejeune, 2008, ''Accompanying Interpretation. Register's Contribution to Qualitative Analysis Software'' (in French), [[Swiss Journal of Sociology|http://www.sociojournal.ch/index.php?page=2008_3/abstract8&lang=en]] ([[Open Access|http://hdl.handle.net/2268/6123]]).
 
-[[spiral_1.png|frame|width=640px]]
+[[spiral_2.png|frame|width=640px]]
