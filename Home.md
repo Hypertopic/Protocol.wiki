@@ -1,5 +1,6 @@
 Case studies :
 
-* [[Risks perception]]
 * [[Civil society]]
+* [[Financial crisis]]
 * [[Iron age]]
+* [[Risks perception]]
