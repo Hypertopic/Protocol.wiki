@@ -8,4 +8,4 @@ The analysis is available on-line : connect to [[Cassandre/Porphyry 2008 Financi
 
 ## Reference
 
-Christophe Lejeune (2011), [[From Normal Business to Financial Crisis... and Back Again. An Illustration of the Benefits of Cassandre for Qualitative Analysis|http://nbn-resolving.de/urn:nbn:de:0114-fqs1101247], ''Forum Qualitative Sozialforschung / Forum: Qualitative Social Research'', Vol 12, No 1.
+Christophe Lejeune (2011), [[From Normal Business to Financial Crisis... and Back Again. An Illustration of the Benefits of Cassandre for Qualitative Analysis|http://nbn-resolving.de/urn:nbn:de:0114-fqs1101247]], ''Forum Qualitative Sozialforschung / Forum: Qualitative Social Research'', Vol 12, No 1.
