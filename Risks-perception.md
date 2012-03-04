@@ -1,4 +1,4 @@
-[[Cassandre_wok-magnetic-risk_1.png|frame]]
+[[spiral_1.png]]
 
 The [[Spiral|http://www.spiral.ulg.ac.be/]] team is specialised in the study and management of risk. In a recent study, they gathered elements from focus groups from neighbourhood committees involved prevention of electromagnetic field-related risk. These focus groups are analysed with Porphyry on Cassandre.
 
