@@ -6,6 +6,7 @@ The [[Porphyry]] software allows browsing simultaneously two viewpoints modellin
 
 ## Learn more
 
-* Illustration of 'Humanities 2.0' :
+Illustration of 'Humanities 2.0' :
+
 * Short paper (talk) : [[Humanities 2.0: Fostering inter-subjectivity|http://publi.tech-cico.fr/paper_details.php?paperid=82]] 
 * Extended paper : [[Humanities 2.0 : Document, interpretation and intersubjectivity in the digital age|http://hdl.handle.net/2268/22464]]
