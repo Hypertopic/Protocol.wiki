@@ -2,6 +2,9 @@ Andrea Iacovella led a semiotic analysis of the excavation reports of Megara Hyb
 
 This analysis has been partially redone with Porphyry.
 
+![](porphyry_megara_enfant.png)
+![](porphyry_megara_sepulturefemme.png)
+
 Learn more
 ----------
 
