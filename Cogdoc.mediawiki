@@ -4,21 +4,25 @@ students from French speaking universities related to an international
 and interdisciplinary research group. A prototype was made at
 Troyes University of Technology with Agorae, a web space for topic map cooperative building, and Argos, a web service implementing our protocol for community-driven organizations of knowledge. In according with the Socio-semantic Web approach, the prototype provided a space for documents, interpretation and intersubjectivity. 
 
-[[agorae_cogdoc_item.png|width=640px|Fig.1 – A course lecture with its attributes and resources - Agorae screenshot]]
-[[agorae_cogdoc_browsing.png|width=640px|Fig.2 – Primary classification scheme : university, major, learning unit, course lecture]]
-[[agorae_cogdoc_tagging.png|width=640px|Fig.3 – Describing a course lecture with existing or new tags - Agorae screenshot]]
-[[agorae_cogdoc_taglist.png|width=640px|Fig.4 – Browsing one's tags - Agorae screenshot]]
-[[agorae_cogdoc_anonymous_teacher.png|width=640px|Fig.5 – Accessing teachers' tags - Agorae screenshot]]
-
 === Document ===
 
 Two teachers have documented forty course lectures (see Fig. 1) with their corresponding slides (one version to be displayed, one to be annotated), exercises (if any), and description (title, author, date...).
 
+[[agorae_cogdoc_item.png|width=640px|Fig.1 – A course lecture with its attributes and resources - Agorae screenshot]]
+
 Course lectures have been primarily classified according to their universities, majors and learning units. This catalogue made of pre-existing official topics can be browsed from a tab called `universities' (see Fig. 2).
+
+[[agorae_cogdoc_browsing.png|width=640px|Fig.2 – Primary classification scheme : university, major, learning unit, course lecture]]
 
 === Interpretation ===
 
-Once the teacher or student is logged in, any course lecture screen shows a panel for tagging (see Fig. 3). On the top of this panel is a drop-down list of viewpoints, related to this user. Within a selected viewpoint (see Fig. 3a), she is able to reuse tags assigned by someone else (see Fig. 3b) or to input her own tags (see Fig. 3c). Then, tags can be accessed through a personal tab and be used to browse one's personal collection of course lectures  (see Fig. 4). Therefore, contrary to the primary classification scheme, tags are unstructured and uncontrolled terms chosen by the user for her own use. But the more the user reuses the tags on different lectures, the more she reveals intertextual links between them, and the more she organizes her knowledge of the field.
+Once the teacher or student is logged in, any course lecture screen shows a panel for tagging (see Fig. 3). On the top of this panel is a drop-down list of viewpoints, related to this user. Within a selected viewpoint (see Fig. 3a), she is able to reuse tags assigned by someone else (see Fig. 3b) or to input her own tags (see Fig. 3c). 
+
+[[agorae_cogdoc_tagging.png|width=640px|Fig.3 – Describing a course lecture with existing or new tags - Agorae screenshot]]
+
+Then, tags can be accessed through a personal tab and be used to browse one's personal collection of course lectures  (see Fig. 4). Therefore, contrary to the primary classification scheme, tags are unstructured and uncontrolled terms chosen by the user for her own use. But the more the user reuses the tags on different lectures, the more she reveals intertextual links between them, and the more she organizes her knowledge of the field.
+
+[[agorae_cogdoc_taglist.png|width=640px|Fig.4 – Browsing one's tags - Agorae screenshot]]
 
 === Intersubjectivity ===
 
@@ -31,6 +35,8 @@ The resulting emergent description of courses, majors and universities in term o
 - for university staff to validate courses passed by students in other universities, to match job opportunities with majors, or to change the organization of major or courses. 
 
 However, because education cannot be replaced by the `wisdom of crowds', intersubjectivity is also featured in a more asymmetric and personal mode between teachers and students. Whilst the viewpoint of a teacher is public in order to be used as a reference (see Fig. 5), the viewpoint of a student can only be accessed by her teacher, so that the teacher can evaluate and grade what she understood.
+
+[[agorae_cogdoc_anonymous_teacher.png|width=640px|Fig.5 – Accessing teachers' tags - Agorae screenshot]]
 
 == References ==
 
