@@ -2,13 +2,13 @@ This project aims at providing a platform for sharing
 course materials (slides and audio/video records) among teachers and
 students from French speaking universities related to an international
 and interdisciplinary research group. A prototype was made at
-Troyes University of Technology with [[Agorae]], a web space for topic map cooperative building, and [[Argos]], a web service implementing our protocol for community-driven organizations of knowledge. In according with the Socio-semantic Web approach, the prototype provided a space for documents, interpretation and intersubjectivity. 
+Troyes University of Technology with Agorae, a web space for topic map cooperative building, and Argos, a web service implementing our protocol for community-driven organizations of knowledge. In according with the Socio-semantic Web approach, the prototype provided a space for documents, interpretation and intersubjectivity. 
 
-[[agorae_cogdoc_item.png|Fig.1 – A course lecture with its attributes and resources - Agorae screenshot]]
-[[cogdoc_browsing.png|Fig.2 – Primary classification scheme : university, major, learning unit, course lecture]]
-[[cogdoc_tagging.png|Fig.3 – Describing a course lecture with existing or new tags - Agorae screenshot]]
-[[cogdoc_taglist.png|Fig.4 – Browsing one's tags - Agorae screenshot]]
-[[cogdoc_anonymous_teacher.png|Fig.5 – Accessing teachers' tags - Agorae screenshot]]
+[[agorae_cogdoc_item.png|thumb|Fig.1 – A course lecture with its attributes and resources - Agorae screenshot]]
+[[cogdoc_browsing.png|thumb|Fig.2 – Primary classification scheme : university, major, learning unit, course lecture]]
+[[cogdoc_tagging.png|thumb|Fig.3 – Describing a course lecture with existing or new tags - Agorae screenshot]]
+[[cogdoc_taglist.png|thumb|Fig.4 – Browsing one's tags - Agorae screenshot]]
+[[cogdoc_anonymous_teacher.png|thumb|Fig.5 – Accessing teachers' tags - Agorae screenshot]]
 
 === Document ===
 
