@@ -1,5 +1,7 @@
 A part of the "On-line collections of the French school of archaeology in Athens" has been tested on Porphyry.
 
+![](porphyry_cefael.png)
+
 Learn more
 ----------
 
