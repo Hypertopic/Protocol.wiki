@@ -14,8 +14,8 @@ A "Product lifecycle management" system can be seen as a specialized document sy
 
 ![Product data of a car production line](isemantec_instances)
 
-A major problem for the flexibility required by professions specificity and processes reconfigurations is that the types of parts and relations are `hard-wired' in the PLM relational database model, and cannot be changed without information technologists' intervention.
-To solve this, our partner, Cadesis, designed a `metamodel' for PLM, and specializations for different projects or partners (cf. Fig. 2).
+A major problem for the flexibility required by professions specificity and processes reconfigurations is that the types of parts and relations are "hard-wired" in the PLM relational database model, and cannot be changed without information technologists' intervention.
+To solve this, our partner, Cadesis, designed a "metamodel" for PLM, and specializations for different projects or partners (cf. Fig. 2).
 
 ![The primitive generic and specific of the data](isemantec_generic)
 
