@@ -25,7 +25,7 @@ Our laboratory was in charge with allowing users themselves to add emerging data
 Because there is still no standard way to update RDF data, we designed an integration architecture (see Fig. 3) which uses:
 
 * rdf2hypertopic, a web service adapter we developped to convert hypertopic requests into SPARQL requests on-the-fly,
-* a new version of \emph{Agorae} which we developped so that it can integrate data coming from different hypertopic servers.
+* a new version of Agorae which we developped so that it can integrate data coming from different hypertopic servers.
 
 ![Software layers for capitalization and flexibility in product data management](isemantec_data_arch)
 
