@@ -42,9 +42,9 @@ Dans le menu de ''Firefox'', choisissez l''''affichage''' du '''panneau latéral
 * dans LaSuli, les différentes personnes qui ont analysé le texte et les catégories d'analyse utilisées,
 * dans le texte, l'ensemble des fragments sélectionnés.
 
-[[If14 accueil lasuli.png]]
+[[lasuli_IF14_main.png]]
 
-Allez dans l'onglet [[File:Add viewpoint lasuli.png]], puis saisissez le nom de votre future analyse (ex : "Analyse au fil du texte"), puis demandez de la '''créer'''. Votre analyse apparaît alors dans la liste. Cliquez dessus pour l'ouvrir dans un petit onglet.
+Allez dans l'onglet [[lasuli_tab.png]], puis saisissez le nom de votre future analyse (ex : "Analyse au fil du texte"), puis demandez de la '''créer'''. Votre analyse apparaît alors dans la liste. Cliquez dessus pour l'ouvrir dans un petit onglet.
 
 Sélectionnez un fragment de texte intéressant, faites un clic droit sur le fragment, choisissez de '''souligner ceci''' avec une nouvelle catégorie ("..."). En cliquant dans LaSuli sur la couleur d'une catégorie d'analyse, vous pouvez la nommer (ex : Produits, Matières premières, Clients, Ressources, Actions...).
 
@@ -76,15 +76,15 @@ Assurez vous d'avoir une version à jour de Lasuli : '''Outils>Modules compléme
 * Retrouvez votre entretien. Ouvrez la page et le panneau latéral Lasuli.
 * Analysez l'entretien avec la grille d'analyse qui a été créée pour vous. 
 
-Pour accéder à ce point de vue, cliquez sur [[Add viewpoint lasuli.png]]. Vous verrez alors '''Grille d'analyse des SI'''.
+Pour accéder à ce point de vue, cliquez sur [[lasuli_tab.png]]. Vous verrez alors '''Grille d'analyse des SI'''.
 
 SI VOUS NE TROUVEZ PAS CE POINT DE VUE, contactez le responsable de l'UV (aurelien.benel [at] utt.fr) '''en indiquant votre nom d'utilisateur''' de sorte que la grille soit activée pour votre compte.
 
-[[If14 grille defaut.jpg]]
+[[lasuli_IF14_viewpoints.jpg]]
 
 Cliquez sur le point de vue '''Grille d'analyse des SI''' pour charger la grille. Vous pouvez alors commencer votre analyse.
 
-[[If14 catg defaut.jpg]]
+[[lasuli_IF14_categories.jpg]]
 
 Trois catégories ont été définies pour résumer l'ensemble des éléments ayant un impact sur le système d'information :
 * '''Acteur''' : parties de l'organisation, métiers/fonctions, partenaires (fournisseurs, clients, etc.) ;
