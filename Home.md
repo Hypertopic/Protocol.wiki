@@ -28,3 +28,10 @@ Protocol specification
 
 * [v1](http://publications.tech-cico.fr/322e2d467a5b0e1a56fbba3f19000665) (see chapter 3)
 * [v2](https://github.com/Hypertopic/Protocol/blob/master/README.md)
+
+Tutorials 
+---------
+
+* for students in [information systems](IF14) (FRENCH)
+* for students in [sociology](SOCI0103-1) (FRENCH)
+
