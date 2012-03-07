@@ -1,4 +1,5 @@
 Pour analyser des images, vous allez utiliser trois logiciels :
+
 * Steatite, application Web permettant d'archiver et de traiter des images,
 * LaSuli, extension du navigateur permettant l'annotation de pages Web,
 * Porphyry, application permettant de comparer des analyses ou des parties d'analyses.
@@ -16,6 +17,7 @@ La première étape consiste à installer et configurer ''LaSuli''.
 ** Indiquez votre login et votre mot de passe pour le serveur '''<nowiki>http://argos2.hypertopic.org/</nowiki>'''.
 
 Note pour ceux qui auraient installé LaSuli autrefois :
+
 * Si vous avez gardé le même ordinateur, vous devrez réinitialiser le champ '''extensions.lasuli.setting''' dans la configuration de ''Firefox'' (disponible à l'URL '''about:config''', recherchez le champ et clic droit "Réinitialiser").
 * Si vous avez oublié votre mot de passe, demandez à votre responsable de TD de vous inviter à nouveau.
 
@@ -35,6 +37,7 @@ Allez dans l'onglet [[lasuli_tab.png]], puis saisissez le nom de votre future an
 Cliquez sur le [+] à côté de "mots-clefs", sélectionnez la grille d'analyse et cliquez sur [+] pour créer un nouveau mot-clef.
 
 Quand vous sélectionnez un mot-clef, cliquez sur :
+
 * le crayon pour modifier son nom,
 * l'étiquette pour l'associer au document,
 * la poubelle pour le supprimer,
