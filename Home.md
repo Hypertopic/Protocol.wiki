@@ -34,4 +34,4 @@ Tutorials
 
 * for students in [information systems](wiki/IF14) (FRENCH)
 * for students in [sociology](wiki/SOCI0103-1) (FRENCH)
-
+* for students in [art history](wiki/HIA1140X) (FRENCH)
