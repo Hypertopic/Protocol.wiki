@@ -10,8 +10,8 @@ La première étape consiste à installer et configurer le module d'étiquetage,
 * Ensuite, [https://github.com/downloads/Hypertopic/LaSuli/lasuli.xpi téléchargez LaSuli]. 
 * Glissez le fichier obtenu dans une fenêtre de Firefox et '''autorisez''' son installation.
 * Dans le menu de Firefox, choisissez l''''affichage''' du '''panneau latéral''' LaSuli. 
-[[lasuli_settings.png]]
 * En bas à droite du panneau latéral, cliquez sur l'icône représentant des '''outils''' [[lasuli_settings_icon.png]]. Indiquez votre login et votre mot de passe pour le serveur '''<nowiki>http://argos2.hypertopic.org/</nowiki>''' (n'oubliez pas le slash '''/''' à la fin de l'adresse de ce serveur). 
+[[lasuli_settings.png]]
 * Si vous avez oublié votre mot de passe, demandez à votre encadrant de travaux pratiques de vous inviter à nouveau.
 
 == Créer votre propre cadre d'analyse ==
@@ -26,8 +26,8 @@ Assurez vous d'avoir une version à jour de Lasuli : '''Outils>Modules compléme
 * Ouvrez votre entretien dans Firefox 
 * Dans le menu de Firefox, choisissez l'affichage du panneau latéral LaSuli.
 * Ouvrez votre cadre d'analyse : pour y accéder, cliquez sur [[lasuli_tab.png]]. Vous verrez alors le cadre d'analyse que vous avez créé. Cliquez dessus pour l'ouvrir. 
-[[lasuli_SOCI0103_highlighting.png]]
 * Sélectionnez un fragment de texte intéressant, faites un clic droit sur le fragment, un menu contextuel apparaît dont un des derniers items est '''Catégoriser avec LaSuli'''. Suivez cet item et choisissez une nouvelle étiquette ("..."). 
+[[lasuli_SOCI0103_highlighting.png]]
 * En cliquant dans LaSuli sur la couleur d'une étiquette, vous pouvez la nommer.
 * Continuez l'analyse en essayant de garder un nombre raisonnable d'étiquettes. Notez que vous pouvez également déplacer un fragment d'une étiquette vers une autre.
 
