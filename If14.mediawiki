@@ -1,0 +1,92 @@
+Pour analyser des entretiens, vous allez utiliser deux logiciels :
+* ''Cassandre'', application Web permettant d'archiver et de traiter des textes,
+* ''LaSuli'', extension du navigateur permettant l'annotation de pages Web. 
+
+Ce guide fait l'hypothèse que vous disposez déjà d'un compte sur nos serveurs. Votre nom de connexion et votre mot de passe vous seront en effet demandés par la suite.
+
+== Avant de commencer ==
+
+La première étape consiste à installer et configurer ''LaSuli''.
+
+* Ouvrez ce guide dans un '''autre''' navigateur que Firefox. Vous éviterez ainsi de recharger les annotations à chaque changement de fenêtre ou d'onglet.
+* Lancez '''Firefox''' et vérifiez dans la fenêtre "à propos" que vous utilisez la '''version 10''' Si ce n'est pas le cas, [http://www.mozilla-europe.org/fr/firefox/ réinstallez Firefox] et redémarrez le.
+* Ensuite, [http://lasuli.sourceforge.net/lasuli.xpi téléchargez LaSuli] et '''autorisez''' son installation.
+* Dans le menu de Firefox, choisissez l''''affichage''' du '''panneau latéral''' LaSuli. En bas à droite du panneau latéral, cliquez sur l'icône représentant des '''outils'''.
+** Indiquez votre login et votre mot de passe pour le serveur '''<nowiki>http://argos2.hypertopic.org/</nowiki>'''.
+
+Note pour ceux qui suivaient déjà IF14 l'an dernier :
+* Si vous avez gardé le même ordinateur, vous devrez réinitialiser le champ '''extensions.lasuli.setting''' dans la configuration de ''Firefox'' (disponible à l'URL '''about:config''', recherchez le champ et clic droit "Réinitialiser").
+* Si vous avez oublié votre mot de passe, demandez à votre responsable de TD de vous inviter à nouveau.
+
+== Analyser un texte ==
+
+Ouvrez dans Firefox, l'un des entretiens suivants (au choix) :
+* [http://cassandre.hypertopic.org/text/IF14/2eea927954b7c475a15a7d25a0618cf1 Le comptoir du café],
+* [http://cassandre.hypertopic.org/text/IF14/9dbf603083b80d2f629a9f6fe5d435a9 Bureau d'étude BEREST],
+* [http://cassandre.hypertopic.org/text/IF14/bf8485d04ba2a69965fb8d28541cadf7 Du côté de chez vous Immo],
+* [http://cassandre.hypertopic.org/text/IF14/bf8485d04ba2a69965fb8d2854085a04 Couverture Charpente],
+* [http://cassandre.hypertopic.org/text/IF14/9dbf603083b80d2f629a9f6fe583537d Jeux et Stratégie],
+* [http://cassandre.hypertopic.org/text/IF14/9dbf603083b80d2f629a9f6fe5c8bd69 Véolia Eau],
+* [http://cassandre.hypertopic.org/text/IF14/9dbf603083b80d2f629a9f6fe503e2fd OTV France],
+* [http://cassandre.hypertopic.org/text/IF14/bf8485d04ba2a69965fb8d285407d0d4 La Poste],
+* [http://cassandre.hypertopic.org/text/IF14/bf8485d04ba2a69965fb8d28540b23e4 Millemercis].
+
+Observez le résultat des fonctions d'aide à la lecture rapide de Cassandre :
+* mots spécifiques au texte par rapport au corpus ('''specific words'''),
+* mots rares dans le corpus ('''rare words'''),
+* expressions répétées dans le corpus ('''repeated phrases''').
+
+Quel traitement vous semble le plus approprié pour repérer les fragments qui vous intéressent en IF14 ?
+
+Dans le menu de ''Firefox'', choisissez l''''affichage''' du '''panneau latéral''' ''LaSuli''. Vous voyez alors :
+* dans LaSuli, les différentes personnes qui ont analysé le texte et les catégories d'analyse utilisées,
+* dans le texte, l'ensemble des fragments sélectionnés.
+
+[[If14 accueil lasuli.png]]
+
+Allez dans l'onglet [[File:Add viewpoint lasuli.png]], puis saisissez le nom de votre future analyse (ex : "Analyse au fil du texte"), puis demandez de la '''créer'''. Votre analyse apparaît alors dans la liste. Cliquez dessus pour l'ouvrir dans un petit onglet.
+
+Sélectionnez un fragment de texte intéressant, faites un clic droit sur le fragment, choisissez de '''souligner ceci''' avec une nouvelle catégorie ("..."). En cliquant dans LaSuli sur la couleur d'une catégorie d'analyse, vous pouvez la nommer (ex : Produits, Matières premières, Clients, Ressources, Actions...).
+
+Continuez l'analyse en essayant de garder un nombre raisonnable de catégories différentes. Notez que vous pouvez également déplacer un fragment d'une catégorie vers une autre.
+
+ATTENTION : Lorsque votre navigation n'a rien à voir avec le cours, pensez à FERMER LaSuli de sorte que votre navigation reste privée.
+
+== Déposer un texte ==
+
+* Fermez LaSuli.
+* Allez sur le site de [http://cassandre.hypertopic.org/ Cassandre]. Ajoutez un texte au corpus '''IF14''' (en cliquant sur '''[+]'''). 
+* Décrivez votre entretien (les mentions sont facultatives, au cas où l’un des renseignements vous manque) :
+** Année (où vous avez fait passer l'entretien : 2011),
+** Corpus (laissez "IF14"),
+** Interviewé (sa fonction dans l'entreprise),
+** intervieweur (votre prénom et votre nom),
+** Title (nom de l'entreprise),
+** Secteur (secteur d’activité de l'entreprise).
+* Après avoir validé le premier formulaire, un second apparaît :
+** Indiquez la première personne qui a parlé ('''actor''') et ce qu'elle a dit ('''text''').
+** Créez une nouvelle réplique ('''next row''') et faites de même jusqu'à ce que votre entretien soit entièrement retranscrit.
+** NE SAUVEGARDEZ ('''save''') QUE SI VOUS AVEZ TERMINÉ VOTRE RETRANSCRIPTION. Si vous devez fermer ''Firefox'' avant d'avoir terminé la retranscription, pensez à créer un signet pour retrouver ultérieurement votre brouillon.
+
+== Analyser votre propre entretien ==
+
+Assurez vous d'avoir une version à jour de Lasuli : '''Outils>Modules complémentaires>Rechercher des mises à jour'''.
+
+* Ouvrez votre navigateur et connectez vous sur [http://cassandre.hypertopic.org/ Cassandre].
+* Retrouvez votre entretien. Ouvrez la page et le panneau latéral Lasuli.
+* Analysez l'entretien avec la grille d'analyse qui a été créée pour vous. 
+
+Pour accéder à ce point de vue, cliquez sur [[Add viewpoint lasuli.png]]. Vous verrez alors '''Grille d'analyse des SI'''.
+
+SI VOUS NE TROUVEZ PAS CE POINT DE VUE, contactez le responsable de l'UV (aurelien.benel [at] utt.fr) '''en indiquant votre nom d'utilisateur''' de sorte que la grille soit activée pour votre compte.
+
+[[If14 grille defaut.jpg]]
+
+Cliquez sur le point de vue '''Grille d'analyse des SI''' pour charger la grille. Vous pouvez alors commencer votre analyse.
+
+[[If14 catg defaut.jpg]]
+
+Trois catégories ont été définies pour résumer l'ensemble des éléments ayant un impact sur le système d'information :
+* '''Acteur''' : parties de l'organisation, métiers/fonctions, partenaires (fournisseurs, clients, etc.) ;
+* '''Flux''' : matières premières, produits intermédiaires, produits finaux ;
+* '''Action''' : actions réalisées par les acteurs dans le cadre de l'activité de l'organisation.
