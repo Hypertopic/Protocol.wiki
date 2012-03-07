@@ -1,0 +1,46 @@
+== Avant de commencer ==
+Vous devez disposer des éléments suivants avant de commencer :
+# Vous aurez besoin de deux navigateurs différents. Un navigateur est un programme permettant de surfer sur Internet. Le navigateur par défaut sous PC est Internet Explorer; sous Mac, c'est Safari. En plus de ce navigateur par défaut, vous aurez besoin de Firefox. Vérifiez dans le menu '''Aide''' (ou '''?'''), item "à propos" de Firefox que vous utilisez la '''version 10''' (ou suppérieure). Si ce n'est pas le cas, [http://www.mozilla-europe.org/fr/firefox/ installez Firefox].
+# Vous aurez besoin d'un compte sur nos serveurs. Votre nom de connexion et votre mot de passe vous seront en effet demandés par la suite. Si vous n'en disposez pas encore, rendez-vous aux permanences. La personne qui encadre les travaux pratiques montrera à une personne par équipe comment créer un compte (cette personne pourra alors créer les autres comptes).
+# Le signet B de l'entretien que vous allez étiqueter. Le signet B a du vous être transmis par la personne qui a déposé l'entretien (pour la différence entre signet A et signet B, reportez vous à la procédure de dépôt d'entretien).
+
+La première étape consiste à installer et configurer le module d'étiquetage, appelé ''LaSuli''.
+* Ouvrez ce guide dans un '''autre''' navigateur que Firefox (Internet Explorer sous PC; Safari sous Mac). Vous éviterez ainsi de recharger les annotations à chaque changement de fenêtre ou d'onglet.
+* Lancez '''Firefox'''.[[Lasuli_config_01.png]]
+* Ensuite, [https://github.com/downloads/Hypertopic/LaSuli/lasuli.xpi téléchargez LaSuli]. 
+* Glissez le fichier obtenu dans une fenêtre de Firefox et '''autorisez''' son installation.
+* Dans le menu de Firefox, choisissez l''''affichage''' du '''panneau latéral''' LaSuli. 
+* En bas à droite du panneau latéral, cliquez sur l'icône représentant des '''outils''' [[lasuli_settings.png]]. Indiquez votre login et votre mot de passe pour le serveur '''<nowiki>http://argos2.hypertopic.org/</nowiki>''' (n'oubliez pas le slash '''/''' à la fin de l'adresse de ce serveur). 
+* Si vous avez oublié votre mot de passe, demandez à votre encadrant de travaux pratiques de vous inviter à nouveau.
+
+== Créer votre propre cadre d'analyse ==
+Assurez vous d'avoir une version à jour de Lasuli : '''Outils>Modules complémentaires>Rechercher des mises à jour'''.
+
+* Ouvrez Firefox à l'adresse du signet B. Le signet B a du vous être transmis par la personne qui a déposé l'entretien. 
+* Dans le menu de ''Firefox'', choisissez l''''affichage''' du '''panneau latéral''' ''LaSuli''.
+* Allez dans l'onglet [[lasuli_tab.png]], puis saisissez le nom de votre future analyse (ex : "Socio-anthropologie de l'autoconsommation"), puis demandez de la '''créer'''. Votre analyse apparaît alors dans la liste. 
+* Cliquez dessus pour l'ouvrir dans un petit onglet.
+
+== Étiqueter un entretien ==
+* Ouvrez votre entretien dans Firefox 
+* Dans le menu de Firefox, choisissez l'affichage du panneau latéral LaSuli.
+* Ouvrez votre cadre d'analyse : pour y accéder, cliquez sur [[lasuli_tab.png]]. Vous verrez alors le cadre d'analyse que vous avez créé. Cliquez dessus pour l'ouvrir. [[Lasuli_bottom-up_1.png]]
+* Sélectionnez un fragment de texte intéressant, faites un clic droit sur le fragment, un menu contextuel apparaît dont un des derniers items est '''Catégoriser avec LaSuli'''. Suivez cet item et choisissez une nouvelle étiquette ("..."). 
+* En cliquant dans LaSuli sur la couleur d'une étiquette, vous pouvez la nommer.
+* Continuez l'analyse en essayant de garder un nombre raisonnable d'étiquettes. Notez que vous pouvez également déplacer un fragment d'une étiquette vers une autre.
+
+'''ATTENTION'''
+# Lorsque LaSuli est ouvert, n'ouvrez qu'une seule fenêtre de Firefox (et qu'un seul onglet) à la fois
+# Lorsque votre navigation n'a rien à voir avec le cours, pensez à FERMER LaSuli de sorte que votre navigation reste privée.
+# Si vous vous trompez de login ou de mot de passe, ne les corriger '''pas''' dans la fenêtre de dialogue mais directement dans le panneau de configuration de LaSuli (via le menu '''Outils''' [[lasuli_settings.png]]).
+# Si un décalage de fragments apparaît, veillez à immédiatement rafraîchir la page. 
+En cas de doute, fermez LaSuli et Firefox puis relancez-les.
+
+== Partager votre cadre d'analyse ==
+Chaque membre du groupe peut, s'il le souhaite, créer son propre cadre d'analyse. Mais vous pouvez aussi partager un seul et même cadre d'analyse (ce qui peut alors vous aider à coordonner votre analyse).
+
+== Fonctions d'aide à la lecture rapide ==
+Observez le résultat des fonctions d'aide à la lecture rapide de Cassandre :
+* mots spécifiques au texte par rapport au corpus ('''specific words'''),
+* mots rares dans le corpus ('''rare words'''),
+* expressions répétées dans le corpus ('''repeated phrases''').
