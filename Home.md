@@ -32,6 +32,6 @@ Protocol specification
 Tutorials 
 ---------
 
-* for students in [information systems](IF14) (FRENCH)
-* for students in [sociology](SOCI0103-1) (FRENCH)
+* for students in [information systems](wiki/IF14) (FRENCH)
+* for students in [sociology](wiki/SOCI0103-1) (FRENCH)
 
