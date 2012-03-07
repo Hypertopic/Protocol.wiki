@@ -30,7 +30,7 @@ Ouvrez [http://steatite.hypertopic.org/picture/f8a1a2518a20e1f0bc27c465957d0c90e
 
 Dans le menu de ''Firefox'', choisissez l''''affichage''' du '''panneau latéral''' ''LaSuli''. Vous voyez alors dans LaSuli, les différentes personnes qui ont analysé l'image et les mots-clefs utilisés.
 
-[[File:lasuli_picture_document.png]]
+[[lasuli_HIA1140X_main.png]]
 
 Allez dans l'onglet [[lasuli_tab.png]], puis saisissez le nom de votre future analyse (ex : "Analyse des personnages"), puis demandez de la '''créer'''. Votre analyse apparaît alors dans la liste. Cliquez dessus pour l'ouvrir dans un petit onglet.
 
@@ -43,7 +43,7 @@ Quand vous sélectionnez un mot-clef, cliquez sur :
 * la poubelle pour le supprimer,
 * le [+] pour créer un mot-clef plus spécifique.
 
-[[File:lasuli_picture_analysis.png]]
+[[lasuli_HIA1140X_catagories.png]]
 
 Ouvrez une [http://steatite.hypertopic.org/picture/4672fb14f2ee79b3525d5eebe5c21a5906255db6 autre image] et analysez la avec la même grille. Réutilisez les mêmes mots-clefs quand vous le pouvez. Définissez en d'autres pour compléter votre analyse.
 
