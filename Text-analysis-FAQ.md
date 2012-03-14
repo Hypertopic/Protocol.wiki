@@ -1,0 +1,22 @@
+What are the minimal set of Hypertopic tools needed for text analysis?
+----------------------------------------------------------------------
+
+You will need a "client" and a "server": 
+* `LaSuli` is the *client* which will enhance your web browser so that you can annotate web pages with categories, 
+* `Argos` is the server in which you will store your annotations to retrieve them later from other computers or to share them with colleagues.
+
+Why is it usually not enough?
+-----------------------------
+
+* When you will get more and more documents, you will soon need a synthetic view of your annotations. This "portfolio" will be "client" called `Porphyry`.
+* With a growing expertise in qualitative analysis and in your application field, you will notice  textual "markers" of a category. For example, in French, `soi-disant`, `censé`, `aurait`, `pseudo` could be defined as markers for the category "criticism". The server `Cassandre` will allow you to define such "notional families". For performance reasons, Cassandre requires that you store your texts in it.
+
+How do `analysis frameworks` and `categories` in LaSuli relate with the Hypertopic model?
+------------------------------------------------------------------------------------------
+
+`Analysis frameworks` are Hypertopic `viewpoints`, and `categories are Hypertopic `topics`.
+
+Hypertopic (and the former Porphyry model) was designed long before we thought of using it for sociology and qualitative analysis. Moreover, it is usable in very diverse domains where "viewpoint" and "topic" are relatively easy to understand. 
+
+In LaSuli, which is more specific to qualitative analysis, we had to change the terms "viewpoint" and "topic" because they were misleading (especially in sociology).
+
