@@ -35,7 +35,7 @@ Frequently asked questions
 --------------------------
 
 * [on texts analysis](wiki/Texts-analysis-FAQ),
-* on picture analysis,
+* on pictures analysis,
 * on knowledge management.
 
 Protocol specification
