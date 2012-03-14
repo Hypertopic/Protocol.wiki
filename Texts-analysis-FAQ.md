@@ -15,15 +15,15 @@ Can I use both annotations and notional families on the same corpus?
 
 ![](argos_n_cassandre.png)
 
-Not for now, but we work very hard on this feature. The new protocol which will allow this is already in place for the communication between LaSuli/Porphyry and Argos. 
+Not for now, but we work very hard on this feature. The new protocol which will allow this is already in place for the communication between *LaSuli/Porphyry* and *Argos*. 
 
-Meanwhile, you can still use notional families with the [previous versions](http://porphyry.sourceforge.net/.jnlp?http://cassandre.ulg.ac.be/) of Porphyry and Cassandre.
+Meanwhile, you can still use notional families with the [previous versions](http://porphyry.sourceforge.net/.jnlp?http://cassandre.ulg.ac.be/) of *Porphyry* and *Cassandre*.
 
 How do "analysis frameworks" and "categories" in LaSuli relate with the Hypertopic model?
 ------------------------------------------------------------------------------------------
 
 "Analysis frameworks" are Hypertopic "viewpoints", and "categories" are Hypertopic "topics".
 
-Hypertopic (and the former Porphyry model) was designed long before we thought of using it for sociology and qualitative analysis. Moreover, it is usable in very diverse domains where "viewpoint" and "topic" are relatively easy to understand. 
+Hypertopic (and the former *Porphyry* model) was designed long before we thought of using it for sociology and qualitative analysis. Moreover, it is usable in very diverse domains where "viewpoint" and "topic" are relatively easy to understand. 
 
-In LaSuli, which is more specific to qualitative analysis, we had to change the terms "viewpoint" and "topic" because they were misleading (especially in sociology).
+In *LaSuli*, which is more specific to qualitative analysis, we had to change the terms "viewpoint" and "topic" because they were misleading (especially in sociology).
