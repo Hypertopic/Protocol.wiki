@@ -9,7 +9,14 @@ Why is it usually not enough?
 -----------------------------
 
 * When you will get more and more documents, you will soon need a synthetic view of your annotations. This "portfolio" will be "client" called `Porphyry`.
-* With a growing expertise in qualitative analysis and in your application field, you will notice  textual "markers" of a category. For example, in French, `soi-disant`, `censé`, `aurait`, `pseudo` could be defined as markers for the category "criticism". The server `Cassandre` will allow you to define such "notional families". For performance reasons, Cassandre requires that you store your texts in it.
+* With a growing expertise in qualitative analysis and in your corpus, you will notice in the texts "markers" of a category. For example, in French, `soi-disant`, `censé`, `aurait`, `pseudo` could be defined as markers for the `criticism` category. The server `Cassandre` will allow you to define such "notional families" (Luhn). For performance reasons, Cassandre requires that you store your texts in it, therefore it will be used also as your texts archive.
+
+Can I use both `annotations` and `notional families` on the same corpus?
+------------------------------------------------------------------------
+
+Not for now, but we work very hard on this. The new protocol which will allow this is already in place for the communication between LaSuli/Porphyry and Argos. 
+
+Meanwhile, you can still use notional families with the previous versions of Porphyry and Cassandre.
 
 How do `analysis frameworks` and `categories` in LaSuli relate with the Hypertopic model?
 ------------------------------------------------------------------------------------------
@@ -19,4 +26,3 @@ How do `analysis frameworks` and `categories` in LaSuli relate with the Hypertop
 Hypertopic (and the former Porphyry model) was designed long before we thought of using it for sociology and qualitative analysis. Moreover, it is usable in very diverse domains where "viewpoint" and "topic" are relatively easy to understand. 
 
 In LaSuli, which is more specific to qualitative analysis, we had to change the terms "viewpoint" and "topic" because they were misleading (especially in sociology).
-
