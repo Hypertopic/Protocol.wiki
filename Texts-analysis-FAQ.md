@@ -13,6 +13,8 @@ Why is it usually not enough?
 Can I use both annotations and notional families on the same corpus?
 --------------------------------------------------------------------
 
+![](argos_n_cassandre.png)
+
 Not for now, but we work very hard on this feature. The new protocol which will allow this is already in place for the communication between LaSuli/Porphyry and Argos. 
 
 Meanwhile, you can still use notional families with the [previous versions](http://porphyry.sourceforge.net/.jnlp?http://cassandre.ulg.ac.be/) of Porphyry and Cassandre.
