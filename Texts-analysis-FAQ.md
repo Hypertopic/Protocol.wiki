@@ -15,7 +15,7 @@ Can I use both "annotations" and "notional families" on the same corpus?
 
 Not for now, but we work very hard on this feature. The new protocol which will allow this is already in place for the communication between LaSuli/Porphyry and Argos. 
 
-Meanwhile, you can still use notional families with the previous versions of Porphyry and Cassandre.
+Meanwhile, you can still use notional families with the [previous versions](http://porphyry.sourceforge.net/.jnlp?http://cassandre.ulg.ac.be/) of Porphyry and Cassandre.
 
 How do "analysis frameworks" and "categories" in LaSuli relate with the Hypertopic model?
 ------------------------------------------------------------------------------------------
