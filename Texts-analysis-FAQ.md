@@ -13,7 +13,7 @@ Why is it usually not enough?
 Can I use both annotations and notional families on the same corpus?
 --------------------------------------------------------------------
 
-![](argos_n_cassandre.png)
+[[argos_n_cassandre.png|width=480px]]
 
 Not for now, but we work very hard on this feature. The new protocol which will allow this is already in place for the communication between *LaSuli/Porphyry* and *Argos*. 
 
