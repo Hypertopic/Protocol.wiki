@@ -1,3 +1,5 @@
+![](highlight.jpg)
+
 What are the minimal set of Hypertopic tools needed for text analysis?
 ----------------------------------------------------------------------
 
