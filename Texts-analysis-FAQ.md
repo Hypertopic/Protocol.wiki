@@ -1,6 +1,6 @@
 ![](highlight.jpg)
 
-What are the minimal set of Hypertopic tools needed for text analysis?
+What is the minimal set of Hypertopic tools needed for text analysis?
 ----------------------------------------------------------------------
 
 * *LaSuli* is the "client" which will enhance your web browser so that you can annotate web pages with categories, 
