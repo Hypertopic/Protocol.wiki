@@ -9,7 +9,7 @@ Ce guide fait l'hypothèse que vous disposez déjà d'un compte sur nos serveurs
 La première étape consiste à installer et configurer ''LaSuli''.
 
 * Ouvrez ce guide dans un '''autre''' navigateur que Firefox. Vous éviterez ainsi de recharger les annotations à chaque changement de fenêtre ou d'onglet.
-* Lancez '''Firefox''' et vérifiez dans la fenêtre "à propos" que vous utilisez la '''version 10''' Si ce n'est pas le cas, [http://www.mozilla-europe.org/fr/firefox/ réinstallez Firefox] et redémarrez le.
+* Lancez '''Firefox''' et vérifiez dans la fenêtre "à propos" que vous utilisez la '''version 10''' (ou supérieure). Si ce n'est pas le cas, [http://www.mozilla-europe.org/fr/firefox/ réinstallez Firefox] et redémarrez le.
 * Ensuite, [http://lasuli.sourceforge.net/lasuli.xpi téléchargez LaSuli] et '''autorisez''' son installation.
 * Dans le menu de Firefox, choisissez l''''affichage''' du '''panneau latéral''' LaSuli. En bas à droite du panneau latéral, cliquez sur l'icône représentant des '''outils'''.
 ** Indiquez votre login et votre mot de passe pour le serveur '''<nowiki>http://argos2.hypertopic.org/</nowiki>'''.
