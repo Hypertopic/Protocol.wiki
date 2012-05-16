@@ -42,6 +42,7 @@ Protocol specification
 
 * [v1](http://publications.tech-cico.fr/322e2d467a5b0e1a56fbba3f19000665) (see chapter 3)
 * [v2](https://github.com/Hypertopic/Protocol/blob/master/README.md)
+* [Migration roadmap](wiki/Roadmap)
 
 Software sources
 ----------------
