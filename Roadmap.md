@@ -1,4 +1,4 @@
-Our priority is to finish the migration from Hypertopic v1 to Hypertopic v2 so that every couple of tools can work together.
+Our priority is to finish the migration from Hypertopic v1 to Hypertopic v2 so that every couple of tools can work together through the new protocol.
 
 <table>
 <tr><th>Feature</th><th>Progress</th></tr>
