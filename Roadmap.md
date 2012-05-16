@@ -12,3 +12,8 @@ Our priority is to finish the migration from Hypertopic v1 to Hypertopic v2 so t
 </table>
 
 Progress status can be `*` on design, `* *` on development, `* * *`on production.
+
+
+When the tools migration is over, we will process data to take advantage of the new architecture.
+
+- Update IDs of Argos items that refers to Cassandre and Steatite. 
