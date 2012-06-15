@@ -9,7 +9,7 @@ What is the minimal set of Hypertopic tools needed for text analysis?
 Why is it usually not enough?
 -----------------------------
 
-* When you will get more and more documents, you will soon need a synthetic view of your annotations. This client, acting as your portfolio, is *Porphyry*.
+* When you get more and more documents, you will soon need a synthetic view of your annotations. This client, acting as your portfolio, is *Porphyry*.
 * With a growing expertise in qualitative analysis and in your corpus, you will notice in the texts "markers" of a category. For example, in French, `soi-disant`, `censé`, `aurait`, `pseudo` could be defined as markers for the `criticism` category. *Cassandre* will allow you to define such "notional families" (cf. Luhn). For performance reasons, *Cassandre* requires that you store your texts in it, therefore it will be used also as your texts archive server.
 
 Can I use both annotations and notional families on the same corpus?
