@@ -10,7 +10,7 @@ La première étape consiste à installer et configurer le module d'étiquetage,
 * Ensuite, [https://github.com/downloads/Hypertopic/LaSuli/lasuli.xpi téléchargez LaSuli]. 
 * Glissez le fichier obtenu dans une fenêtre de Firefox et '''autorisez''' son installation.
 * Dans le menu de Firefox, choisissez l''''affichage''' du '''panneau latéral''' LaSuli. 
-* En bas à droite du panneau latéral, cliquez sur l'icône représentant des '''outils''' [[lasuli_settings_icon.png]]. Indiquez votre login et votre mot de passe pour le serveur '''<nowiki>http://argos2.hypertopic.org/</nowiki>''' (n'oubliez pas le slash '''/''' à la fin de l'adresse de ce serveur). 
+* En bas à droite du panneau latéral, cliquez sur l'icône représentant des '''outils''' [[lasuli_settings_icon.png]]. Indiquez votre nom de connexion et votre mot de passe pour le serveur '''<nowiki>http://argos2.hypertopic.org/</nowiki>''' (n'oubliez pas le slash '''/''' à la fin de l'adresse de ce serveur). 
 [[lasuli_settings.png]]
 * Si vous avez oublié votre mot de passe, demandez à votre encadrant de travaux pratiques de vous inviter à nouveau.
 
@@ -34,7 +34,7 @@ Assurez vous d'avoir une version à jour de Lasuli : '''Outils>Modules compléme
 '''ATTENTION'''
 # Lorsque LaSuli est ouvert, n'ouvrez qu'une seule fenêtre de Firefox (et qu'un seul onglet) à la fois
 # Lorsque votre navigation n'a rien à voir avec le cours, pensez à FERMER LaSuli de sorte que votre navigation reste privée.
-# Si vous vous trompez de login ou de mot de passe, ne les corriger '''pas''' dans la fenêtre de dialogue mais directement dans le panneau de configuration de LaSuli (via le menu '''Outils''' [[lasuli_settings_icon.png]]).
+# Si vous vous trompez de nom de connexion ou de mot de passe, ne les corriger '''pas''' dans la fenêtre de dialogue mais directement dans le panneau de configuration de LaSuli (via le menu '''Outils''' [[lasuli_settings_icon.png]]).
 # Si un décalage de fragments apparaît, veillez à immédiatement rafraîchir la page. 
 En cas de doute, fermez LaSuli et Firefox puis relancez-les.
 

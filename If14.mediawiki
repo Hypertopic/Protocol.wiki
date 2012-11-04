@@ -12,7 +12,7 @@ La première étape consiste à installer et configurer ''LaSuli''.
 * Lancez '''Firefox''' et vérifiez dans la fenêtre "à propos" que vous utilisez la '''version 10''' (ou supérieure). Si ce n'est pas le cas, [http://www.mozilla-europe.org/fr/firefox/ réinstallez Firefox] et redémarrez le.
 * Ensuite, [https://github.com/downloads/Hypertopic/LaSuli/lasuli.xpi téléchargez LaSuli] et '''autorisez''' son installation.
 * Dans le menu de Firefox, choisissez l''''affichage''' du '''panneau latéral''' LaSuli. En bas à droite du panneau latéral, cliquez sur l'icône représentant des '''outils'''.
-** Indiquez votre login et votre mot de passe pour le serveur '''<nowiki>http://argos2.hypertopic.org/</nowiki>'''.
+** Indiquez votre nom de connexion et votre mot de passe pour le serveur '''<nowiki>http://argos2.hypertopic.org/</nowiki>'''.
 
 Note pour ceux qui suivaient déjà IF14 l'an dernier :
 * Si vous avez gardé le même ordinateur, vous devrez réinitialiser le champ '''extensions.lasuli.setting''' dans la configuration de ''Firefox'' (disponible à l'URL '''about:config''', recherchez le champ et clic droit "Réinitialiser").
