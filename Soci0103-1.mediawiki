@@ -7,7 +7,7 @@ Vous devez disposer des éléments suivants avant de commencer :
 La première étape consiste à installer et configurer le module d'étiquetage, appelé ''LaSuli''.
 * Ouvrez ce guide dans un '''autre''' navigateur que Firefox (Internet Explorer sous PC; Safari sous Mac). Vous éviterez ainsi de recharger les annotations à chaque changement de fenêtre ou d'onglet.
 * Lancez '''Firefox'''.
-* Ensuite, [http://download.hypertopic.org/lasuli.xpi téléchargez LaSuli]. 
+* Ensuite, [https://hypertopic.s3.amazonaws.com/lasuli.xpi téléchargez LaSuli]. 
 * Glissez le fichier obtenu dans une fenêtre de Firefox et '''autorisez''' son installation.
 * Dans le menu de Firefox, choisissez l''''affichage''' du '''panneau latéral''' LaSuli. 
 * En bas à droite du panneau latéral, cliquez sur l'icône représentant des '''outils''' [[lasuli_settings_icon.png]]. Indiquez votre nom de connexion et votre mot de passe pour le serveur '''<nowiki>http://argos2.hypertopic.org/</nowiki>''' (n'oubliez pas le slash '''/''' à la fin de l'adresse de ce serveur). 
