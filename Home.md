@@ -34,8 +34,7 @@ Tutorials
 ---------
 
 * for students in [information systems](wiki/IF14) (FRENCH)
-* for students in [sociology](wiki/SOCI0103-1) (FRENCH)
-* for students in [management](wiki/EDGestion) (FRENCH)
+* for students in [sociology, management and psychology](wiki/Méthode-qualitative) (FRENCH)
 * for students in [art history](wiki/HIA1140X) (FRENCH)
 * for college students in a [litterature](wiki/LI00) course (FRENCH)
 
