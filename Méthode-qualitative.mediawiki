@@ -5,7 +5,6 @@ Vous devez disposer des éléments suivants avant de commencer :
 
 = Dépôt d'un entretien==
 == Consigne de transcription ==
-
 * Tout transcrire, mot à mot... sauf les pauses et les bafouilles
 * Avant de déposer un entretien sur Internet,
 ** Anonymisez les tours de parole ('Chercheur' & ''Informateur'')
@@ -17,11 +16,13 @@ Voici les étapes à suivre scrupuleusement :
 * Rendez-vous sur la plateforme de dépôt des entretiens (Cassandre)
 * Au bas de la page, actionnez le bouton + , pour initier un nouveau dépôt.
 * Dans la page qui s'ouvre, renseignez les renseignements suivants
-** Titre : Saisissez, dans le champ intitulé `Titre`, le Nom et le Prénom de la personne qui a conduit l'entretien (il ne s'agit pas de la même personne que celle qui a transcrit l'entretien).``Exemple : Dupont Émile``
+** Titre : Saisissez, dans le champ intitulé '''Titre''', le Nom et le Prénom de la personne qui a conduit l'entretien (il ne s'agit pas de la même personne que celle qui a transcrit l'entretien).
+ Exemple : Dupont Émile
 ** '''Corpus''' : Ne modifiez pas le nom du corpus.
 ** '''Lieu''' : lieu où s'est déroulé l'entretien
 ** '''Groupe''' : consignez votre numéro de groupe (ne vous trompez pas)
-** '''Date''' : date à laquelle l'entretien à été réalisé```Exemple : 26/1/2012```
+** '''Date''' : date à laquelle l'entretien à été réalisé
+ Exemple : 26/1/2012
 ** '''Transcription''' : nom et prénom de la personne qui a transcrit l'entretien (il ne s'agit ''pas'' de la même personne que '''Titre'''). 
  Exemple : Lynch Harold
 * Actionnez le bouton "Enregistrer les attributs".
@@ -32,7 +33,7 @@ Voici les étapes à suivre scrupuleusement :
 
 Lorsque vous avez terminé la transcription, pensez à sauvegarder votre travail (bouton '''Tour de parole'''). Une fois sauvegardé, l'entretien apparaît, correctement mis en forme (voyez plus bas, à droite, une illustration de l'apparence de l'entretien mis en forme). Relisez-le pour vérifier que l'orthographe est correcte. Si vous repérez une coquille, utilisez le bouton '''Éditer''' (au bas de la page) pour la corriger.
 
-Si vous devez fermer Firefox avant d'avoir terminé la retranscription, enregistrer votre travail (bouton '''Enregister'''). Vous pourrez ultérieurement reprendre une transcription interrompue grâce au bouton '''Éditer''' au bas de la page. 
+Si vous devez fermer Firefox avant d'avoir terminé la retranscription, enregistrer votre travail (bouton '''Enregistrer'''). Vous pourrez ultérieurement reprendre une transcription interrompue grâce au bouton '''Éditer''' au bas de la page. 
  
 = Étiquetage =
 == Avant de commencer ==
@@ -75,6 +76,6 @@ Chaque membre du groupe peut, s'il le souhaite, créer son propre cadre d'analys
 
 == Fonctions d'aide à la lecture rapide ==
 Observez le résultat des fonctions d'aide à la lecture rapide de Cassandre :
-* mots spécifiques au texte par rapport au corpus ('''specific words'''),
-* mots rares dans le corpus ('''rare words'''),
-* expressions répétées dans le corpus ('''repeated phrases''').
+* mots spécifiques au texte par rapport au corpus ('''Spécificités'''),
+* mots rares dans le corpus ('''Raretés'''),
+* expressions répétées dans le corpus ('''Segments répétés''').
