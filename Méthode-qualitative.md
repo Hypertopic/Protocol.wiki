@@ -1,8 +1,8 @@
 Avant de commencer
 ------------------
 Vous devez disposer des éléments suivants avant de commencer :
-1. Vous aurez besoin de deux navigateurs différents. Un navigateur est un programme permettant de surfer sur Internet. Le navigateur par défaut sous PC est Internet Explorer; sous Mac, c'est Safari. En plus de ce navigateur par défaut, vous aurez besoin de Firefox. Vérifiez dans le menu `Aide` (ou `?`), item "à propos" de Firefox que vous utilisez la `version 10` (ou supérieure). Si ce n'est pas le cas, [installez Firefox](http://www.mozilla-europe.org/fr/firefox/).
-1. Vous aurez besoin d'un compte sur nos serveurs. Votre nom de connexion et votre mot de passe vous seront en effet demandés par la suite. Si vous n'en disposez pas encore, rendez-vous aux permanences. La personne qui encadre les travaux pratiques montrera à une personne par équipe comment créer un compte (cette personne pourra alors créer les autres comptes).
+* Vous aurez besoin de deux navigateurs différents. Un navigateur est un programme permettant de surfer sur Internet. Le navigateur par défaut sous PC est Internet Explorer; sous Mac, c'est Safari. En plus de ce navigateur par défaut, vous aurez besoin de Firefox. Vérifiez dans le menu `Aide` (ou `?`), item "à propos" de Firefox que vous utilisez la `version 10` (ou supérieure). Si ce n'est pas le cas, [installez Firefox](http://www.mozilla-europe.org/fr/firefox/).
+* Vous aurez besoin d'un compte sur nos serveurs. Votre nom de connexion et votre mot de passe vous seront en effet demandés par la suite. Si vous n'en disposez pas encore, rendez-vous aux permanences. La personne qui encadre les travaux pratiques montrera à une personne par équipe comment créer un compte (cette personne pourra alors créer les autres comptes).
 
 Dépôt d'un entretien
 ====================
@@ -45,9 +45,8 @@ Avant de commencer
 La première étape consiste à installer et configurer le module d'étiquetage, appelé ''LaSuli''.
 * Ouvrez ce guide dans un `autre` navigateur que Firefox (Internet Explorer sous PC; Safari sous Mac). Vous éviterez ainsi de recharger les annotations à chaque changement de fenêtre ou d'onglet.
 * Lancez `Firefox`.
-* Ensuite, [téléchargez LaSuli](https://hypertopic.s3.amazonaws.com/lasuli.xpi). 
-* Glissez le fichier obtenu dans une fenêtre de Firefox et `autorisez` son installation.
-* Dans le menu de Firefox, choisissez l`'affichage` du `panneau latéral` LaSuli. 
+* Ensuite, [téléchargez LaSuli](https://hypertopic.s3.amazonaws.com/lasuli.xpi) et `autorisez` son installation.
+* Dans le menu de Firefox, choisissez l'`affichage` du `panneau latéral` LaSuli. 
 * En bas à droite du panneau latéral, cliquez sur l'icône représentant des `outils` [[lasuli_settings_icon.png]]. Indiquez votre nom de connexion et votre mot de passe pour le serveur `<nowiki>http://argos2.hypertopic.org/</nowiki>` (n'oubliez pas le slash `/` à la fin de l'adresse de ce serveur). 
 [[lasuli_settings.png]]
 * Si vous avez oublié votre mot de passe, demandez à votre encadrant de travaux pratiques de vous inviter à nouveau.
@@ -57,7 +56,7 @@ Créer votre propre cadre d'analyse
 Assurez vous d'avoir une version à jour de Lasuli : `Outils>Modules complémentaires>Rechercher des mises à jour`.
 
 * Naviguez (avec Firefox) jusqu'à l'entretien
-* Dans le menu de ''Firefox'', choisissez l`'affichage` du `panneau latéral` ''LaSuli''.
+* Dans le menu de ''Firefox'', choisissez l'`affichage` du `panneau latéral` ''LaSuli''.
 * Allez dans l'onglet [[lasuli_tab.png]], puis saisissez le nom de votre future analyse (ex : "Socio-anthropologie de l'autoconsommation"), puis demandez de la `créer`. Votre analyse apparaît alors dans la liste. 
 * Cliquez dessus pour l'ouvrir dans un petit onglet.
 
