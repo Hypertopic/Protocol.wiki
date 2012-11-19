@@ -1,6 +1,6 @@
 ##  Bienvenue sur le Wiki Ecotourisme - Quelle organisation des connaissances  pour la communauté de l'écotourisme responsable? 
 ***
-_(Nota) tous peuvent contribuer sur ce Wiki, il n'est pas nécessaire de "signer" ses interventions; si besoin chacun peut s'y retrouver et savoir qui est l'auteur ou le modificateur (ou même le suppresseur)  d'un passage  allant dans "Fichier/Historique"  du menu du Wiki ci-dessus._
+_(Nota) tous peuvent contribuer sur ce Wiki, il n'est pas nécessaire de "signer" ses interventions; si besoin chacun peut s'y retrouver et savoir qui est l'auteur ou le modificateur (ou même le suppresseur)  d'un passage  allant dans "Wiki/History"  du menu du Wiki ci-dessus._
  
 Nous voulons proposer dans ce Wiki une méthode de travail pour que le "Think Tank" organise des connaissances (mots-clés, critères...) permettant de mieux définir l'écotourisme. 
 Il n'y aura  pas tout de suite une seule catégorisation qui ferait l'unanimité (une "ontologie" formelle), au contraire la méthode qui est proposées est participative et graduelle. C'est pour cela que nous préférons le terme "Système d'Organisation des Connaissances" au terme "Ontologie"
