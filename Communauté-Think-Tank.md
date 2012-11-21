@@ -21,7 +21,7 @@ xxx ( à compléter)
 
 ##Installation & Configuration de Lasuli dans Firefox 
 
-1) Lancer le navigateur "Firefox" et vérifiez dans la fenêtre "à propos" que vous utilisez la version 10 (ou supérieure). Si ce n'est pas le cas, réinstaller Firefox et redémarrez le ([Image pour l'étape 1)](http://dl.dropbox.com/u/38395876/Lasuli_Installation/Image%201%20-%20A%20propos%20de%20Firefox.png)). Si vous n'avez pas de Firefox installé sur votre ordinateur, vous pouvez le télécharger suivant ce lien: [http://www.mozilla.org/fr/firefox/new/](http://www.mozilla.org/fr/firefox/new/)       
+1) Lancer le navigateur "Firefox" et vérifiez dans la fenêtre "à propos" que vous utilisez la version 10 (ou supérieure). Si ce n'est pas le cas, réinstaller Firefox et redémarrez le. [(Image pour l'étape 1)](http://dl.dropbox.com/u/38395876/Lasuli_Installation/Image%201%20-%20A%20propos%20de%20Firefox.png) Si vous n'avez pas de Firefox installé sur votre ordinateur, vous pouvez le télécharger suivant ce lien: [http://www.mozilla.org/fr/firefox/new/](http://www.mozilla.org/fr/firefox/new/)       
 
 2) Télécharger Lasuli suivant ce lien: [https://hypertopic.s3.amazonaws.com/lasuli.xpi](https://hypertopic.s3.amazonaws.com/lasuli.xpi)     
 
