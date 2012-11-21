@@ -12,8 +12,32 @@ Nous détaillons ci-dessous le mode opératoire proposé par notre groupe de l'U
 - pour taguer ce document dans son point de vue grâce à l'outil "Lasuli", 
 en donnant des exemples concrets
 (Nota : Il faut bien noter que notre groupe de l'UTT n'étant pas expert de l'écotourisme, il y  aura sans doute beaucoup de mot-clés mal choisis ou non pertinents... ces "points de vue" sont là  juste pour montrer la façon de procéder, amorcer la participation, on pourra les supprimer ensuite...) 
-## 1) Amener un document dans le corpus partagé 
-Quel document choisir ? Tout document qui vous semble pertinent pour les objectif du "Think Tank" !
+## 1) Amener un document dans le corpus partagé    
+Quel document choisir ? Tout document qui vous semble pertinent pour les objectif du "Think Tank" !   
 xxx ( à compléter)
-## 2) Installer Lasuli, créer votre point de vue et taguer un texte.
+## 2) Installer Lasuli, créer votre point de vue et taguer un texte.   
 xxx ( à compléter)
+      
+
+###Installation & Configuration de Lasuli dans Firefox 
+***
+
+1) Lancer le navigateur "Firefox" et vérifiez dans la fenêtre "à propos" que vous utilisez la version 10 (ou supérieure). Si ce n'est pas le cas, réinstaller Firefox et redémarrez le. Si vous n'avez pas de Firefox installé sur votre ordinateur, vous pouvez le télécharger suivant ce lien: [http://www.mozilla.org/fr/firefox/new/](http://www.mozilla.org/fr/firefox/new/)    
+![Image 1 - A propos de Firefox](http://dl.dropbox.com/u/38395876/Lasuli_Installation/Image%201%20-%20A%20propos%20de%20Firefox.png)
+
+2) Télécharger Lasuli suivant ce lien: [https://hypertopic.s3.amazonaws.com/lasuli.xpi](https://hypertopic.s3.amazonaws.com/lasuli.xpi)     
+
+3) Ouvrir le fichier lasuli.xpi avec FireFox. Une fenêtre va apparaitre pour demander la confirmation d’installation. 
+![Image 2 - Installer Firefox](http://dl.dropbox.com/u/38395876/Lasuli_Installation/Image%202%20-%20Installer%20Firefox.png)
+
+4) Après avoir installé Lasuli, il faut redémarrer Firefox.   
+![Image 3 - Redémarrer Firefox](http://dl.dropbox.com/u/38395876/Lasuli_Installation/Image%203%20-%20Redemarrer%20Firefox.png) 
+
+5) Ensuite, dans le menu de Firefox, choisissez l'affichage du panneau latéral LaSuli.   
+![Image 4 - Ouvrir Panel Latéral](http://dl.dropbox.com/u/38395876/Lasuli_Installation/Image%204%20-%20Ouvrir%20panel%20lateral.png)
+
+6) En bas à droite du panneau latéral, cliquez sur l'icône représentant des outils.   
+[Image 5 - Ouvrir Configuration](http://dl.dropbox.com/u/38395876/Lasuli_Installation/Image%205%20-%20Ouvrir%20configuration.png)
+
+7) Indiquez votre nom de connexion et votre mot de passe pour le serveur http://argos2.hypertopic.org/ (Avec le slash final!)   
+![Image 6 - Configurer Lasuli](http://dl.dropbox.com/u/38395876/Lasuli_Installation/Image%206%20-%20Configurer%20Lasuli.png)
