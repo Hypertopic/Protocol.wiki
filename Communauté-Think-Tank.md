@@ -33,4 +33,6 @@ xxx ( à compléter)
 
 6) En bas à droite du panneau latéral, cliquez sur l'icône représentant des outils. [(Image pour l'étape 6)](http://dl.dropbox.com/u/38395876/Lasuli_Installation/Image%205%20-%20Ouvrir%20configuration.png)
 
-7) Indiquez votre nom de connexion et votre mot de passe pour le serveur http://argos2.hypertopic.org/ (Avec le slash final!) [(Image pour l'étape 7)](http://dl.dropbox.com/u/38395876/Lasuli_Installation/Image%206%20-%20Configurer%20Lasuli.png)
+7) Indiquez votre nom de connexion et votre mot de passe pour le serveur http://argos2.hypertopic.org/ (Avec le slash final!) [(Image pour l'étape 7)](http://dl.dropbox.com/u/38395876/Lasuli_Installation/Image%206%20-%20Configurer%20Lasuli.png)   
+
+[Télécharger le guide d'installation en .pdf](http://dl.dropbox.com/u/38395876/Installation%20et%20Configuration%20de%20Lasuli%20dans%20Firefox.pdf)
