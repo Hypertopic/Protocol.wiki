@@ -51,7 +51,7 @@ ATTENTION : Lorsque votre navigation n'a rien à voir avec de l'analyse d'images
 
 == Observer les cooccurrences ==
 
-* [http://porphyry.sourceforge.net/v6.jnlp?http://argos2.hypertopic.org/v1/ Lancez Porphyry].
+* [https://hypertopic.s3.amazonaws.com/porphyry.6.jnlp Lancez Porphyry].
 * Dans "point de vue", choisissez "ouvrir". Validez l'URL qui vous est donnée. Pour chaque point de vue à ouvrir, choisissez son auteur puis le nom du point de vue.
 * Cliquez sur un mot-clef pour voir ses co-occurrences et les images correspondantes. Vous pouvez en sélectionner plusieurs en maintenant appuyé CTRL au moment où vous cliquez.
 
