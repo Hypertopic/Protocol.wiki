@@ -54,7 +54,7 @@ xxx ( à compléter)
 
 ##Guide d'utilisation   
 
-####Affichage du panneau latéral Lasuli**      
+####Affichage du panneau latéral Lasuli      
    
 Cliquez dans la barre de menus sur l’onglet affichage puis choisissez panneau latéral et enfin sélectionnez Lasuli (si votre barre de menus n’est pas présente appuyez sur la touche alt)   
 
