@@ -1,4 +1,3 @@
-##Guide d'utilisation   
 
 ####Affichage du panneau latéral Lasuli     
    
