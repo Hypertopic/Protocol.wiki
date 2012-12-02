@@ -2,7 +2,7 @@
 
 ## Sommaire   
 
-[[Installation & Configuration de Lasuli dans Firefox]]   
+Installation & Configuration de Lasuli dans Firefox 
 Guide d'utilisation de Lasuli
 
 _(Nota) tous peuvent contribuer sur ce Wiki, il n'est pas nécessaire de "signer" ses interventions; si besoin chacun peut s'y retrouver et savoir qui est l'auteur ou le modificateur (ou même le suppresseur)  d'un passage  allant dans "Wiki/History"  du menu du Wiki ci-dessus._
