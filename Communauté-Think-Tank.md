@@ -1,5 +1,10 @@
 ##  Bienvenue sur le Wiki Ecotourisme - Quelle organisation des connaissances  pour la communauté de l'écotourisme responsable? 
-***
+
+## Sommaire   
+
+Installation & Configuration de Lasuli dans Firefox   
+Guide d'utilisation de Lasuli
+
 _(Nota) tous peuvent contribuer sur ce Wiki, il n'est pas nécessaire de "signer" ses interventions; si besoin chacun peut s'y retrouver et savoir qui est l'auteur ou le modificateur (ou même le suppresseur)  d'un passage  allant dans "Wiki/History"  du menu du Wiki ci-dessus._
  
 Nous voulons proposer dans ce Wiki une méthode de travail pour que le "Think Tank" organise des connaissances (mots-clés, critères...) permettant de mieux définir l'écotourisme. 
