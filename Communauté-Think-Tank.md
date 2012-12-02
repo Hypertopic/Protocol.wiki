@@ -46,6 +46,6 @@ xxx ( à compléter)
 
 7) Indiquez votre nom de connexion et votre mot de passe pour le serveur http://argos2.hypertopic.org/ (Avec le slash final!)     
    
-![(Image pour l'étape 7)](http://www.flickr.com/photos/90465032@N05/8239393492/)   
+![(Image pour l'étape 7)](<a href="http://www.flickr.com/photos/90465032@N05/8239393492/" title="Image 6 - Configurer Lasuli by Atria UTT, on Flickr"><img src="http://farm9.staticflickr.com/8207/8239393492_8b8b394f76.jpg" width="400" height="481" alt="Image 6 - Configurer Lasuli"></a>)   
 
 [Télécharger le guide d'installation en .pdf](http://dl.dropbox.com/u/38395876/Installation%20et%20Configuration%20de%20Lasuli%20dans%20Firefox.pdf)
