@@ -1,3 +1,4 @@
+##Guide d'utilisation   
 
 ####Affichage du panneau latéral Lasuli     
    
@@ -78,7 +79,7 @@ Le point de vue permet de spécifier qui tague les textes car plusieurs personne
 
 -	Vous procéderez de la sorte à chaque fois que vous souhaitez créer une catégorie.
 
-**Tag des mots-clés **   
+**Tag des mots-clés**   
 Taguer des mots-clés consiste à sélectionner les mots qui paraissent le plus pertinents d’un point informationnel.
 
 -	Mettez en surbrillance un mot ou un ensemble de mots.
@@ -88,6 +89,25 @@ Taguer des mots-clés consiste à sélectionner les mots qui paraissent le plus 
 -	Sélectionnez l’option catégoriser avec Lasuli et choisissez la catégorie (nous avons ici choisi la catégorie les inputs pour enjeux du développement durable). Si aucune catégorie ne correspond cliquez sur les …
 
 ![(Image 14)](http://dl.dropbox.com/u/38395876/Lasuli_Utilisation/14.png)
+
+**Plusieurs points de vue**
+
+Vous pouvez aussi créer plusieurs points de vues et mots-clés dans un même document.
+
+
+- Par exemple, nous avons deux points de vues dans le documents ce-dessous:
+le point de vue de Samantha et celui de Jean-Pierre Cahier (sur les onglets).
+
+![(Image new1)](http://dl.dropbox.com/u/38395876/Lasuli_Utilisation/new1.png)   
+
+- Point de vue de Jean-Pierre
+
+![(Image new2)](http://dl.dropbox.com/u/38395876/Lasuli_Utilisation/new2.png)   
+
+- Point de vue de Samantha
+
+![(Image new3)](http://dl.dropbox.com/u/38395876/Lasuli_Utilisation/new3.png)   
+
 
 **Suppression d’un mot clé**
 
@@ -115,4 +135,3 @@ Vous pouvez vous servir des boutons situés en haut de page. Ces outils sont d�
 -	Si vous cliquez sur spécificités les mots très présents dans certains textes mais pas dans tous seront mis en valeur.
 -	Si vous cliquez sur raretés  les mots qu’on retrouve rarement dans les textes seront mis en valeur.
 -	Si vous cliquez sur segments répétés  les suites de mots qu’on retrouve dans plusieurs textes seront mises en valeur.
-
