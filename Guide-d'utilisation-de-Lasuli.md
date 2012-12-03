@@ -35,7 +35,7 @@ Cliquez dans la barre de menus sur l’onglet affichage puis choisissez panneau 
 
 ![(Image 6)](http://dl.dropbox.com/u/38395876/Lasuli_Utilisation/6.png)
 
--	Copiez le texte puis le coller dans la case speech. Si vous avez plusieurs paragraphes et que vous souhaitez conserver la présentation en paragraphes copier chaque paragraphe séparément dans un nouveau speech. Le cas échéant, le texte n’aura aucune mise en page.
+-	Copiez que les fragments de texte qui vous intéressent, et puis les coller dans la case speech. Si vous avez plusieurs paragraphes et que vous souhaitez conserver la présentation en paragraphes copier chaque paragraphe séparément dans un nouveau speech. Le cas échéant, le texte n’aura aucune mise en page. 
 
 ![(Image 7)](http://dl.dropbox.com/u/38395876/Lasuli_Utilisation/7.png)
 
