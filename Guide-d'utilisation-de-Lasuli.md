@@ -90,7 +90,7 @@ Taguer des mots-clés consiste à sélectionner les mots qui paraissent le plus 
 
 ![(Image 14)](http://dl.dropbox.com/u/38395876/Lasuli_Utilisation/14.png)
 
-**Plusieurs points de vue**
+**Exemple: Plusieurs points de vue sur un document**
 
 Vous pouvez aussi créer plusieurs points de vues et mots-clés dans un même document.
 
