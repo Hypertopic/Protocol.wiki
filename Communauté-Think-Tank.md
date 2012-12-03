@@ -1,8 +1,8 @@
 ##  Bienvenue sur le Wiki Ecotourisme - Quelle organisation des connaissances  pour la communauté de l'écotourisme responsable? 
 
 ## Sommaire   
-####[Guide d'intallation de Lasuli dans Firefox](https://github.com/Hypertopic/Protocol/wiki/Guide-d'Installation-de-Lasuli-dans-Firefox)   
-####[Guide d'utilisation de Lasuli](https://github.com/Hypertopic/Protocol/wiki/Guide-d'utilisation-de-Lasuli)
+####[1. Guide d'intallation de Lasuli dans Firefox](https://github.com/Hypertopic/Protocol/wiki/Guide-d'Installation-de-Lasuli-dans-Firefox)   
+####[2. Guide d'utilisation de Lasuli](https://github.com/Hypertopic/Protocol/wiki/Guide-d'utilisation-de-Lasuli)
 
 ##Introduction   
 _(Nota) tous peuvent contribuer sur ce Wiki, il n'est pas nécessaire de "signer" ses interventions; si besoin chacun peut s'y retrouver et savoir qui est l'auteur ou le modificateur (ou même le suppresseur)  d'un passage  allant dans "Wiki/History"  du menu du Wiki ci-dessus._
