@@ -7,7 +7,7 @@
 - Un membre du projet devra se rendre sur la page de la communauté du projet **[thinktank.community.hypertopic.org](http://thinktank.community.hypertopic.org/invitation)**
 et ajouter le nouvel collaborateur dans l'onglet "Invitation"
 
-![(image 2)](http://dl.dropbox.com/u/38395876/Invitation/Image2.png)
+![(image 2)](http://dl.dropbox.com/u/38395876/Invitation/Image2new.png)
 
 - Il faut ensuite saisir le prénom, nom et l'adresse email du membre à ajouter.
 
