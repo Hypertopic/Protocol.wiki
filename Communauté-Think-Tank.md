@@ -1,11 +1,5 @@
 ##  Bienvenue sur le Wiki Ecotourisme - Quelle organisation des connaissances  pour la communauté de l'écotourisme responsable? 
 
-## Sommaire   
-#### 1. Introduction
-####[2. Guide d'utilisation de Lasuli](https://github.com/Hypertopic/Protocol/wiki/Guide-d'utilisation-de-Lasuli)
-####[3. Guide d'installation de Lasuli dans Firefox](https://github.com/Hypertopic/Protocol/wiki/Guide-d'Installation-de-Lasuli-dans-Firefox)   
-####[4. Inviter un autre membre dans la communauté](https://github.com/Hypertopic/Protocol/wiki/Inviter-un-membre-dans-la-communaut%C3%A9)
-
 ##Introduction   
 _(Nota) tous peuvent contribuer sur ce Wiki, il n'est pas nécessaire de "signer" ses interventions; si besoin chacun peut s'y retrouver et savoir qui est l'auteur ou le modificateur (ou même le suppresseur)  d'un passage  allant dans "Wiki/History"  du menu du Wiki ci-dessus._
  
@@ -23,5 +17,11 @@ en donnant des exemples concrets
 Quel document choisir ? Tout document qui vous semble pertinent pour les objectif du "Think Tank" !   
 xxx ( à compléter)
 ## 2) Installer Lasuli, créer votre point de vue et taguer un texte.   
-xxx ( à compléter)
+ xxx ( à compléter)   
+
+
+## Sommaire   
+####[1. Guide d'utilisation de Lasuli](https://github.com/Hypertopic/Protocol/wiki/Guide-d'utilisation-de-Lasuli)
+####[2. Guide d'installation de Lasuli dans Firefox](https://github.com/Hypertopic/Protocol/wiki/Guide-d'Installation-de-Lasuli-dans-Firefox)   
+####[3. Inviter un autre membre dans la communauté](https://github.com/Hypertopic/Protocol/wiki/Inviter-un-membre-dans-la-communaut%C3%A9)
      
