@@ -1,4 +1,3 @@
-###Présentation   
 
 **Dolomide** est une plateforme collaborative qui vous permet d'inviter n'importe quel membres sans l'aide de l'administrateur. 
 
