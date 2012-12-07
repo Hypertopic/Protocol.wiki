@@ -1,6 +1,7 @@
-
 ####Affichage du panneau latéral Lasuli     
    
+[Retourner à la page d'acceuil](https://github.com/Hypertopic/Protocol/wiki/Communaut%C3%A9-Think-Tank)
+
 Cliquez dans la barre de menus sur l’onglet affichage puis choisissez panneau latéral et enfin sélectionnez Lasuli (si votre barre de menus n’est pas présente appuyez sur la touche alt)   
 
 ![(Image 1)](http://dl.dropbox.com/u/38395876/Lasuli_Utilisation/image1.png)
@@ -138,3 +139,6 @@ Vous pouvez vous servir des boutons situés en haut de page. Ces outils sont d�
 -	Si vous cliquez sur spécificités les mots très présents dans certains textes mais pas dans tous seront mis en valeur.
 -	Si vous cliquez sur raretés  les mots qu’on retrouve rarement dans les textes seront mis en valeur.
 -	Si vous cliquez sur segments répétés  les suites de mots qu’on retrouve dans plusieurs textes seront mises en valeur.
+
+
+[Retourner à la page d'acceuil](https://github.com/Hypertopic/Protocol/wiki/Communaut%C3%A9-Think-Tank)
