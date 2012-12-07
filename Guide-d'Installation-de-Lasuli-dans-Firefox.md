@@ -10,8 +10,6 @@
 
 4) Après avoir installé Lasuli, il faut redémarrer Firefox.    
 
-
-[Retourner à la page d'acceuil](https://github.com/Hypertopic/Protocol/wiki/Communaut%C3%A9-Think-Tank)
    
 ![(Image pour l'étape 4)](http://dl.dropbox.com/u/38395876/Lasuli_Installation/Image%203%20-%20Redemarrer%20Firefox.png) 
 
@@ -27,4 +25,6 @@
    
 ![(Image pour l'étape 7)](http://dl.dropbox.com/u/38395876/Lasuli_Installation/Image%206%20-%20Configurer%20Lasuli.png)   
 
-[Télécharger le guide d'installation en .pdf](http://dl.dropbox.com/u/38395876/Installation%20et%20Configuration%20de%20Lasuli%20dans%20Firefox.pdf)
+[Télécharger le guide d'installation en .pdf](http://dl.dropbox.com/u/38395876/Installation%20et%20Configuration%20de%20Lasuli%20dans%20Firefox.pdf)   
+
+[Retourner à la page d'acceuil](https://github.com/Hypertopic/Protocol/wiki/Communaut%C3%A9-Think-Tank)
