@@ -23,5 +23,6 @@ xxx ( à compléter)
 ## Sommaire   
 ####[1. Guide d'utilisation de Lasuli](https://github.com/Hypertopic/Protocol/wiki/Guide-d'utilisation-de-Lasuli)
 ####[2. Guide d'installation de Lasuli dans Firefox](https://github.com/Hypertopic/Protocol/wiki/Guide-d'Installation-de-Lasuli-dans-Firefox)   
-####[3. Inviter un autre membre dans la communauté](https://github.com/Hypertopic/Protocol/wiki/Inviter-un-membre-dans-la-communaut%C3%A9)
+####[3. [Vidéo] Présentation de Lasuli et Cassandre](http://www.youtube.com/watch?v=CLegB-gioyE)   
+####[4. Inviter un autre membre dans la communauté](https://github.com/Hypertopic/Protocol/wiki/Inviter-un-membre-dans-la-communaut%C3%A9)
      
