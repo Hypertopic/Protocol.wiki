@@ -81,13 +81,173 @@ Pour associer un corpus à un cadre d'analyse, il faut disposer d'un corpus et d
 
 Il vous suffit ensuite de vous rendre sur la page d'accueil de Cassandre et de suivre le lien [http://www.cassandre.ulg.ac.be/associate.php Associate]. Vous disposez alors de la liste des associations déjà opérées (avec la possibilité de les supprimer) ainsi que d'un menu déroulant vous permettant d'associer l'un de vos corpus à l'un de vos cadres d'analyse.
 
-= Usage de Cassandre =
+= Usage de Porphyry =
 
-La plateforme Hypertopic est composée de serveurs (Argos et Cassandre), de deux clients (Porphyry & Agorae) et d'un module pour Firefox (LaSuli).
-[[clients_servers_02.png|width=299px|Serveurs et clients Hypertopic]]
+Pour déposer les textes, nous nous connectons au serveur Cassandre avec un Navigateur (Firefox). Pour manipuler les registres, nous utilisons par contre un autre programme : Porphyry conçu par Aurélien Bénel. 
 
-* Visualiser les textes, leurs propriétés lexicométriques et créer des registres avec [[Lasuli_et_Cassandre|LaSuli]]
-* Manipuler les registres avec [[Porphyry_et_Cassandre|Porphyry]]
+==Installation de Porphyry==
+[[Porphyry_download_01.png|width=320px|Installation de Porphyry]]
+* Vérifiez que [http://java.com/fr/ Java 6] est installé sur votre ordinateur. 
+* Ouvrez un navigateur
+** Sous Mac OS X : Safari.
+** Sous Windows : Firefox.
+* Java 6 doit être installé sur votre ordinateur. N'installez pas Java 7. Ne mettez pas à jour Java 6, même si votre ordinateur vous y invite. 
+* Suivez le lien correspondant au serveur que vous souhaitez utiliser :
+** Cassandre à l' [http://porphyry.sf.net/.jnlp?http://www.cassandre.ulg.ac.be/ Université de Liège]
+* Porphyry se télécharge (voir Figure), puis son icône apparaît sur le bureau. Aucune autre installation n'est nécessaire.
+
+NB: Si vous rencontrez un problème, voyez comment [[#R.C3.A9-installation_de_Porphyry|ré-installer Porphyry]].
+
+===Où entrer l'adresse du serveur ?===
+Si vous éprouvez des difficultés à manipuler Porphyry, voici [http://cassandre-qda.sourceforge.net/porphyry.php une page vous guidant pas à pas].
+
+==Débuter avec Porphyry==
+===Comment créer un analyste ?===
+
+Pour utiliser Cassandre, vous devez préalablement vous 'enregistrer', c'est à dire 
+#[[#Comment_cr.C3.A9er_un_compte_.3F|créer un compte d'utilisateur]], puis
+#[[#Comment_cr.C3.A9er_un_cadre_d.27analyse_.3F|créer (au moins) un cadre d'analyse]] (aussi appelé point de vue).
+
+===Comment créer un compte ?===
+[[Porphyry_analyste_creer.jpg|width=320px|Créer un compte]]
+
+Vous ne réalisez la création d'un compte qu'une fois dans votre vie. 
+#Cliquez sur l'icône de Porphyry sur le bureau (si une telle icône n'existe pas encore, voyez [[#Installation_de_Porphyry|comment la créer]]). Une fenêtre (intitulée Portfolio) apparaît.
+#Empruntez le premier menu (intitulé "Analyste") et choisissez-y de "Créer...". Le système vous demande la confirmation du serveur sur lequel vous souhaitez créer ce compte (cette indication est pré-remplie, il suffit de répondre OK). 
+#Une boîte apparaît alors vous permettant de choisir l'identifiant de votre compte ainsi que votre nom (voir illustration). L'identifiant est votre identifiant Hypertopic (de la forme prenom.nom).
+#La création s'exécute sans erreur, vous ne voyez rien : c'est normal. Porphyry ne se plaint que lorsque quelque chose tourne mal ;-) 
+#La prochaine chose que vous souhaiterez faire est sans doute de [[#Comment_cr.C3.A9er_un_cadre_d.27analyse_.3F|créer un cadre d'analyse]].
+
+==Manipulation du cadre d'analyse avec Porphyry==
+===Comment créer un cadre d'analyse ? ===
+
+[[Porphyry_viewpoint_creation.jpg|width=320px|Créer un cadre]]
+
+Vous ne réalisez la création d'un cadre d'analyse qu'une fois par projet de recherche. 
+#Cliquez sur l'icône de Porphyry sur le bureau (si une telle icône n'existe pas encore, voyez [[#Installation_de_Porphyry|comment la créer]]). Une fenêtre (intitulée Portfolio) apparaît.
+#Dans la fenêtre Portfolio de Porphyry, empruntez le deuxième menu (intitulé "Cadre d'analyse", "Point de vue" ou "Viewpoint" selon votre langue) et choisissez-y de "Créer...". Le système vous demande l'adresse du serveur sur lequel vous souhaitez créer ce cadre d'analyse (cette indication est pré-remplie, il suffit de répondre OK). 
+#Une boîte apparaît alors vous permettant de choisir quel utilisateur sera associé à ce cadre d'analyse (si vous n'apparaissez pas dans cette liste, veuillez préalablement [[#Comment_cr.C3.A9er_un_compte_.3F|vous enregister]]). Choisissez votre nom dans la liste déroulante, puis [OK].
+#Une dernière boîte vous permet de donner un nom à votre analyse : choisissez un intitulé explicite qui vous permettra de la distinguer des éventuelles autres analyses que vous seriez susceptibles de conduire. Idéalement, cet intitulé correspond à votre problématique. Un fois le nom choisi, confirmez via [OK]. Le cadre d'analyse est alors créé et ouvert dans le Portfolio; son nom apparaît en haut à gauche de la fenêtre. Avant d'envisager de [[#Comment_cr.C3.A9er_son_premier_registre_.3F|créer des registres]], il faut associer ce cadre d'analyse à un [[CassandreFAQ#Comment_d.C3.A9poser_de_nouveaux_textes_.3F|corpus de textes]], que vous aurez préalablement [[CassandreFAQ#Pr.C3.A9paration_des_textes|préparés]].
+
+===La fenêtre est vide, mon corpus a-t-il disparu ?=== 
+''Question de Manal''
+
+Le Portfolio contient la liste des fragments ou des sources dans lesquels apparaissent les marqueurs. Donc, lorsque vous créez un cadre d'analyse (par définition, ne contenant aucun marqueur), le Portfolio ne montre aucun texte. Cela ne signifie pas que le corpus est inexistant mais qu'aucun élément du cadre d'analyse ne le décrit. ''A fortiori'', si vous supprimez toutes les rubriques d'un cadre d'analyse, le Portfolio se vide également. Il vous suffit de [[#Comment_cr.C3.A9er_son_premier_registre_.3F|créer de nouvelles rubriques]] pour voir les éléments associés apparaître.
+
+===Comment ouvrir un cadre d'analyse ?===
+Si vous venez de créer votre cadre d'analyse, celui-ci est déjà ouvert. Si vous souhaitez ré-ouvrir le cadre d'analyse surlequel vous avez travaillé durant une session précédente, empruntez le menu "Cadre d'analyse", "Ouvrir...".
+
+===Comment créer son premier registre ?===
+
+Les registres et les marqueurs constituent ce que [[Porphyry]] appelle des "rubriques". Référez-vous à la [http://cassandre-qda.sourceforge.net/documentation.html#cadre documentation] pour plus d'explication sur la différence entre registres et marqueurs. 
+
+Les rubriques se créent via la fenêtre d'édition. Pour y accéder, empruntez le menu "Cadre d'analyse" et choisissez "Editer...". La liste des cadres d'analyses ouverts apparaît. Si cette liste est vide, c'est que aucun cadre n'est ouvert ([[#Comment_ouvrir_un_cadre_d.27analyse_.3F|ouvrez-en préalablement un]]). 
+
+Au sein de cette liste des cadres ouverts, choisissez celui qui accueillera vos "rubriques". Une fenêtre apparaît, comprenant toutes les rubriques déjà créées, listées par ordre alphabétique et organisées hiérarchiquement. Elle est vide si votre cadre d'analyse vient d'être créé.
+
+Une rubrique se crée via le menu "Cadre d'analyse", "créer". La première rubrique d'un cadre est toujours dite "isolée". Voyez ci-dessous comment [[#Comment_cr.C3.A9er_un_marqueur_sous_un_registre_.3F|créer un marqueur sous un registre existant]] ou [[#Comment_rassembler_plusieurs_marqueurs_sous_un_seul_et_m.C3.AAme_registre_.3F|rassembler différents marqueurs sous un nouveau registre]].
+
+===Comment rassembler plusieurs marqueurs sous un seul et même registre ? ===
+
+[[Porphyry_viewpoint.png|width=320px|Créer un registre]]
+Dans la fenêtre d'édition de  [[Porphyry]], sélectionner les marqueurs à rassembler et, via le menu, créer une rubrique générique. Et voilà, votre registre est créé.
+
+NB: Selon le système de votre ordinateur, sélectionner plusieurs registres à la fois requiert d'appuyer soit sur la touche <tt>ctrl</tt>, soit sur la touche <tt>majucule</tt>, soit sur la touche <tt>pomme</tt>.
+
+===Comment créer un marqueur sous un registre ?===
+
+Dans la fenêtre d'édition de [[Porphyry]], sélectionner le registre et, via le menu, créer une rubrique spécifique. Celle-ci se place directement sous le registre, et sera donc un marqueur de ce registre.
+
+===Comment mettre un registre sous un autre registre ?===
+
+
+Deux options sont possibles :
+
+# Via le menu : dans la fenêtre d'édition, sélectionner le registre et, via le menu, créer une rubrique générique. Cette rubrique deviendra parente de la rubrique sélectionnée.
+
+# Avec la souri : dans la fenêtre d'édition, sélectionner le registre (A) et le glissez sur le nom d'un autre registre (B). Un cadre ocre apparaît autour du registre B, signifiant que le registre B va devenir le parent de A. Lacher le bouton de la souris et patienter quelques secondes : le registre A apparaît maintenant sous le registre B, de manière indentée (décalé vers la droite). Il est désormais sous le registre B.
+
+===Quels sont les caractères spéciaux des marqueurs ?===
+
+Le seul caractère spécial à utiliser est .* (un point suivi d'une astérisque). Ces caractères permettent de faire la majeure partie des troncatures : 
+* <tt>.*isme</tt> attrape tous les mots qui se terminent par ''isme''.
+* <tt>mang.*</tt> attrape toutes les formes (conjuguées) du verbe ''manger''.
+
+===Comment changer la propriété d'un registre existant, de spécifique vers isolé ?===
+N'est-il pas possible de sélectionner le registre et de lui attribuer la propriété '''registre isolé'''?
+
+* Solution 1 : exécuter un glisser-déposer : sélectionner la rubrique que vous vouler isoler, la glisser vers l'extérieur de la fenêtre (la racine), y déposer la rubrique lorsqu'un cadre apparaît autour de la fenêtre. Etre patient : la rubrique se déplace à la racine.
+
+* Solution 2 : supprimer le registre pour le recréer ensuite... 
+
+Note terminologique : générique et spécifique caractérisent le lien entre deux rubriques. Une rubrique n'a donc pas de statut (générique/spécifique) en soi.
+
+===Comment exporter/sauvegarder un cadre d'analyse ?=== 
+
+[[freemind_floss_generated_by_porphyry.png|width=320px|Un cadre d'analyse traduit en carte cognitive]]
+Vous pouvez exporter votre cadre d'analyse via le menu Cadre d'analyse/Exporter. Il en résulte un fichier <tt>*.mm</tt> , disponible sur votre disque dur en tout temps.  Vous pouvez visualiser ce fichier grâce à [http://freemind.sourceforge.net/ FreeMind] (logiciel libre multiplateforme). Cette possibilité d'exportation offre de nombreux avantages : 
+* Le fichier résultant peut servir de sauvegarde personnelle.
+* Ouvert avec FreeMind, le cadre d'analyse prend la forme d'une carte cognitive (appréciée par certains d'entre nous)
+* FreeMind permet de nombreux format d'exportation (html, traitement de texte, image)... utile pour les articles, rapports et autres publications.
+
+== Signaler un bogue == 
+=== Rapport de bogue===
+
+Avant de crier au bug, vérifiez que les logiciels sont correctement configurés. Si le bogue persiste, les formulaires suivants vous permettent de le signaler :
+* Signaler un bug dans [https://github.com/Hypertopic/Cassandre/issues Cassandre]
+* Signaler un bug dans [https://github.com/Hypertopic/Porphyry/issues Porphyry]
+
+===Y'a un bug avec les flèches. Comment le résoudre ?===
+
+[[Porphyry_fleches_a.png|width=320px|Cassandre produit trop de flèches]]Cet affichage (voir illustration) n'est en effet pas désiré. Il semble que, lorsque l'on crée plusieurs marqueurs l'un à la suite de l'autre, Cassandre déstabilise le Portfolio de [[Porphyry]] et produise cet effet désagréable. Vous êtes invité à remplir une demande de correction [http://github.com/Hypertopic/Porphyry/issues sur le site adéquat] (issues).
+
+Ce problème d'affichage étant provoqué par l'édition du cadre d'analyse, on pourrait être tenté de fermer Porphyry puis de le relancer. Cette manipulation est toutefois coûteuse car le chargement du corpus prend pas mal de temps. Une solution alternative, et légère, consiste à fermer le cadre d'analyse, via le menu '''cadre d'analyse''' puis de le rouvrir. Le corpus ne doit pas alors être rechargé et l'affichage redevient normal.
+
+===Sous Mac OS X, les cadres d'analyse sont qualifiés de points de vue...===
+''Question de Jérémy''
+
+C'est un comportement normal : Porphyry présente des noms de menu différents selon la langue de l'ordinateur. Les Mac francophones utilisent la langue française hexagonale. Si vous souhaitez obtenir les "cadres d'analyse" tant attendus, il vous faut indiquer à votre Mac que vous parlez une variété linguistique 'belge' (et non pas française). 
+
+Voici comment faire (à vos risques et péril) : il suffit de créer un fichier de configuration <tt>~/.MacOSX/environment.plist</tt> doté du contenu suivant : 
+<blockquote><pre>
+ <?xml version=="1.0" encoding=="UTF-8"?>
+ <!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+ <plist version=="1.0">
+        <dict>
+            <key>LC_ALL</key>
+            <string>fr_BE.UTF-8</string>
+        </dict>
+ </plist>
+</pre></blockquote>
+
+Voici une des manières d'y parvenir en Terminal :
+
+<blockquote><pre>
+ cd ~
+ mkdir .MacOSX
+ pico .MacOSX/environment.plist
+</pre></blockquote>
+
+===L'icône de Porphyry a disparu du bureau === 
+
+Lors d'une mise à jour de votre ordinateur, l'icône pourrait disparaître. Pour la ré-installer, il suffit de suivre le lien qui vous a été donné lors de la formation. Si l'icône persistait à ne *pas* ré-apparaître deux options s'offre à vous
+
+* Vous pouvez utiliser le lien qui vous a été donné lors de la formation, à chaque fois que vous souhaitez lancer Porphyry. Celui-ci lance en effet Porphyry de la même manière que l'icône. Pour y avoir accès facilement, vous pourriez par exemple mettre ce lien en signet (bookmark) de votre navigateur (Firefox)
+* Si vous souhaitez restaurez l'icône, il est également possible de réinstaller Porphyry
+
+===Ré-installation de Porphyry === 
+
+Si vous rencontrez un problème avec Porphyry, il est possible de le réinstaller. Pour ce faire, il importe tout d'abord de le désinstaller puis, dans un second temps, de l'installer. Voici la procédure complète.
+
+# Désinstaller Porphyry
+## Accédez au Panneau de contrôle de Java (le chemin est différent d'un ordinateur à l'autre)
+##* Sous Mac OS X : <tt>/Applications/Utilitaires/Java/Java Web Start</tt>
+##* Windows : Panneau de configuration (affichage "classique") > Java > onglet <tt>Général</tt> > section <tt>Fichiers Internet Temporaires</tt> > bouton <tt>Afficher</tt>
+## Dans la fenêtre qui s'ouvre, sélectionnez Porphyry
+## Activez le bouton <tt>Supprimer les éléments sélectionnés</tt>
+## Fermez la fenêtre, puis cliquez sur OK
+# [[#Installation_de_Porphyry|Installez Porphyry]] via le lien qui vous a été donné lors de la formation.
+
 
 = Fonctions avancées = 
 
