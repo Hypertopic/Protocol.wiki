@@ -26,7 +26,8 @@ Corporate memory:
 Frequently asked questions
 --------------------------
 
-* [on texts analysis](wiki/Texts-analysis-FAQ),
+* [on reflexive texts analysis](wiki/Texts-analysis-FAQ),
+* [on semi-autotmatic texts analysis](wiki/Cassandre-1-FAQ) (FRENCH)
 * on pictures analysis,
 * on knowledge management.
 
