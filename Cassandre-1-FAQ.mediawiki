@@ -1,21 +1,17 @@
-Encodez ici les questions que vous vous posez : il suffit de vous identifier - en haut à droite - avec votre mot de passe hypertopic habituel. Chacun d'entre nous est libre d'encoder les réponses aux questions des autres. Christophe passe évidemment aussi de temps en temps ;-)
-
-<blockquote><pre>Cette page est (pour le moment du moins) réservée aux participants à la formation à Cassandre.
-Merci de ne pas en diffuser l'adresse en dehors de ce cercle. </pre></blockquote>
+Voici la liste des questions posées à propos de Cassandre 1.0. La version 1.0 de Cassandre est la seule en production. La version 2.0 est actuellement en développement. Vous êtes donc vraisemblablement sur la bonne page. 
 
 =Préparation des textes=
 
 ==Comment mettre en forme le corpus ?==
-''Question de Françoise''
-Depuis la dernière mise à jour de Cassandre, la préparation des textes a été considérablement simplifiée : 
+Depuis la sortie de Cassandre, la préparation des textes a été considérablement simplifiée : 
 * Chaque ''source'' est un texte séparé. Autrement dit, par exemple, dans le cas d'un corpus d'entretiens, chaque transcription d'entretien constitue une source séparée.  
 * Cassandre considère que '''la première phrase d'un texte est son titre'''. Il est donc conseillé de faire suivre la première ligne de chaque fichier d'un point et d'un retour à la ligne (voir l'exemple ci-dessous). 
 
 <blockquote><pre>
 Cette ligne sera le titre.
  
-Le texte continue ensuite en echaînant les phrases et les paragraphes de manière libre. 
-Seul le cas des transcriptions d'échanges verbaux méritent un formattage particulier. 
+Le texte continue ensuite en enchaînant les phrases et les paragraphes de manière libre. 
+Seul le cas des transcriptions d'échanges verbaux méritent un formatage particulier. 
 (voir ci-dessous)
 </pre></blockquote>
 
@@ -43,15 +39,13 @@ Cassandre utilise un encodage de caractère universel et gère donc les caractè
 =Dépôt des textes=
 ==Comment créer un nouveau corpus==
 [[Cassandre_upload_01.png|width=480px|Créer un corpus]]
-# Surfer jusqu'au serveur Cassandre de votre choix. 
-#* à Liège (recommandé) : http://www.cassandre.ulg.ac.be/
-#* à Bruxelles (non maintenu) : http://cassandre.ulb.ac.be/
-# Suivez le lien [http://www.cassandre.ulg.ac.be/folder/ Upload New folder]
+# Surfer jusqu'au [http://www.cassandre.ulg.ac.be/ serveur Cassandre]
+# Suivez le lien [http://www.cassandre.ulg.ac.be/folder/ Créer un nouveau corpus]
 # Choisissez <tt>Create a new corpus</tt> et confirmez avec <tt>Next</tt>
 # Donnez un nom au corpus à créer <tt>Choose</tt>
 # Le formulaire vous conduit directement à la fenêtre de dépôt de texte, qui vous permet de commencer à alimenter le corpus nouvellement créé.
 
-'''Attention''' Pour accéder au corpus nouvellement créé, il faudra l'[[#Associer_un_corpus_.C3.A0_un_cadre_d.27analyse|associer à un cadre d'analyse]]. Cette opération ne doit être opérée qu'une fois par corpus. 
+'''Attention''' Pour accéder au corpus nouvellement créé, il faudra l'[[#wiki-Associer_un_corpus__un_cadre_danalyse|associer à un cadre d'analyse]]. Cette opération ne doit être opérée qu'une fois par corpus. 
 
 '''Vous pouvez commencer à déposer des textes, mais <font color="red">ceux-ci ne seront disponibles qu'une fois l'association opérée</font>. '''
 
@@ -64,18 +58,17 @@ Chaque utilisateur peut créer lui-même un corpus et l'alimenter de nouvelles s
  Attention, le dépôt d'un texte est irréversible. Soyez donc prudent avant de déposer un fichier. 
 
 Voici les étapes à suivre scrupuleusement : 
-# Surfer jusqu'au serveur Cassandre de votre choix. 
-#* à Liège : http://www.cassandre.ulg.ac.be/
-# Suivez le lien [http://www.cassandre.ulg.ac.be/folder/ Upload New file]
+# Surfer jusqu'au [http://www.cassandre.ulg.ac.be/ serveur Cassandre]
+# Suivez le lien [http://www.cassandre.ulg.ac.be/folder/ Déposer un nouveau texte]
 # Choisissez <tt>Complete an existing corpus</tt> et confirmez avec <tt>Next</tt>
 # Choisissez le corpus à alimenter et confirmez avec <tt>Choose</tt>
 # Copiez-collez le texte dans le cadre et confirmez via le bouton du bas de la page. <br>'''Patience''' L'indexation peut prendre plusieurs secondes (cela dépend de la longueur du texte)
 # Une fois que le processus est terminé, vous êtes conduit sur le texte lui-même tel qu'il est mis en forme par Cassandre. 
  
-Le fichier déposé est immédiatement disponible sous Cassandre. 
+Le texte déposé est immédiatement disponible sous Cassandre. 
 
 ==Comment lire les textes déposés ?==
-L'ensemble de vos textes sont accessibles [http://www.cassandre.ulg.ac.be/user/ sur votre compte] (à condition que votre cadre d'analyse soit déjà [[#Associer_un_corpus_.C3.A0_un_cadre_d.27analyse|associé]] à votre corpus).
+L'ensemble de vos textes sont accessibles [[http://www.cassandre.ulg.ac.be/user/|sur votre compte]] (à condition que votre cadre d'analyse soit déjà [[#wiki-Associer_un_corpus__un_cadre_danalyse|associé]] à votre corpus).
 
 Pour une lecture plus aisée (avec retour à la ligne en fin de fenêtre), vous pouvez installer le module complémentaire [https://addons.mozilla.org/en-US/firefox/addon/2351 Toggle Word Wrap]. Un fois ce module installé, vous activez le '''retour à la ligne''' automatique via <tt>Affichage/retour à la ligne</tt>.
 
@@ -83,17 +76,17 @@ Les informations lexicométriques (segments fréquents, répétés, spécifiques
 
 = Associer un corpus à un cadre d'analyse =
 Pour associer un corpus à un cadre d'analyse, il faut disposer d'un corpus et d'un cadre d'analyse. Si l'un des deux vous fait défaut, commencez par :
-# [[Porphyry_et_Cassandre#Comment_cr.C3.A9er_un_nouveau_corpus|créer un corpus]]
-# [[Porphyry_et_Cassandre#Comment_cr.C3.A9er_un_cadre_d.27analyse_.3F|créer un cadre d'analyse]]
+# [[#wiki-Comment_crer_un_nouveau_corpus|créer un corpus]]
+# [[Porphyry_et_Cassandre#wiki-Comment_creer_un_cadre_danalyse_.3F|créer un cadre d'analyse]]
 
-Il vous suffit ensuite de vous rendre sur la page d'accueil de Cassandre et de suivre le lien [http://www.cassandre.ulg.ac.be/associate.php Associate]. Vous disposez alors de la liste des associiations déjà opérées (avec la possibilité de les supprimer) ainsi que d'un menu déroulant vous permettant d'associer l'un de vos corpus à l'un de vos cadres d'analyse.
+Il vous suffit ensuite de vous rendre sur la page d'accueil de Cassandre et de suivre le lien [http://www.cassandre.ulg.ac.be/associate.php Associate]. Vous disposez alors de la liste des associations déjà opérées (avec la possibilité de les supprimer) ainsi que d'un menu déroulant vous permettant d'associer l'un de vos corpus à l'un de vos cadres d'analyse.
 
 = Usage de Cassandre =
 
-La plateforme Hypertopique est composée de serveurs (Argos et Cassandre), de deux clients (Porphyry & Agorae) et d'un module pour Firefox (LaSuli).
+La plateforme Hypertopic est composée de serveurs (Argos et Cassandre), de deux clients (Porphyry & Agorae) et d'un module pour Firefox (LaSuli).
 [[clients_servers_02.png|width=299px|Serveurs et clients Hypertopic]]
 
-* Visualier les textes, leurs propriétés lexicométriques et créer des registres avec [[Lasuli_et_Cassandre|LaSuli]]
+* Visualiser les textes, leurs propriétés lexicométriques et créer des registres avec [[Lasuli_et_Cassandre|LaSuli]]
 * Manipuler les registres avec [[Porphyry_et_Cassandre|Porphyry]]
 
 = Fonctions avancées = 
@@ -104,11 +97,10 @@ Des sources comme des entretiens, des forums de discussion ou des focus groups i
 
 Deux étapes sont nécessaires si vous voulez disposer d'une telle répartition des interventions. 
 
-# [[#Comment_g.C3.A9n.C3.A9rer_la_liste_des_interventions|Générer le fichier contenant la liste des interventions]]
-# [[#Comment_importer_les_interventions_de_diff.C3.A9rents_acteurs|Importer cette liste sur un serveur Argos]]
+# [[#wiki-Comment_gnrer_la_liste_des_interventions|Générer le fichier contenant la liste des interventions]]
+# [[#wiki-Distinguer_les_interventions_de_diffrents_acteurs|Importer cette liste sur un serveur Argos]]
 
 == Comment générer la liste des interventions ==
-''Question de Jeremy''
 
 Pour générer la liste des intervention de votre corpus, il suffit de suivre le lien : 
 
