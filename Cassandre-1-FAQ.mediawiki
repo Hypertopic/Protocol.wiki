@@ -42,7 +42,7 @@ Cassandre utilise un encodage de caractère universel et gère donc les caractè
 
 =Dépôt des textes=
 ==Comment créer un nouveau corpus==
-[[Image:Cassandre_upload_01.png|thumb|Créer un corpus]]
+[[Cassandre_upload_01.png|width=480px|Créer un corpus]]
 # Surfer jusqu'au serveur Cassandre de votre choix. 
 #* à Liège (recommandé) : http://www.cassandre.ulg.ac.be/
 #* à Bruxelles (non maintenu) : http://cassandre.ulb.ac.be/
@@ -56,9 +56,8 @@ Cassandre utilise un encodage de caractère universel et gère donc les caractè
 '''Vous pouvez commencer à déposer des textes, mais <font color="red">ceux-ci ne seront disponibles qu'une fois l'association opérée</font>. '''
 
 ==Comment déposer de nouveaux textes ?==
-[[Image:Cassandre_upload_02.png|thumb|Choix du corpus à alimenter]]
-[[Image:Cassandre_upload_03.png|thumb|Saisie du texte]]
-''Question de Véronique''
+[[Cassandre_upload_02.png|width=320px|Choix du corpus à alimenter]]
+[[Cassandre_upload_03.png|width=320px|Saisie du texte]]
 
 Chaque utilisateur peut créer lui-même un corpus et l'alimenter de nouvelles sources textuelles. 
 
@@ -84,7 +83,7 @@ Les informations lexicométriques (segments fréquents, répétés, spécifiques
 
 = Associer un corpus à un cadre d'analyse =
 Pour associer un corpus à un cadre d'analyse, il faut disposer d'un corpus et d'un cadre d'analyse. Si l'un des deux vous fait défaut, commencez par :
-# [[#Comment_cr.C3.A9er_un_nouveau_corpus|créer un corpus]]
+# [[Porphyry_et_Cassandre#Comment_cr.C3.A9er_un_nouveau_corpus|créer un corpus]]
 # [[Porphyry_et_Cassandre#Comment_cr.C3.A9er_un_cadre_d.27analyse_.3F|créer un cadre d'analyse]]
 
 Il vous suffit ensuite de vous rendre sur la page d'accueil de Cassandre et de suivre le lien [http://www.cassandre.ulg.ac.be/associate.php Associate]. Vous disposez alors de la liste des associiations déjà opérées (avec la possibilité de les supprimer) ainsi que d'un menu déroulant vous permettant d'associer l'un de vos corpus à l'un de vos cadres d'analyse.
@@ -92,7 +91,7 @@ Il vous suffit ensuite de vous rendre sur la page d'accueil de Cassandre et de s
 = Usage de Cassandre =
 
 La plateforme Hypertopique est composée de serveurs (Argos et Cassandre), de deux clients (Porphyry & Agorae) et d'un module pour Firefox (LaSuli).
-[[Image:clients_servers_02.png|center|Serveurs et clients Hypertopic]]
+[[clients_servers_02.png|width=299px|Serveurs et clients Hypertopic]]
 
 * Visualier les textes, leurs propriétés lexicométriques et créer des registres avec [[Lasuli_et_Cassandre|LaSuli]]
 * Manipuler les registres avec [[Porphyry_et_Cassandre|Porphyry]]
