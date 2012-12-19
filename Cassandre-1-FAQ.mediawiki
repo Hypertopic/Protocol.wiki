@@ -1,0 +1,154 @@
+Encodez ici les questions que vous vous posez : il suffit de vous identifier - en haut à droite - avec votre mot de passe hypertopic habituel. Chacun d'entre nous est libre d'encoder les réponses aux questions des autres. Christophe passe évidemment aussi de temps en temps ;-)
+
+<blockquote><pre>Cette page est (pour le moment du moins) réservée aux participants à la formation à Cassandre.
+Merci de ne pas en diffuser l'adresse en dehors de ce cercle. </pre></blockquote>
+
+=Préparation des textes=
+
+==Comment mettre en forme le corpus ?==
+''Question de Françoise''
+Depuis la dernière mise à jour de Cassandre, la préparation des textes a été considérablement simplifiée : 
+* Chaque ''source'' est un texte séparé. Autrement dit, par exemple, dans le cas d'un corpus d'entretiens, chaque transcription d'entretien constitue une source séparée.  
+* Cassandre considère que '''la première phrase d'un texte est son titre'''. Il est donc conseillé de faire suivre la première ligne de chaque fichier d'un point et d'un retour à la ligne (voir l'exemple ci-dessous). 
+
+<blockquote><pre>
+Cette ligne sera le titre.
+ 
+Le texte continue ensuite en echaînant les phrases et les paragraphes de manière libre. 
+Seul le cas des transcriptions d'échanges verbaux méritent un formattage particulier. 
+(voir ci-dessous)
+</pre></blockquote>
+
+===Le cas des transcriptions d'échanges verbaux===
+* Dans le cas de transcription de l'oral (conversation, déclaration publique, discours politique, entretien,...), l'ensemble des dires est consigné. La transcription - intégrale - ne recourt à aucune abréviation. 
+*#Les points de suspension (...) ne sont '''pas''' utilisés pour les hésitations mais uniquement, comme ponctuation (forte) de fin de phrase (les phrases interrompues, par exemple). 
+*#La transcription ne recourt '''jamais''' aux deux points (:), qui sont réservés au changement de tour de parole (''cf'' ci-dessous). 
+* Si la transcription relate les dire de plusieurs locuteurs (entretien, conversation, focus group), le nom du locuteur est rappelé à chaque changement de tour de parole, de la manière suivante :
+*#La fin de chaque tour de parole est '''impérativement''' marqué par une ponctuation forte (<tt>.!?</tt>) et un passage à la ligne, ce qui permet de structurer le texte en paragraphe.
+*#Chaque tour de parole est introduit par le nom (ou le pseudonyme) du locuteur, en un '''seul''' mot et suivi d'un espace et de deux points (<tt>:</tt>). Si le nom (ou le pseudonyme) se compose de plusieurs mots, on veillera à les réunir par un caractère de soulignement (<tt>_</tt>). 
+<blockquote><pre>
+Jean Dupont, entretien du 5 décembre.
+ 
+Le_chercheur : Et vous acceptez donc de répondre à mes questions ?
+Jean_Dupont : Mais bien sûr.
+Le_chercheur : Mais alors répondez donc !
+Jean_Dupont : Je ne fais que cela...
+</pre></blockquote>
+
+=== Quels programmes utiliser pour préparer les textes ?===
+Les textes peuvent être préparés dans le programme de votre choix, qu'il s'agisse d'un ''éditeur de texte'' ou d'un traitement de texte. Lors de l'insertion dans Cassandre, toute les mises en forme nécessaires seront opérées par le logiciel sans que l'utilisateur ait à s'en soucier.
+
+Cassandre utilise un encodage de caractère universel et gère donc les caractères de la plupart des langues (anciennes et modernes). Le Umlaut (ö, ä, ü) et l'eszett (ß) - très fréquents en allemand - ne soulèvent aucune difficulté.
+
+=Dépôt des textes=
+==Comment créer un nouveau corpus==
+[[Image:Cassandre_upload_01.png|thumb|Créer un corpus]]
+# Surfer jusqu'au serveur Cassandre de votre choix. 
+#* à Liège (recommandé) : http://www.cassandre.ulg.ac.be/
+#* à Bruxelles (non maintenu) : http://cassandre.ulb.ac.be/
+# Suivez le lien [http://www.cassandre.ulg.ac.be/folder/ Upload New folder]
+# Choisissez <tt>Create a new corpus</tt> et confirmez avec <tt>Next</tt>
+# Donnez un nom au corpus à créer <tt>Choose</tt>
+# Le formulaire vous conduit directement à la fenêtre de dépôt de texte, qui vous permet de commencer à alimenter le corpus nouvellement créé.
+
+'''Attention''' Pour accéder au corpus nouvellement créé, il faudra l'[[#Associer_un_corpus_.C3.A0_un_cadre_d.27analyse|associer à un cadre d'analyse]]. Cette opération ne doit être opérée qu'une fois par corpus. 
+
+'''Vous pouvez commencer à déposer des textes, mais <font color="red">ceux-ci ne seront disponibles qu'une fois l'association opérée</font>. '''
+
+==Comment déposer de nouveaux textes ?==
+[[Image:Cassandre_upload_02.png|thumb|Choix du corpus à alimenter]]
+[[Image:Cassandre_upload_03.png|thumb|Saisie du texte]]
+''Question de Véronique''
+
+Chaque utilisateur peut créer lui-même un corpus et l'alimenter de nouvelles sources textuelles. 
+
+ Attention, le dépôt d'un texte est irréversible. Soyez donc prudent avant de déposer un fichier. 
+
+Voici les étapes à suivre scrupuleusement : 
+# Surfer jusqu'au serveur Cassandre de votre choix. 
+#* à Liège : http://www.cassandre.ulg.ac.be/
+# Suivez le lien [http://www.cassandre.ulg.ac.be/folder/ Upload New file]
+# Choisissez <tt>Complete an existing corpus</tt> et confirmez avec <tt>Next</tt>
+# Choisissez le corpus à alimenter et confirmez avec <tt>Choose</tt>
+# Copiez-collez le texte dans le cadre et confirmez via le bouton du bas de la page. <br>'''Patience''' L'indexation peut prendre plusieurs secondes (cela dépend de la longueur du texte)
+# Une fois que le processus est terminé, vous êtes conduit sur le texte lui-même tel qu'il est mis en forme par Cassandre. 
+ 
+Le fichier déposé est immédiatement disponible sous Cassandre. 
+
+==Comment lire les textes déposés ?==
+L'ensemble de vos textes sont accessibles [http://www.cassandre.ulg.ac.be/user/ sur votre compte] (à condition que votre cadre d'analyse soit déjà [[#Associer_un_corpus_.C3.A0_un_cadre_d.27analyse|associé]] à votre corpus).
+
+Pour une lecture plus aisée (avec retour à la ligne en fin de fenêtre), vous pouvez installer le module complémentaire [https://addons.mozilla.org/en-US/firefox/addon/2351 Toggle Word Wrap]. Un fois ce module installé, vous activez le '''retour à la ligne''' automatique via <tt>Affichage/retour à la ligne</tt>.
+
+Les informations lexicométriques (segments fréquents, répétés, spécifiques) sont, pour leur part, accessibles dès le lendemain du dépôt.
+
+= Associer un corpus à un cadre d'analyse =
+Pour associer un corpus à un cadre d'analyse, il faut disposer d'un corpus et d'un cadre d'analyse. Si l'un des deux vous fait défaut, commencez par :
+# [[#Comment_cr.C3.A9er_un_nouveau_corpus|créer un corpus]]
+# [[Porphyry_et_Cassandre#Comment_cr.C3.A9er_un_cadre_d.27analyse_.3F|créer un cadre d'analyse]]
+
+Il vous suffit ensuite de vous rendre sur la page d'accueil de Cassandre et de suivre le lien [http://www.cassandre.ulg.ac.be/associate.php Associate]. Vous disposez alors de la liste des associiations déjà opérées (avec la possibilité de les supprimer) ainsi que d'un menu déroulant vous permettant d'associer l'un de vos corpus à l'un de vos cadres d'analyse.
+
+= Usage de Cassandre =
+
+La plateforme Hypertopique est composée de serveurs (Argos et Cassandre), de deux clients (Porphyry & Agorae) et d'un module pour Firefox (LaSuli).
+[[Image:clients_servers_02.png|center|Serveurs et clients Hypertopic]]
+
+* Visualier les textes, leurs propriétés lexicométriques et créer des registres avec [[Lasuli_et_Cassandre|LaSuli]]
+* Manipuler les registres avec [[Porphyry_et_Cassandre|Porphyry]]
+
+= Fonctions avancées = 
+
+== Distinguer les interventions de différents acteurs ==
+
+Des sources comme des entretiens, des forums de discussion ou des focus groups impliquent des interventions de plusieurs acteurs. Il est possible de distinguer automatiquement ce qui revient à chacun de ceux-ci. Ceci ne fonctionne, bien entendu, que si vous avez respecté le [http://cassandre-qda.sourceforge.net/documentation.html#corpus:contenu format de transcription indiqué dans la documentation].
+
+Deux étapes sont nécessaires si vous voulez disposer d'une telle répartition des interventions. 
+
+# [[#Comment_g.C3.A9n.C3.A9rer_la_liste_des_interventions|Générer le fichier contenant la liste des interventions]]
+# [[#Comment_importer_les_interventions_de_diff.C3.A9rents_acteurs|Importer cette liste sur un serveur Argos]]
+
+== Comment générer la liste des interventions ==
+''Question de Jeremy''
+
+Pour générer la liste des intervention de votre corpus, il suffit de suivre le lien : 
+
+<tt> http://cassandre.universite.be/ actantiel/ nom_de_votre_corpus/</tt>
+
+Le système vous propose alors d'enregistrer un fichier Freemind sur votre disque dur. 
+
+<blockquote><pre>
+Vous pouvez éventuellement le visualiser avec Freemind.
+</pre></blockquote>
+
+== Comment importer les interventions de différents acteurs ==
+
+Si vous souhaitez croiser l'identification des interventions aux analyses effectuées avec Cassandre, il vous faut importer le fichier des interventions dans un serveur Argos. Voici comment faire.
+
+# Lancer Porphyry avec l'icône habituelle sur le bureau
+# Le serveur Argos est distinct du serveur Cassandre. Il vous faut donc également y créer un nouveau compte utilisateur (Analyste / Créer). La boîte de dialogue suivante vous propose, comme toujours, de vous connecter à l'adresse du serveur Cassandre. Ne valider pas cette adresse. Ajouter simplement à la fin de celle-ci "argos/" (sans les guillemets) puis valider en appuyant sur OK. 
+# Ensuite, suivez le menu Cadre d'analyse, importer. Vérifiez bien, à nouveau que l'adresse de la boîte de dialogue se termine par "argos/". Validez. 
+# Une boîte dotée d'un menu déroulant vous permet de choisir votre nom dans la liste des utilisateurs de ce serveur. 
+# Un explorateur de fichier vous permet ensuite de choisir le fichiez Freemind sauvé sur votre disque dur. Répondez OUI à la question "Importer également les références aux items ?". 
+# Cette importation peut prendre du temps ! Une fois l'importation terminée, un cadre d'analyse est ouvert comportant les différents noms (ou pseudonymes) des intervenants de votre corpus corpus (tant qu'un tel cadre ne s'ouvre pas, c'est que l'importation n'est pas terminée).
+# Vous pouvez ouvrir ce cadre simultanément avec votre cadre d'analyse habituel.
+
+= Suggestions =
+== Pouvoir, comme dans Weft-QDA ou NVivo, sélectionner un passage sans identifier de marqueur==
+''Question de Anne ''
+
+Cette option est possible via Argos. Pour ce faire, configurer LaSuli pour qu'il se connecte à un serveur Argos.
+
+*# Service Hypertopic : insérez l'adresse d'un serveur Argos :
+*#* http://argos.hypertopic.org/
+*#* http://www.cassandre.ulg.ac.be/argos/ (déconseillé : ancienne version)
+*# User/Password : insérer vos noms d'utilisateurs et mot de passe Hypertopic habituels 
+*# Serveur WebDAV : Laissez les valeurs par défaut. 
+
+Ensuite, pour créer votre première annotation,
+# De la fenêtre Firefox de visualisation de textes, ouvrez LaSuli (Affichage, Panneau latéral)
+# Si c'est votre première utilisation, il vous faut créer un nouveau cadre d'analyse via l'onglet + à droite de l'onglet document. Saisissez un nom qui qualifie votre perspective (par exemple, "Sociologie de la famille" ou "Psychologie du jeu") et créez le avec le bouton Create. 
+# Au sein de ce cadre d'analyse, vous pouvez ajouter des catégories d'annotations sous le label "Analyses". 
+# Sélectionnez, dans le texte, le passage que vous souhaitez analyser et, grâce au clic droite, attribuez-lui la catégorie de votre choix.
+
+Pour les annotations suivantes, il n'est évidemment plus nécessaire de créer de cadre d'analyse (point 2)
