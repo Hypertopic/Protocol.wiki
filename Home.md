@@ -27,7 +27,7 @@ Frequently asked questions
 --------------------------
 
 * [on reflexive texts analysis](wiki/Texts-analysis-FAQ),
-* [on semi-autotmatic texts analysis](wiki/Cassandre-1-FAQ) (FRENCH)
+* [on semi-automatic texts analysis](wiki/Cassandre-1-FAQ) (FRENCH)
 * on pictures analysis,
 * on knowledge management.
 
