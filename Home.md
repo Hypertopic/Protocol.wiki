@@ -16,7 +16,7 @@ Software prototypes complying with this approach have been tested within differe
 Software Suite
 --------------
 
-The Hypertopic software suite is built around the management of contradictory viewpoints on shared items (with [Argos](https://github.com/Hypertopic/Argos)). 
+The core of the Hypertopic software suite is the management of contradictory viewpoints on shared items (with [Argos](https://github.com/Hypertopic/Argos)). 
 Those viewpoints are expressed by users in a semi-formal way through building multi-dimensional catalogues (with [Agorae](https://github.com/Hypertopic/Agorae)) or annotating texts or pictures (with [LaSuli](https://github.com/Hypertopic/LaSuli)).
 Then they can be compared on shared corpora (with [Porphyry](https://github.com/Hypertopic/Porphyry)).
 
