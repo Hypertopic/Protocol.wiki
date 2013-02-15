@@ -24,7 +24,7 @@ Then they can be compared on shared corpora (with [Porphyry](https://github.com/
 
 Because items require special features depending on their types, we developed [Cassandre](https://github.com/Hypertopic/Cassandre) for texts, [Steatite](https://github.com/Hypertopic/Steatite) for pictures, [Tiré-à-part](https://github.com/benel/Tire-a-part) for scientific papers, and [Argile](https://github.com/cahier/Argile-Forum) for design forums.
 
-All of these software parts are tied together owing to the Hypertopic Protocol.
+All of these software parts are tied together owing to the [Hypertopic Protocol](https://github.com/Hypertopic/Protocol/blob/master/README.md).
 
 Case studies
 ------------
