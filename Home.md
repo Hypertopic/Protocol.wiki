@@ -16,12 +16,12 @@ Software prototypes complying with this approach have been tested within differe
 Software Suite
 --------------
 
+The Hypertopic software suite is built around the management of contradictory viewpoints on shared items (with the [Argos](https://github.com/Hypertopic/Argos) server). 
+Those viewpoints are expressed by users in a semi-formal way through building multi-dimensional catalogues (with [Agorae](https://github.com/Hypertopic/Agorae)) or annotating texts with [LaSuli](https://github.com/Hypertopic/LaSuli)).
+Then they can be compared on shared corpora (with [Porphyry](https://github.com/Hypertopic/Porphyry)).
+
 ![Hypertopic suite](wiki/hypertopic_suite.png)
 
-[Argos](https://github.com/Hypertopic/Argos)
-[Agorae](https://github.com/Hypertopic/Agorae)
-[LaSuli](https://github.com/Hypertopic/LaSuli)
-[Porphyry](https://github.com/Hypertopic/Porphyry)
 [Cassandre](https://github.com/Hypertopic/Cassandre)
 [Steatite](https://github.com/Hypertopic/Steatite)
 [Tiré-à-part](https://github.com/benel/Tire-a-part)
