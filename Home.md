@@ -72,11 +72,6 @@ Protocol specification
 * [v2](https://github.com/Hypertopic/Protocol/blob/master/README.md)
 * [Migration roadmap](wiki/Roadmap)
 
-Software sources
-----------------
-
-* [Hypertopic suite](https://github.com/Hypertopic/)
-
 Other social semantic Web software
 ----------------------------------
 
