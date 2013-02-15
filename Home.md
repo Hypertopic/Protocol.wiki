@@ -16,16 +16,18 @@ Software prototypes complying with this approach have been tested within differe
 Software Suite
 --------------
 
-The Hypertopic software suite is built around the management of contradictory viewpoints on shared items (with the [Argos](https://github.com/Hypertopic/Argos) server). 
-Those viewpoints are expressed by users in a semi-formal way through building multi-dimensional catalogues (with [Agorae](https://github.com/Hypertopic/Agorae)) or annotating texts with [LaSuli](https://github.com/Hypertopic/LaSuli)).
+The Hypertopic software suite is built around the management of contradictory viewpoints on shared items (with [Argos](https://github.com/Hypertopic/Argos)). 
+Those viewpoints are expressed by users in a semi-formal way through building multi-dimensional catalogues (with [Agorae](https://github.com/Hypertopic/Agorae)) or annotating texts or pictures (with [LaSuli](https://github.com/Hypertopic/LaSuli)).
 Then they can be compared on shared corpora (with [Porphyry](https://github.com/Hypertopic/Porphyry)).
 
 ![Hypertopic suite](wiki/hypertopic_suite.png)
 
-[Cassandre](https://github.com/Hypertopic/Cassandre)
-[Steatite](https://github.com/Hypertopic/Steatite)
-[Tiré-à-part](https://github.com/benel/Tire-a-part)
-[Argile](https://github.com/cahier/Argile-Forum)
+Because items require special features depending on their types, we developed:
+
+* [Cassandre](https://github.com/Hypertopic/Cassandre) for texts,
+* [Steatite](https://github.com/Hypertopic/Steatite) for pictures,
+* [Tiré-à-part](https://github.com/benel/Tire-a-part) for scientific papers,
+* [Argile](https://github.com/cahier/Argile-Forum) for design forums.
 
 Case studies
 ------------
