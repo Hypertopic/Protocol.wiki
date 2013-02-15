@@ -16,6 +16,8 @@ Software prototypes complying with this approach have been tested within differe
 Software Suite
 --------------
 
+![Hypertopic suite](hypertopic_suite.png)
+
 [Argos](https://github.com/Hypertopic/Argos)
 [Agorae](https://github.com/Hypertopic/Agorae)
 [LaSuli](https://github.com/Hypertopic/LaSuli)
