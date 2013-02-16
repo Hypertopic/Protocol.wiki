@@ -26,7 +26,7 @@ Voici les étapes à suivre scrupuleusement :
     - `Lieu` : lieu où s'est déroulé l'entretien
     - `Groupe` : consignez votre numéro de groupe (ne vous trompez pas)
     - `Date` : date à laquelle l'entretien à été réalisé ```Exemple : 26/1/2012```
-    - `Transcription` : nom et prénom de la personne qui a transcrit l'entretien (il ne s'agit ''pas'' de la même personne que `Titre`). 
+    - `Transcription` : nom et prénom de la personne qui a transcrit l'entretien (il ne s'agit **pas** de la même personne que `Titre`). 
 ``` Exemple : Lynch Harold```
 1. Actionnez le bouton "Enregistrer les attributs".
 1. Le formulaire de saisie de l'entretien apparaît.
@@ -43,11 +43,11 @@ Si vous devez fermer Firefox avant d'avoir terminé la retranscription, enregist
 Avant de commencer
 ------------------
 La première étape consiste à installer et configurer le module d'étiquetage, appelé ''LaSuli''.
-* Ouvrez ce guide dans un `autre` navigateur que Firefox (Internet Explorer sous PC; Safari sous Mac). Vous éviterez ainsi de recharger les annotations à chaque changement de fenêtre ou d'onglet.
+* Ouvrez ce guide dans un **autre** navigateur que Firefox (Internet Explorer sous PC; Safari sous Mac). Vous éviterez ainsi de recharger les annotations à chaque changement de fenêtre ou d'onglet.
 * Lancez `Firefox`.
 * Ensuite, [téléchargez LaSuli](https://hypertopic.s3.amazonaws.com/lasuli.xpi) et `autorisez` son installation.
 * Dans le menu de Firefox, choisissez l'`affichage` du `panneau latéral` LaSuli. 
-* En bas à droite du panneau latéral, cliquez sur l'icône représentant des `outils` [[lasuli_settings_icon.png]]. Indiquez votre nom de connexion et votre mot de passe pour le serveur `<nowiki>http://argos2.hypertopic.org/</nowiki>` (n'oubliez pas le slash `/` à la fin de l'adresse de ce serveur). 
+* En bas à droite du panneau latéral, cliquez sur l'icône représentant des `outils` [[lasuli_settings_icon.png]]. Indiquez votre nom de connexion et votre mot de passe pour le serveur `http://argos2.hypertopic.org/` (n'oubliez pas le slash `/` à la fin de l'adresse de ce serveur). 
 [[lasuli_settings.png]]
 * Si vous avez oublié votre mot de passe, demandez à votre encadrant de travaux pratiques de vous inviter à nouveau.
 
@@ -70,10 +70,11 @@ Assurez vous d'avoir une version à jour de Lasuli : `Outils>Modules complément
 * En cliquant dans LaSuli sur la couleur d'une étiquette, vous pouvez la nommer.
 * Continuez l'analyse en essayant de garder un nombre raisonnable d'étiquettes. Notez que vous pouvez également déplacer un fragment d'une étiquette vers une autre.
 
-`ATTENTION`
+**ATTENTION**
+
 * Lorsque LaSuli est ouvert, n'ouvrez qu'une seule fenêtre de Firefox (et qu'un seul onglet) à la fois
 * Lorsque votre navigation n'a rien à voir avec le cours, pensez à FERMER LaSuli de sorte que votre navigation reste privée.
-* Si vous vous trompez de nom de connexion ou de mot de passe, ne les corriger `pas` dans la fenêtre de dialogue mais directement dans le panneau de configuration de LaSuli (via le menu `Outils` [[lasuli_settings_icon.png]]).
+* Si vous vous trompez de nom de connexion ou de mot de passe, ne les corrigez **pas** dans la fenêtre de dialogue mais directement dans le panneau de configuration de LaSuli (via le menu `Outils` [[lasuli_settings_icon.png]]).
 * Si un décalage de fragments apparaît, veillez à immédiatement rafraîchir la page. 
 En cas de doute, fermez LaSuli et Firefox puis relancez-les.
 
