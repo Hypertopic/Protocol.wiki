@@ -28,10 +28,10 @@ Voici les étapes à suivre scrupuleusement :
     - `Date` : date à laquelle l'entretien à été réalisé ```Exemple : 26/1/2012```
     - `Transcription` : nom et prénom de la personne qui a transcrit l'entretien (il ne s'agit **pas** de la même personne que `Titre`). 
 ``` Exemple : Lynch Harold```
-1. Actionnez le bouton "Enregistrer les attributs".
+1. Actionnez le bouton `Enregistrer les attributs`.
 1. Le formulaire de saisie de l'entretien apparaît.
 1. Saisissez votre premier tour de parole : dans le champ `Acteur`, saisissez `Chercheur` et dans le champ `Tour de parole`, saisissez ce que vous avez dit.
-1. Le bouton permettant d' `Ajoutez un tour de parole` se situe au bas de la page. Dans le champ `Acteur`, saisissez `Informateur` et dans le champ `Tour de parole`, saisissez ce que l'informateur vous a dit.
+1. Le bouton permettant d' `Ajouter un tour de parole` se situe au bas de la page. Dans le champ `Acteur`, saisissez `Informateur` et dans le champ `Tour de parole`, saisissez ce que l'informateur vous a dit.
 1. Et ainsi de suite jusqu'à la fin de l'entretien (voyez plus bas, à gauche, une illustration de l'apparence du formulaire)
 
 Lorsque vous avez terminé la transcription, pensez à sauvegarder votre travail (bouton `Tour de parole`). Une fois sauvegardé, l'entretien apparaît, correctement mis en forme (voyez plus bas, à droite, une illustration de l'apparence de l'entretien mis en forme). Relisez-le pour vérifier que l'orthographe est correcte. Si vous repérez une coquille, utilisez le bouton `Éditer` (au bas de la page) pour la corriger.
@@ -73,7 +73,7 @@ Assurez vous d'avoir une version à jour de Lasuli : `Outils>Modules complément
 **ATTENTION**
 
 * Lorsque LaSuli est ouvert, n'ouvrez qu'une seule fenêtre de Firefox (et qu'un seul onglet) à la fois
-* Lorsque votre navigation n'a rien à voir avec le cours, pensez à FERMER LaSuli de sorte que votre navigation reste privée.
+* Lorsque votre navigation n'a rien à voir avec le cours, pensez à **fermer** LaSuli de sorte que votre navigation reste privée.
 * Si vous vous trompez de nom de connexion ou de mot de passe, ne les corrigez **pas** dans la fenêtre de dialogue mais directement dans le panneau de configuration de LaSuli (via le menu `Outils` [[lasuli_settings_icon.png]]).
 * Si un décalage de fragments apparaît, veillez à immédiatement rafraîchir la page. 
 En cas de doute, fermez LaSuli et Firefox puis relancez-les.
