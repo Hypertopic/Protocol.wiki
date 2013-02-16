@@ -16,13 +16,13 @@ Software prototypes complying with this approach have been tested within differe
 Software Suite
 --------------
 
-The core of the Hypertopic software suite is the management of contradictory viewpoints on shared items (with [Argos](https://github.com/Hypertopic/Argos)). 
-Those viewpoints are expressed by users in a semi-formal way through building multi-dimensional catalogues (with [Agorae](https://github.com/Hypertopic/Agorae)) or annotating texts or pictures (with [LaSuli](https://github.com/Hypertopic/LaSuli)).
-Then they can be compared on shared corpora (with [Porphyry](https://github.com/Hypertopic/Porphyry)).
+The core of the Hypertopic software suite is the management of contradictory viewpoints on shared items (with [Argos](https://github.com/Hypertopic/Argos/wiki)). 
+Those viewpoints are expressed by users in a semi-formal way through building multi-dimensional catalogues (with [Agorae](https://github.com/Hypertopic/Agorae/wiki)) or annotating texts or pictures (with [LaSuli](https://github.com/Hypertopic/LaSuli/wiki)).
+Then they can be compared on shared corpora (with [Porphyry](https://github.com/Hypertopic/Porphyry/wiki)).
 
 ![Hypertopic suite](wiki/hypertopic_suite.png)
 
-Because items require special features depending on their types, we developed [Cassandre](https://github.com/Hypertopic/Cassandre) for texts, [Steatite](https://github.com/Hypertopic/Steatite) for pictures, [Tiré-à-part](https://github.com/benel/Tire-a-part) for scientific papers, and [Argile](https://github.com/cahier/Argile-Forum) for design forums.
+Because items require special features depending on their types, we developed [Cassandre](https://github.com/Hypertopic/Cassandre/wiki) for texts, [Steatite](https://github.com/Hypertopic/Steatite/wiki) for pictures, [Tiré-à-part](https://github.com/benel/Tire-a-part/wiki) for scientific papers, and [Argile](https://github.com/cahier/Argile-Forum/wiki) for design forums.
 
 All of these software parts are tied together owing to the [Hypertopic Protocol](https://github.com/Hypertopic/Protocol/blob/master/README.md).
 
