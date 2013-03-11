@@ -4,7 +4,7 @@ Our priority is to finish the migration from Hypertopic v1 to Hypertopic v2 so t
 <tr><th>Feature</th><th>Progress</th></tr>
 <tr><td>LaSuli/Argos integration</td><td>* * *</td></tr>
 <tr><td>LaSuli/Cassandre & Steatite integration</td><td>* *</td></tr>
-<tr><td>Porphyry/Argos, Cassandre & Steatite integration</td><td>* * + emulation</td></tr>
+<tr><td>Porphyry/Argos, Cassandre & Steatite integration</td><td>* *</td></tr>
 <tr><td>Agorae/Argos integration</td><td>* * *</td></tr>
 </table>
 
