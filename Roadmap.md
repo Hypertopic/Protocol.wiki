@@ -3,7 +3,7 @@ Our priority is to finish the migration from Hypertopic v1 to Hypertopic v2 so t
 <table>
 <tr><th>Feature</th><th>To do</th></tr>
 <tr><td>LaSuli/Argos integration</td><td>Done</td></tr>
-<tr><td>LaSuli/Cassandre integration</td>Highlight a fragment as a pattern</td></tr>
+<tr><td>LaSuli/Cassandre integration</td><td>Highlight a fragment as a pattern</td></tr>
 <tr><td>LaSuli/* integration</td><td><a href="https://github.com/Hypertopic/LaSuli/issues/14">Issue #14</a></td></tr>
 <tr><td>Porphyry/* integration</td><td>Set up known services</td></tr>
 <tr><td>Agorae/Argos integration</td><td>Done</td></tr>
