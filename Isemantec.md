@@ -66,4 +66,4 @@ Hence the user can visualize the history of one of them (see Fig. 9), and can ch
 References
 ----------
 
-Chao Zhou, *[Scaling up the Socio-semantic Web: Application protocol and user interfaces](http://publications.tech-cico.fr/322e2d467a5b0e1a56fbba3f19000665)*, PhD thesis, Université de technologie de Troyes, 2009.
+Chao Zhou, *[Scaling up the Socio-semantic Web: Application protocol and user interfaces](http://publications.icd.utt.fr/322e2d467a5b0e1a56fbba3f19000665)*, PhD thesis, Université de technologie de Troyes, 2009.
