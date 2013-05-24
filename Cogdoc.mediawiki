@@ -40,4 +40,4 @@ However, because education cannot be replaced by the `wisdom of crowds', intersu
 
 == References ==
 
-Aurélien Bénel, Chao Zhou, Jean-Pierre Cahier. [http://publications.tech-cico.fr/71376a63935238483d1e86d569000d5b Beyond Web 2.0... And Beyond the Semantic Web]. In: Randall, David; Salembier, Pascal (Eds.). ''From CSCW to Web 2.0: European Developments in Collaborative Design''. Springer Verlag. 2010. p. 155-171.
+Aurélien Bénel, Chao Zhou, Jean-Pierre Cahier. [http://publications.icd.utt.fr/71376a63935238483d1e86d569000d5b Beyond Web 2.0... And Beyond the Semantic Web]. In: Randall, David; Salembier, Pascal (Eds.). ''From CSCW to Web 2.0: European Developments in Collaborative Design''. Springer Verlag. 2010. p. 155-171.
