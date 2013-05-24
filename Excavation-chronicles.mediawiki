@@ -13,10 +13,10 @@ A second class of information concerns what is implicit or should be discussed. 
 
 == Learn more ==
 
-* [http://publications.tech-cico.fr/e737b2eb9d88b15fad5cad731e61e41e An alternative to thesaurus and automatic indexing] p.6-10
-* [http://publications.tech-cico.fr/e737b2eb9d88b15fad5cad731e629a82 Which semantics for scholarly publications?]
-* [http://publications.tech-cico.fr/e737b2eb9d88b15fad5cad731e648234 A corpus with multiple structures (FR)] p.6-7
-* [http://publications.tech-cico.fr/3a62661aaac86392d9dbc5dfad06333f The chronicles in diachrony (FR)] p.14-16
-* [http://publications.tech-cico.fr/ce329c153e7b8873a03ec0284701e69c Linking site names in the chronicles (FR)] p.8-9
-* [http://publications.tech-cico.fr/3a62661aaac86392d9dbc5dfad068974 Summary of the case study (FR)] ch.9
-* Misc: [http://publications.tech-cico.fr/e737b2eb9d88b15fad5cad731e631cac 1] [http://publications.tech-cico.fr/e737b2eb9d88b15fad5cad731e62d9fb 2] [http://publications.tech-cico.fr/e737b2eb9d88b15fad5cad731e654b1b 3] [http://publications.tech-cico.fr/e737b2eb9d88b15fad5cad731e64d040 4]
+* [http://publications.icd.utt.fr/e737b2eb9d88b15fad5cad731e61e41e An alternative to thesaurus and automatic indexing] p.6-10
+* [http://publications.icd.utt.fr/e737b2eb9d88b15fad5cad731e629a82 Which semantics for scholarly publications?]
+* [http://publications.icd.utt.fr/e737b2eb9d88b15fad5cad731e648234 A corpus with multiple structures (FR)] p.6-7
+* [http://publications.icd.utt.fr/3a62661aaac86392d9dbc5dfad06333f The chronicles in diachrony (FR)] p.14-16
+* [http://publications.icd.utt.fr/ce329c153e7b8873a03ec0284701e69c Linking site names in the chronicles (FR)] p.8-9
+* [http://publications.icd.utt.fr/3a62661aaac86392d9dbc5dfad068974 Summary of the case study (FR)] ch.9
+* Misc: [http://publications.icd.utt.fr/e737b2eb9d88b15fad5cad731e631cac 1] [http://publications.icd.utt.fr/e737b2eb9d88b15fad5cad731e62d9fb 2] [http://publications.icd.utt.fr/e737b2eb9d88b15fad5cad731e654b1b 3] [http://publications.icd.utt.fr/e737b2eb9d88b15fad5cad731e64d040 4]
