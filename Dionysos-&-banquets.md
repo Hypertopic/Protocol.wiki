@@ -9,5 +9,5 @@ This study in history of art and archaeology is carried out by Jean-Marc Luce, P
 Learn more
 ----------
 
-* [Usage analysis](http://publications.tech-cico.fr/ce329c153e7b8873a03ec028470214b8) (FR),
-* [Interface design](http://publications.tech-cico.fr/ce329c153e7b8873a03ec02847008459).
+* [Usage analysis](http://publications.icd.utt.fr/ce329c153e7b8873a03ec028470214b8) (FR),
+* [Interface design](http://publications.icd.utt.fr/ce329c153e7b8873a03ec02847008459).
