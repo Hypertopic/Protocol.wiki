@@ -78,6 +78,6 @@ Other social semantic Web software
 
 * [TraduXio](http://traduxio.sourceforge.net/) 
 * [Dolomite](http:://dolomite.sourceforge.net/)
-* [SemioTag](http://www.cogniva.eu/)
+* [SemioTag](http://www.semiotag.com)
 * [SOS21Server](https://github.com/benel/SOS21Server)
 * Lex4Lab
