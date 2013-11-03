@@ -96,7 +96,7 @@ Pour déposer les textes, nous nous connectons au serveur Cassandre avec un Navi
 ** Cassandre à l' [http://porphyry.sf.net/.jnlp?http://www.cassandre.ulg.ac.be/ Université de Liège]
 * Porphyry se télécharge (voir Figure), puis son icône apparaît sur le bureau. Aucune autre installation n'est nécessaire.
 
-NB: Si vous rencontrez un problème, voyez comment [[Cassandre-1-FAQ#wiki-ré-installation-de-porphyry|ré-installer Porphyry]].
+NB: Si vous rencontrez un problème, voyez comment [[Cassandre-1-FAQ#wiki-ré-Installation_de_Porphyry|ré-installer Porphyry]].
 
 ==Débuter avec Porphyry==
 ===Comment créer un analyste ?===
@@ -109,7 +109,7 @@ Pour utiliser Cassandre, vous devez préalablement vous 'enregistrer', c'est à 
 [[Porphyry_analyste_creer.jpg|width=320px|Créer un compte]]
 
 Vous ne réalisez la création d'un compte qu'une fois dans votre vie. 
-#Cliquez sur l'icône de Porphyry sur le bureau (si une telle icône n'existe pas encore, voyez [[Cassandre-1-FAQ#wiki-installation-de-porphyry|comment la créer]]). Une fenêtre (intitulée Portfolio) apparaît.
+#Cliquez sur l'icône de Porphyry sur le bureau (si une telle icône n'existe pas encore, voyez [[Cassandre-1-FAQ#wiki-Installation_de_Porphyry|comment la créer]]). Une fenêtre (intitulée Portfolio) apparaît.
 #Empruntez le premier menu (intitulé "Analyste") et choisissez-y de "Créer...". Le système vous demande la confirmation du serveur sur lequel vous souhaitez créer ce compte (cette indication est pré-remplie, il suffit de répondre OK). 
 #Une boîte apparaît alors vous permettant de choisir l'identifiant de votre compte ainsi que votre nom (voir illustration). L'identifiant est votre identifiant Hypertopic (de la forme prenom.nom).
 #La création s'exécute sans erreur, vous ne voyez rien : c'est normal. Porphyry ne se plaint que lorsque quelque chose tourne mal ;-) 
@@ -121,7 +121,7 @@ Vous ne réalisez la création d'un compte qu'une fois dans votre vie.
 [[Porphyry_viewpoint_creation.jpg|width=320px|Créer un cadre]]
 
 Vous ne réalisez la création d'un cadre d'analyse qu'une fois par projet de recherche. 
-#Cliquez sur l'icône de Porphyry sur le bureau (si une telle icône n'existe pas encore, voyez [[Cassandre-1-FAQ#wiki-installation-de-porphyry|comment la créer]]). Une fenêtre (intitulée Portfolio) apparaît.
+#Cliquez sur l'icône de Porphyry sur le bureau (si une telle icône n'existe pas encore, voyez [[Cassandre-1-FAQ#wiki-Installation_de_Porphyry|comment la créer]]). Une fenêtre (intitulée Portfolio) apparaît.
 #Dans la fenêtre Portfolio de Porphyry, empruntez le deuxième menu (intitulé "Cadre d'analyse", "Point de vue" ou "Viewpoint" selon votre langue) et choisissez-y de "Créer...". Le système vous demande l'adresse du serveur sur lequel vous souhaitez créer ce cadre d'analyse (cette indication est pré-remplie, il suffit de répondre OK). 
 #Une boîte apparaît alors vous permettant de choisir quel utilisateur sera associé à ce cadre d'analyse (si vous n'apparaissez pas dans cette liste, veuillez préalablement [[Cassandre-1-FAQ#wiki-comment-créer-un-compte-|vous enregister]]). Choisissez votre nom dans la liste déroulante, puis [OK].
 #Une dernière boîte vous permet de donner un nom à votre analyse : choisissez un intitulé explicite qui vous permettra de la distinguer des éventuelles autres analyses que vous seriez susceptibles de conduire. Idéalement, cet intitulé correspond à votre problématique. Un fois le nom choisi, confirmez via [OK]. Le cadre d'analyse est alors créé et ouvert dans le Portfolio; son nom apparaît en haut à gauche de la fenêtre. Avant d'envisager de [[Cassandre-1-FAQ#wiki-comment-créer-son-premier-registre-|créer des registres]], il faut associer ce cadre d'analyse à un [[Cassandre-1-FAQ#wiki-comment-déposer-de-nouveaux-textes-|corpus de textes]], que vous aurez préalablement [[Cassandre-1-FAQ#wiki-préparation-des-textes|préparés]].
@@ -242,7 +242,7 @@ Si vous rencontrez un problème avec Porphyry, il est possible de le réinstalle
 ## Dans la fenêtre qui s'ouvre, sélectionnez Porphyry
 ## Activez le bouton <tt>Supprimer les éléments sélectionnés</tt>
 ## Fermez la fenêtre, puis cliquez sur OK
-# [[Cassandre-1-FAQ#wiki-installation-de-porphyry|Installez Porphyry]] via le lien qui vous a été donné lors de la formation.
+# [[Cassandre-1-FAQ#wiki-Installation_de_Porphyry|Installez Porphyry]] via le lien qui vous a été donné lors de la formation.
 
 
 = Fonctions avancées = 
