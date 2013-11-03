@@ -76,8 +76,8 @@ Les informations lexicométriques (segments fréquents, répétés, spécifiques
 
 = Associer un corpus à un cadre d'analyse =
 Pour associer un corpus à un cadre d'analyse, il faut disposer d'un corpus et d'un cadre d'analyse. Si l'un des deux vous fait défaut, commencez par :
-# [[Cassandre-1-FAQ#wiki-comment-créer-un-nouveau-corpus|créer un corpus]]
-# [[Cassandre-1-FAQ#wiki-comment-créer-un-cadre-danalyse-|créer un cadre d'analyse]]
+# [[Cassandre-1-FAQ#wiki-Comment_crer_un_nouveau_corpus|créer un corpus]]
+# [[Cassandre-1-FAQ#wiki-Comment_crer_un_cadre_danalyse_|créer un cadre d'analyse]]
 
 Il vous suffit ensuite de vous rendre sur la page d'accueil de Cassandre et de suivre le lien [http://www.cassandre.ulg.ac.be/associate.php Associate]. Vous disposez alors de la liste des associations déjà opérées (avec la possibilité de les supprimer) ainsi que d'un menu déroulant vous permettant d'associer l'un de vos corpus à l'un de vos cadres d'analyse.
 
@@ -96,14 +96,14 @@ Pour déposer les textes, nous nous connectons au serveur Cassandre avec un Navi
 ** Cassandre à l' [http://porphyry.sf.net/.jnlp?http://www.cassandre.ulg.ac.be/ Université de Liège]
 * Porphyry se télécharge (voir Figure), puis son icône apparaît sur le bureau. Aucune autre installation n'est nécessaire.
 
-NB: Si vous rencontrez un problème, voyez comment [[Cassandre-1-FAQ#wiki-ré-Installation_de_Porphyry|ré-installer Porphyry]].
+NB: Si vous rencontrez un problème, voyez comment [[Cassandre-1-FAQ#wiki-Rinstallation_de_Porphyry|ré-installer Porphyry]].
 
 ==Débuter avec Porphyry==
 ===Comment créer un analyste ?===
 
 Pour utiliser Cassandre, vous devez préalablement vous 'enregistrer', c'est à dire 
-#[[Cassandre-1-FAQ#wiki-comment-créer-un-compte-|créer un compte d'utilisateur]], puis
-#[[Cassandre-1-FAQ#wiki-comment-créer-un-cadre-danalyse-|créer (au moins) un cadre d'analyse]] (aussi appelé [[Cassandre-1-FAQ#wiki-sous-mac-os-x-les-cadres-danalyse-sont-qualifiés-de-points-de-vue|point de vue]]).
+#[[Cassandre-1-FAQ#wiki-Comment_crer_un_compte_|créer un compte d'utilisateur]], puis
+#[[Cassandre-1-FAQ#wiki-Comment_crer_un_cadre_danalyse_|créer (au moins) un cadre d'analyse]] (aussi appelé [[Cassandre-1-FAQ#wiki-Sous_Mac_OS_X_les_cadres_danalyse_sont_qualifis_de_points_de_vue|point de vue]]).
 
 ===Comment créer un compte ?===
 [[Porphyry_analyste_creer.jpg|width=320px|Créer un compte]]
@@ -113,7 +113,7 @@ Vous ne réalisez la création d'un compte qu'une fois dans votre vie.
 #Empruntez le premier menu (intitulé "Analyste") et choisissez-y de "Créer...". Le système vous demande la confirmation du serveur sur lequel vous souhaitez créer ce compte (cette indication est pré-remplie, il suffit de répondre OK). 
 #Une boîte apparaît alors vous permettant de choisir l'identifiant de votre compte ainsi que votre nom (voir illustration). L'identifiant est votre identifiant Hypertopic (de la forme prenom.nom).
 #La création s'exécute sans erreur, vous ne voyez rien : c'est normal. Porphyry ne se plaint que lorsque quelque chose tourne mal ;-) 
-#La prochaine chose que vous souhaiterez faire est sans doute de [[Cassandre-1-FAQ#wiki-comment-créer-un-cadre-danalyse-|créer un cadre d'analyse]].
+#La prochaine chose que vous souhaiterez faire est sans doute de [[Cassandre-1-FAQ#wiki-Comment_crer_un_cadre_danalyse_|créer un cadre d'analyse]].
 
 ==Manipulation du cadre d'analyse avec Porphyry==
 ===Comment créer un cadre d'analyse ? ===
@@ -123,12 +123,12 @@ Vous ne réalisez la création d'un compte qu'une fois dans votre vie.
 Vous ne réalisez la création d'un cadre d'analyse qu'une fois par projet de recherche. 
 #Cliquez sur l'icône de Porphyry sur le bureau (si une telle icône n'existe pas encore, voyez [[Cassandre-1-FAQ#wiki-Installation_de_Porphyry|comment la créer]]). Une fenêtre (intitulée Portfolio) apparaît.
 #Dans la fenêtre Portfolio de Porphyry, empruntez le deuxième menu (intitulé "Cadre d'analyse", "Point de vue" ou "Viewpoint" selon votre langue) et choisissez-y de "Créer...". Le système vous demande l'adresse du serveur sur lequel vous souhaitez créer ce cadre d'analyse (cette indication est pré-remplie, il suffit de répondre OK). 
-#Une boîte apparaît alors vous permettant de choisir quel utilisateur sera associé à ce cadre d'analyse (si vous n'apparaissez pas dans cette liste, veuillez préalablement [[Cassandre-1-FAQ#wiki-comment-créer-un-compte-|vous enregister]]). Choisissez votre nom dans la liste déroulante, puis [OK].
-#Une dernière boîte vous permet de donner un nom à votre analyse : choisissez un intitulé explicite qui vous permettra de la distinguer des éventuelles autres analyses que vous seriez susceptibles de conduire. Idéalement, cet intitulé correspond à votre problématique. Un fois le nom choisi, confirmez via [OK]. Le cadre d'analyse est alors créé et ouvert dans le Portfolio; son nom apparaît en haut à gauche de la fenêtre. Avant d'envisager de [[Cassandre-1-FAQ#wiki-comment-créer-son-premier-registre-|créer des registres]], il faut associer ce cadre d'analyse à un [[Cassandre-1-FAQ#wiki-comment-déposer-de-nouveaux-textes-|corpus de textes]], que vous aurez préalablement [[Cassandre-1-FAQ#wiki-préparation-des-textes|préparés]].
+#Une boîte apparaît alors vous permettant de choisir quel utilisateur sera associé à ce cadre d'analyse (si vous n'apparaissez pas dans cette liste, veuillez préalablement [[Cassandre-1-FAQ#wiki-Comment_crer_un_compte_|vous enregister]]). Choisissez votre nom dans la liste déroulante, puis [OK].
+#Une dernière boîte vous permet de donner un nom à votre analyse : choisissez un intitulé explicite qui vous permettra de la distinguer des éventuelles autres analyses que vous seriez susceptibles de conduire. Idéalement, cet intitulé correspond à votre problématique. Un fois le nom choisi, confirmez via [OK]. Le cadre d'analyse est alors créé et ouvert dans le Portfolio; son nom apparaît en haut à gauche de la fenêtre. Avant d'envisager de [[Cassandre-1-FAQ#wiki-Comment_crer_son_premier_registre_|créer des registres]], il faut associer ce cadre d'analyse à un [[Cassandre-1-FAQ#wiki-Comment_dposer_de_nouveaux_textes_|corpus de textes]], que vous aurez préalablement [[Cassandre-1-FAQ#wiki-Prparation_des_textes|préparés]].
 
 ===La fenêtre est vide, mon corpus a-t-il disparu ?=== 
 
-Le Portfolio contient la liste des fragments ou des sources dans lesquels apparaissent les marqueurs. Donc, lorsque vous créez un cadre d'analyse (par définition, ne contenant aucun marqueur), le Portfolio ne montre aucun texte. Cela ne signifie pas que le corpus est inexistant mais qu'aucun élément du cadre d'analyse ne le décrit. ''A fortiori'', si vous supprimez toutes les rubriques d'un cadre d'analyse, le Portfolio se vide également. Il vous suffit de [[Cassandre-1-FAQ#wiki-comment-créer-son-premier-registre-|créer de nouvelles rubriques]] pour voir les éléments associés apparaître.
+Le Portfolio contient la liste des fragments ou des sources dans lesquels apparaissent les marqueurs. Donc, lorsque vous créez un cadre d'analyse (par définition, ne contenant aucun marqueur), le Portfolio ne montre aucun texte. Cela ne signifie pas que le corpus est inexistant mais qu'aucun élément du cadre d'analyse ne le décrit. ''A fortiori'', si vous supprimez toutes les rubriques d'un cadre d'analyse, le Portfolio se vide également. Il vous suffit de [[Cassandre-1-FAQ#wiki-Comment_crer_son_premier_registre_|créer de nouvelles rubriques]] pour voir les éléments associés apparaître.
 
 ===Comment ouvrir un cadre d'analyse ?===
 Si vous venez de créer votre cadre d'analyse, celui-ci est déjà ouvert. Si vous souhaitez ré-ouvrir le cadre d'analyse surlequel vous avez travaillé durant une session précédente, empruntez le menu "Cadre d'analyse", "Ouvrir...".
@@ -249,12 +249,12 @@ Si vous rencontrez un problème avec Porphyry, il est possible de le réinstalle
 
 == Distinguer les interventions de différents acteurs ==
 
-Des sources comme des entretiens, des forums de discussion ou des focus groups impliquent des interventions de plusieurs acteurs. Il est possible de distinguer automatiquement ce qui revient à chacun de ceux-ci. Ceci ne fonctionne, bien entendu, que si vous avez respecté le [[Cassandre-1-FAQ#wiki-le-cas-des-transcriptions-déchanges-verbaux|format de transcription indiqué dans la documentation]].
+Des sources comme des entretiens, des forums de discussion ou des focus groups impliquent des interventions de plusieurs acteurs. Il est possible de distinguer automatiquement ce qui revient à chacun de ceux-ci. Ceci ne fonctionne, bien entendu, que si vous avez respecté le [[Cassandre-1-FAQ#wiki-Le_cas_des_transcriptions_dchanges_verbaux|format de transcription indiqué dans la documentation]].
 
 Deux étapes sont nécessaires si vous voulez disposer d'une telle répartition des interventions. 
 
-# [[Cassandre-1-FAQ#wiki-comment-générer-la-liste-des-interventions|Générer le fichier contenant la liste des interventions]]
-# [[Cassandre-1-FAQ#wiki-comment-importer-les-interventions-de-différents-acteurs|Importer cette liste sur un serveur Argos]]
+# [[Cassandre-1-FAQ#wiki-Comment_gnrer_la_liste_des_interventions|Générer le fichier contenant la liste des interventions]]
+# [[Cassandre-1-FAQ#wiki-Comment_importer_les_interventions_de_diffrents_acteurs|Importer cette liste sur un serveur Argos]]
 
 == Comment générer la liste des interventions ==
 
