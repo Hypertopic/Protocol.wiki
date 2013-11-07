@@ -61,7 +61,7 @@ ATTENTION : Lorsque votre navigation n'a rien à voir avec le cours, pensez à F
 * Fermez LaSuli.
 * Allez sur le site de [http://cassandre.hypertopic.org/ Cassandre]. Ajoutez un texte au corpus '''IF14''' (en cliquant sur '''[+]'''). 
 * Décrivez votre entretien (les mentions sont facultatives, au cas où l’un des renseignements vous manque) :
-** Année (où vous avez fait passer l'entretien : 2011),
+** Année (où vous avez fait passer l'entretien : 2013),
 ** Corpus (laissez "IF14"),
 ** Interviewé (sa fonction dans l'entreprise),
 ** intervieweur (votre prénom et votre nom),
