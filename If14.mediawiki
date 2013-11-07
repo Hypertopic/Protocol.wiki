@@ -61,11 +61,11 @@ ATTENTION : Lorsque votre navigation n'a rien à voir avec le cours, pensez à F
 * Fermez LaSuli.
 * Allez sur le site de [http://cassandre.hypertopic.org/ Cassandre]. Ajoutez un texte au corpus '''IF14''' (en cliquant sur '''[+]'''). 
 * Décrivez votre entretien (les mentions sont facultatives, au cas où l’un des renseignements vous manque) :
-** Année (où vous avez fait passer l'entretien : 2013),
+** Titre (nom de l'entreprise),
 ** Corpus (laissez "IF14"),
+** Année (où vous avez fait passer l'entretien : 2013),
 ** Interviewé (sa fonction dans l'entreprise),
 ** intervieweur (votre prénom et votre nom),
-** Title (nom de l'entreprise),
 ** Secteur (secteur d’activité de l'entreprise).
 * Après avoir validé le premier formulaire, un second apparaît :
 ** Indiquez la première personne qui a parlé ('''actor''') et ce qu'elle a dit ('''text''').
