@@ -27,7 +27,7 @@ Fig. 2) to model "how [the author], himself,
 classified it": "I didn't follow his analysis, [nor] all his headings. I just retained the
 groups".
 
-[[Ruppenstein.png|Fig. 2 – Review of a researcher's hypotheses on stylistic groups]]
+[[Ruppenstein.png|Fig. 2 – Review of a researcher's hypotheses on stylistic groups|width=640px]]
 
 Then, in order to initiate Master students to research, he asked each
 of them to analyse the stylistic features of one type of vases (see
@@ -39,8 +39,7 @@ Fig. 3):
   are "driven", they are forced to do a rigorous
   work.
 
-[[Sophie_lecythes.png|Fig. 3 – Master student's analysis of stylistic
-  features|width=640px]]
+[[Sophie_lecythes.png|Fig. 3 – Master student's analysis of stylistic features|width=640px]]
 
 Whether or not the tool really can structure the students, it seems
 that it is through dialoguing with their professor that they learn:
