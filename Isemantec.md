@@ -67,3 +67,6 @@ References
 ----------
 
 Chao Zhou, *[Scaling up the Socio-semantic Web: Application protocol and user interfaces](http://publications.icd.utt.fr/322e2d467a5b0e1a56fbba3f19000665)*, PhD thesis, Université de technologie de Troyes, 2009.
+
+Aurélien Bénel, [Ontologies du Web : Histoire refoulée et perspectives paradoxales](http://publications.icd.utt.fr/6b403ea646c2f6c3c120f02c0e264dd6), *Intellectica **2014/1(61)***, 123–141.
+ARCO, 2014.
