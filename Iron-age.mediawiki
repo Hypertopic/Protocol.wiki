@@ -3,6 +3,7 @@ This case study is about the use by art historians (Pr. Jean-Marc Luce and his M
 =Document=
 
 [[Porphyry_ironage_items.png|Fig. 1 – Vases photographs named after their storage location and inventory identifier|width=640px]]
+Fig. 1 – Vases photographs named after their storage location and inventory identifier
 
 In this research project, the objects of study are Iron Age vases
 discovered in the excavations of the cemetery of Athens called
@@ -28,6 +29,7 @@ classified it": "I didn't follow his analysis, [nor] all his headings. I just re
 groups".
 
 [[Ruppenstein.png|Fig. 2 – Review of a researcher's hypotheses on stylistic groups|width=640px]]
+Fig. 2 – Review of a researcher's hypotheses on stylistic groups
 
 Then, in order to initiate Master students to research, he asked each
 of them to analyse the stylistic features of one type of vases (see
@@ -40,6 +42,7 @@ Fig. 3):
   work.
 
 [[Sophie_lecythes.png|Fig. 3 – Master student's analysis of stylistic features|width=640px]]
+Fig. 3 – Master student's analysis of stylistic features
 
 Whether or not the tool really can structure the students, it seems
 that it is through dialoguing with their professor that they learn:
@@ -61,8 +64,10 @@ that it is through dialoguing with their professor that they learn:
 =Intersubjectivity=
 
 [[Porphyry_ironage_group4.png|Fig. 4 – Submycenaean or transition to the next style?|width=640px]]
+Fig. 4 – Submycenaean or transition to the next style?
 
 [[Porphyry_ironage_HRIIIC.png|Fig.5 – End of mycenean or beginning of submycenean?|width=640px]]
+Fig.5 – End of mycenean or beginning of submycenean?
 
 By comparing the viewpoints expressed in the new monograph and in an
 older one, the professor was able to guess that one of the innovations
@@ -75,6 +80,7 @@ of the mycenean period (`HRIIIC récent'), as now being in fact
 submycenean (`groupe 1', `groupe 2').
 
 [[Porphyry_ironage_courte-plate.png|Fig. 6 – Do your stylistic features define a group?|width=640px]]
+Fig. 6 – Do your stylistic features define a group?
 
 Another use of viewpoints comparison was to confront Master students'
 interpretation and those of senior researchers.  Even if the analysis
