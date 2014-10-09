@@ -2,7 +2,7 @@ This case study is about the use by art historians (Pr. Jean-Marc Luce and his M
 
 =Document=
 
-[[porphyry_ironage_items.png|Fig. 1 – Vases photographs named after their storage location and inventory identifier|width=640px]]
+[[Porphyry_ironage_items.png|Fig. 1 – Vases photographs named after their storage location and inventory identifier|width=640px]]
 
 In this research project, the objects of study are Iron Age vases
 discovered in the excavations of the cemetery of Athens called
