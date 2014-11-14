@@ -6,7 +6,7 @@ Ce guide fait l'hypothèse que vous disposez déjà d'un compte sur nos serveurs
 
 == Déposer un texte ==
 
-* Allez sur le site de '''http://cassandre.hypertopic.org/'''. Ajoutez un texte au corpus '''IF14''' (en cliquant sur '''[Ajouter]'''). 
+* Allez sur le site de '''http://cassandre.hypertopic.org/'''. Ajoutez un texte au corpus '''IF14''' (en cliquant sur '''Créer...'''). 
 * Décrivez votre entretien (les mentions sont facultatives, au cas où l’un des renseignements vous manque) :
 ** Titre (nom de l'entreprise),
 ** Corpus (laissez "IF14"),
