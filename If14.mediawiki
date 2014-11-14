@@ -14,10 +14,6 @@ La première étape consiste à installer et configurer ''LaSuli''.
 * Dans le menu de Firefox, choisissez l''''affichage''' du '''panneau latéral''' LaSuli. En bas à droite du panneau latéral, cliquez sur l'icône représentant des '''outils'''.
 ** Indiquez votre nom de connexion et votre mot de passe pour le serveur '''<nowiki>http://argos2.hypertopic.org/</nowiki>'''.
 
-Note pour ceux qui suivaient déjà IF14 l'an dernier :
-* Si vous avez gardé le même ordinateur, vous devrez réinitialiser le champ '''extensions.lasuli.setting''' dans la configuration de ''Firefox'' (disponible à l'URL '''about:config''', recherchez le champ et clic droit "Réinitialiser").
-* Si vous avez oublié votre mot de passe, demandez à votre responsable de TD de vous inviter à nouveau.
-
 == Analyser un texte ==
 
 Ouvrez dans Firefox, l'un des entretiens suivants (au choix) :
