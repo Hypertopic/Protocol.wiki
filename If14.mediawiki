@@ -36,9 +36,7 @@ La première étape consiste à installer et configurer ''LaSuli''.
 * Dans le menu de Firefox, choisissez l''''affichage''' du '''panneau latéral''' LaSuli. En bas à droite du panneau latéral, cliquez sur l'icône représentant des '''outils'''.
 ** Indiquez votre nom de connexion et votre mot de passe pour le serveur '''<nowiki>http://argos2.hypertopic.org/</nowiki>'''.
 
-[[lasuli_IF14_main.png]]
-
-Lorsque LaSuli est ouvert, merci de n‘ouvrir qu‘**une seule fenêtre** et qu‘**un seul onglet** de Firefox à la fois.
+Lorsque LaSuli est ouvert, merci de n‘ouvrir qu‘'''une seule fenêtre''' et qu‘'''un seul onglet''' de Firefox à la fois.
 
 Allez dans l'onglet [[lasuli_tab.png]] de Firefox, puis saisissez le nom de votre future analyse (ex : "Analyse au fil du texte"), puis demandez de la '''créer'''. Votre analyse apparaît alors dans la liste. Cliquez dessus pour l'ouvrir dans un petit onglet.
 
