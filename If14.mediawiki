@@ -4,28 +4,20 @@ Pour analyser des entretiens, vous allez utiliser deux logiciels :
 
 Ce guide fait l'hypothèse que vous disposez déjà d'un compte sur nos serveurs. Votre nom de connexion et votre mot de passe vous seront en effet demandés par la suite.
 
-== Avant de commencer ==
+== Déposer un texte ==
 
-La première étape consiste à installer et configurer ''LaSuli''.
-
-* Ouvrez ce guide dans un '''autre''' navigateur que Firefox. Vous éviterez ainsi de recharger les annotations à chaque changement de fenêtre ou d'onglet.
-* Lancez '''Firefox''' et vérifiez dans la fenêtre "à propos" que vous utilisez la '''version 33''' (ou supérieure). Si ce n'est pas le cas, attendez la fin de la mise à jour et redémarrez l'application.
-* Ensuite, téléchargez LaSuli à l'adresse '''https://hypertopic.s3.amazonaws.com/lasuli.xpi''', '''autorisez''' son installation et redémarrez.
-* Dans le menu de Firefox, choisissez l''''affichage''' du '''panneau latéral''' LaSuli. En bas à droite du panneau latéral, cliquez sur l'icône représentant des '''outils'''.
-** Indiquez votre nom de connexion et votre mot de passe pour le serveur '''<nowiki>http://argos2.hypertopic.org/</nowiki>'''.
-
-== Analyser un texte ==
-
-Ouvrez dans Firefox, l'un des entretiens suivants (au choix) :
-* [http://cassandre.hypertopic.org/text/IF14/2eea927954b7c475a15a7d25a0618cf1 Le comptoir du café],
-* [http://cassandre.hypertopic.org/text/IF14/9dbf603083b80d2f629a9f6fe5d435a9 Bureau d'étude BEREST],
-* [http://cassandre.hypertopic.org/text/IF14/bf8485d04ba2a69965fb8d28541cadf7 Du côté de chez vous Immo],
-* [http://cassandre.hypertopic.org/text/IF14/bf8485d04ba2a69965fb8d2854085a04 Couverture Charpente],
-* [http://cassandre.hypertopic.org/text/IF14/9dbf603083b80d2f629a9f6fe583537d Jeux et Stratégie],
-* [http://cassandre.hypertopic.org/text/IF14/9dbf603083b80d2f629a9f6fe5c8bd69 Véolia Eau],
-* [http://cassandre.hypertopic.org/text/IF14/9dbf603083b80d2f629a9f6fe503e2fd OTV France],
-* [http://cassandre.hypertopic.org/text/IF14/bf8485d04ba2a69965fb8d285407d0d4 La Poste],
-* [http://cassandre.hypertopic.org/text/IF14/bf8485d04ba2a69965fb8d28540b23e4 Millemercis].
+* Allez sur le site de '''http://cassandre.hypertopic.org/'''. Ajoutez un texte au corpus '''IF14''' (en cliquant sur '''[Ajouter]'''). 
+* Décrivez votre entretien (les mentions sont facultatives, au cas où l’un des renseignements vous manque) :
+** Titre (nom de l'entreprise),
+** Corpus (laissez "IF14"),
+** Année (où vous avez fait passer l'entretien : 2013),
+** Interviewé (sa fonction dans l'entreprise),
+** intervieweur (votre prénom et votre nom),
+** Secteur (secteur d’activité de l'entreprise).
+* Après avoir validé le premier formulaire, un second apparaît :
+** Indiquez la première personne qui a parlé ('''actor''') et ce qu'elle a dit ('''text''').
+** Créez une nouvelle réplique ('''next row''') et faites de même jusqu'à ce que votre entretien soit entièrement retranscrit.
+** NE SAUVEGARDEZ ('''save''') QUE SI VOUS AVEZ TERMINÉ VOTRE RETRANSCRIPTION. Si vous devez fermer ''Firefox'' avant d'avoir terminé la retranscription, pensez à créer un signet pour retrouver ultérieurement votre brouillon.
 
 Observez le résultat des fonctions d'aide à la lecture rapide de Cassandre :
 * mots spécifiques au texte par rapport au corpus ('''specific words'''),
@@ -34,9 +26,15 @@ Observez le résultat des fonctions d'aide à la lecture rapide de Cassandre :
 
 Quel traitement vous semble le plus approprié pour repérer les fragments qui vous intéressent en IF14 ?
 
-Dans le menu de ''Firefox'', choisissez l''''affichage''' du '''panneau latéral''' ''LaSuli''. Vous voyez alors :
-* dans LaSuli, les différentes personnes qui ont analysé le texte et les catégories d'analyse utilisées,
-* dans le texte, l'ensemble des fragments sélectionnés.
+== Avant de commencer l'analyse ==
+
+La première étape consiste à installer et configurer ''LaSuli''.
+
+* Ouvrez ce guide dans un '''autre''' navigateur que Firefox. Vous éviterez ainsi de recharger les annotations à chaque changement de fenêtre ou d'onglet.
+* Lancez '''Firefox''' et vérifiez dans la fenêtre "à propos" que vous utilisez la '''version 33''' (ou supérieure). Si ce n'est pas le cas, attendez la fin de la mise à jour et redémarrez l'application.
+* Ensuite, téléchargez LaSuli à l'adresse '''https://hypertopic.s3.amazonaws.com/lasuli.xpi''', '''autorisez''' son installation et redémarrez.
+* Dans le menu de Firefox, choisissez l''''affichage''' du '''panneau latéral''' LaSuli. En bas à droite du panneau latéral, cliquez sur l'icône représentant des '''outils'''.
+** Indiquez votre nom de connexion et votre mot de passe pour le serveur '''<nowiki>http://argos2.hypertopic.org/</nowiki>'''.
 
 [[lasuli_IF14_main.png]]
 
@@ -52,25 +50,7 @@ Continuez l'analyse en essayant de garder un nombre raisonnable de catégories d
 
 ATTENTION : Lorsque votre navigation n'a rien à voir avec le cours, pensez à FERMER LaSuli de sorte que votre navigation reste privée.
 
-== Déposer un texte ==
-
-* Fermez LaSuli.
-* Allez sur le site de [http://cassandre.hypertopic.org/ Cassandre]. Ajoutez un texte au corpus '''IF14''' (en cliquant sur '''[+]'''). 
-* Décrivez votre entretien (les mentions sont facultatives, au cas où l’un des renseignements vous manque) :
-** Titre (nom de l'entreprise),
-** Corpus (laissez "IF14"),
-** Année (où vous avez fait passer l'entretien : 2013),
-** Interviewé (sa fonction dans l'entreprise),
-** intervieweur (votre prénom et votre nom),
-** Secteur (secteur d’activité de l'entreprise).
-* Après avoir validé le premier formulaire, un second apparaît :
-** Indiquez la première personne qui a parlé ('''actor''') et ce qu'elle a dit ('''text''').
-** Créez une nouvelle réplique ('''next row''') et faites de même jusqu'à ce que votre entretien soit entièrement retranscrit.
-** NE SAUVEGARDEZ ('''save''') QUE SI VOUS AVEZ TERMINÉ VOTRE RETRANSCRIPTION. Si vous devez fermer ''Firefox'' avant d'avoir terminé la retranscription, pensez à créer un signet pour retrouver ultérieurement votre brouillon.
-
 == Analyser votre propre entretien ==
-
-Assurez vous d'avoir une version à jour de Lasuli : '''Outils>Modules complémentaires>Rechercher des mises à jour'''.
 
 * Ouvrez votre navigateur et connectez vous sur [http://cassandre.hypertopic.org/ Cassandre].
 * Retrouvez votre entretien. Ouvrez la page et le panneau latéral Lasuli.
