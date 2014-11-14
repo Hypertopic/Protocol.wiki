@@ -42,9 +42,7 @@ ATTENTION : Lorsque votre navigation n'a rien à voir avec le cours, pensez à F
 
 == Analyser votre propre entretien ==
 
-* Ouvrez votre navigateur et connectez vous sur [http://cassandre.hypertopic.org/ Cassandre].
-* Retrouvez votre entretien. Ouvrez la page et le panneau latéral Lasuli.
-* Analysez l'entretien avec la grille d'analyse qui a été créée pour vous. 
+Vous allez analyser l'entretien avec la grille d'analyse qui a été créée pour vous. 
 
 Pour accéder à ce point de vue, cliquez sur [[lasuli_tab.png]]. Vous verrez alors '''Grille d'analyse des SI'''.
 
