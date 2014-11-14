@@ -38,14 +38,6 @@ La première étape consiste à installer et configurer ''LaSuli''.
 
 Lorsque LaSuli est ouvert, merci de n‘ouvrir qu‘'''une seule fenêtre''' et qu‘'''un seul onglet''' de Firefox à la fois.
 
-Allez dans l'onglet [[lasuli_tab.png]] de Firefox, puis saisissez le nom de votre future analyse (ex : "Analyse au fil du texte"), puis demandez de la '''créer'''. Votre analyse apparaît alors dans la liste. Cliquez dessus pour l'ouvrir dans un petit onglet.
-
-Sélectionnez un fragment de texte intéressant, faites un clic droit sur le fragment, choisissez de '''souligner ceci''' avec une nouvelle catégorie ("..."). En cliquant dans LaSuli sur la couleur d'une catégorie d'analyse, vous pouvez la nommer (ex : Produits, Matières premières, Clients, Ressources, Actions...).
-
-**Astuce** : si par la suite les fragments se décalent, "**rafraichissez**" la page avant de créer de nouveaux fragments.
-
-Continuez l'analyse en essayant de garder un nombre raisonnable de catégories différentes. Notez que vous pouvez également déplacer un fragment d'une catégorie vers une autre.
-
 ATTENTION : Lorsque votre navigation n'a rien à voir avec le cours, pensez à FERMER LaSuli de sorte que votre navigation reste privée.
 
 == Analyser votre propre entretien ==
