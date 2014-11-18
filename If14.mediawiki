@@ -2,7 +2,7 @@ Pour analyser des entretiens, vous allez utiliser deux logiciels :
 * ''Cassandre'', application Web permettant d'archiver et de traiter des textes,
 * ''LaSuli'', extension du navigateur permettant l'annotation de pages Web. 
 
-* Ouvrez dans Firefox, le site <http://hypertopic.org/>. 
+* Ouvrez dans Firefox, le site '''http://hypertopic.org/'''. 
 * Cliquez dans la page sur le symbole de téléchargement (flèche vers le bas), autorisez l'installation de LaSuli et redémarrez Firefox. 
 * Toujours sur le même site, allez dans "Texts analysis" et visionnez les deux premières vidéos de démonstration de ces logiciels.
 
