@@ -1,13 +1,17 @@
-Pour analyser des entretiens, vous allez utiliser deux logiciels (cf. http://hypertopic.org/Texts_analysis.html) :
+Pour analyser des entretiens, vous allez utiliser deux logiciels :
 * ''Cassandre'', application Web permettant d'archiver et de traiter des textes,
 * ''LaSuli'', extension du navigateur permettant l'annotation de pages Web. 
 
-Ce guide fait l'hypothèse que vous disposez déjà d'un compte sur nos serveurs. Votre nom de connexion et votre mot de passe vous seront en effet demandés par la suite.
+* Ouvrez dans Firefox, le site <http://hypertopic.org/>. 
+* Cliquez dans la page sur le symbole de téléchargement (flèche vers le bas), autorisez l'installation de LaSuli et redémarrez Firefox. 
+* Toujours sur le même site, allez dans "Texts analysis" et visionnez les deux premières vidéos de démonstration de ces logiciels.
 
 == Déposer un texte ==
 
-* Allez sur le site de '''http://cassandre.hypertopic.org/'''. Ajoutez un texte au corpus '''IF14''' (en cliquant sur '''Créer...'''). 
-* Décrivez votre entretien (les mentions sont facultatives, au cas où l’un des renseignements vous manque) :
+* Allez sur le site '''http://cassandre.hypertopic.org/'''. 
+* Ouvrez le corpus nommé '''IF14''' en indiquant votre nom de connexion et votre mot de passe de l'UTT.
+* '''Créez''' un nouvel entretien.
+* Décrivez votre entretien (les mentions sont facultatives, au cas où l’un des renseignements vous manquerait) :
 ** Titre (nom de l'entreprise),
 ** Corpus (laissez "IF14"),
 ** Année (où vous avez fait passer l'entretien : 2014),
@@ -17,7 +21,6 @@ Ce guide fait l'hypothèse que vous disposez déjà d'un compte sur nos serveurs
 * Après avoir validé le premier formulaire, un second apparaît :
 ** Indiquez la première personne qui a parlé ('''Acteur''') et ce qu'elle a dit ('''Tour de parole''').
 ** Créez une nouvelle réplique ('''+''') et faites de même jusqu'à ce que votre entretien soit entièrement retranscrit.
-** N'appuyez sur '''Terminé''' QUE SI VOUS AVEZ TERMINÉ votre retrancription. Si vous devez fermer ''Firefox'' avant d'avoir terminé la retranscription, pensez à créer un signet pour retrouver ultérieurement votre brouillon.
 
 Observez le résultat des fonctions d'aide à la lecture rapide de Cassandre :
 * mots spécifiques au texte par rapport au corpus ('''Spécificités'''),
@@ -28,25 +31,22 @@ Quel traitement vous semble le plus approprié pour repérer les fragments qui v
 
 == Avant de commencer l'analyse ==
 
-La première étape consiste à installer et configurer ''LaSuli''.
-
-* Ouvrez ce guide dans un '''autre''' navigateur que Firefox. Vous éviterez ainsi de recharger les annotations à chaque changement de fenêtre ou d'onglet.
-* Lancez '''Firefox''' et vérifiez dans la fenêtre "à propos" que vous utilisez la '''version 33''' (ou supérieure). Si ce n'est pas le cas, attendez la fin de la mise à jour et redémarrez l'application.
-* Ensuite, téléchargez LaSuli à l'adresse '''https://hypertopic.s3.amazonaws.com/lasuli.xpi''', '''autorisez''' son installation et redémarrez.
+* Si ce n'est pas déjà le cas, ouvrez ce guide dans un '''autre''' navigateur que Firefox. Vous éviterez ainsi de recharger les annotations à chaque changement de fenêtre ou d'onglet.
+* Lancez '''Firefox''' (version 33 ou supérieure).
 * Dans le menu de Firefox, choisissez l''''affichage''' du '''panneau latéral''' LaSuli. En bas à droite du panneau latéral, cliquez sur l'icône représentant des '''outils'''.
-** Indiquez votre nom de connexion et votre mot de passe pour le serveur '''<nowiki>http://argos2.hypertopic.org/</nowiki>'''.
+** Indiquez de nouveau votre nom de connexion et votre mot de passe pour le serveur '''<nowiki>http://argos2.hypertopic.org/</nowiki>'''.
 
-Lorsque LaSuli est ouvert, merci de n‘ouvrir qu‘'''une seule fenêtre''' et qu‘'''un seul onglet''' de Firefox à la fois.
+ATTENTION : Pour éviter un bug d'affichage (multiplication des catégories à l'écran et ralentissement de l'application), merci de n‘ouvrir qu‘'''une seule fenêtre''' et qu‘'''un seul onglet''' de Firefox à la fois.
 
 ATTENTION : Lorsque votre navigation n'a rien à voir avec le cours, pensez à FERMER LaSuli de sorte que votre navigation reste privée.
 
-== Analyser votre propre entretien ==
+== Analyser votre entretien ==
 
 Vous allez analyser l'entretien avec la grille d'analyse qui a été créée pour vous. 
 
 Pour accéder à ce point de vue, cliquez sur [[lasuli_tab.png]]. Vous verrez alors '''Grille d'analyse des SI'''.
 
-SI VOUS NE TROUVEZ PAS CE POINT DE VUE, contactez le responsable de l'UV (aurelien.benel [at] utt.fr) '''en indiquant votre nom d'utilisateur''' de sorte que la grille soit activée pour votre compte.
+SI VOUS NE TROUVEZ PAS CE POINT DE VUE, vérifiez dans la configuration de LaSuli (icône en forme d'outils) que vous avez bien indiqué votre nom de connexion de l'UTT. Si cela ne marche toujours pas, c'est probablement que vous n'êtes pas dans les listes d'inscription d'IF14. Contactez alors votre responsable de TD. 
 
 [[lasuli_IF14_viewpoints.jpg]]
 
@@ -63,4 +63,4 @@ Sélectionnez un fragment de texte intéressant, faites un clic droit sur le fra
 
 Notez que vous pouvez également : 
 * déplacer un fragment d'une catégorie vers une autre par glisser-déposer,
-* supprimer un fragment en cliquant sur la petite poubelle.
+* supprimer un fragment en cliquant sur la petite poubelle rouge (à gauche du fragment).
