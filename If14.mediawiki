@@ -6,7 +6,7 @@ Pour analyser des entretiens, vous allez utiliser deux logiciels :
 * Cliquez dans la page sur le symbole de téléchargement (flèche vers le bas), autorisez l'installation de LaSuli et redémarrez Firefox. 
 * Toujours sur le même site, allez dans "Texts analysis" et visionnez les deux premières vidéos de démonstration de ces logiciels.
 
-== Déposer un texte ==
+== Déposer votre entretien ==
 
 * Allez sur le site '''http://cassandre.hypertopic.org/'''. 
 * Ouvrez le corpus nommé '''IF14''' en indiquant votre nom de connexion et votre mot de passe de l'UTT.
