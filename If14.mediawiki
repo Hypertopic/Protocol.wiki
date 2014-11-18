@@ -46,13 +46,11 @@ Vous allez analyser l'entretien avec la grille d'analyse qui a été créée pou
 
 Pour accéder à ce point de vue, cliquez sur [[lasuli_tab.png]]. Vous verrez alors '''Grille d'analyse des SI'''.
 
-SI VOUS NE TROUVEZ PAS CE POINT DE VUE, vérifiez dans la configuration de LaSuli (icône en forme d'outils) que vous avez bien indiqué votre nom de connexion de l'UTT. Si cela ne marche toujours pas, c'est probablement que vous n'êtes pas dans les listes d'inscription d'IF14. Contactez alors votre responsable de TD. 
-
 [[lasuli_IF14_viewpoints.jpg]]
 
-Cliquez sur le point de vue '''Grille d'analyse des SI''' pour charger la grille. Vous pouvez alors commencer votre analyse.
+SI VOUS NE TROUVEZ PAS CE POINT DE VUE, vérifiez dans la configuration de LaSuli (icône en forme d'outils) que vous avez bien indiqué votre nom de connexion de l'UTT. Si cela ne marche toujours pas, c'est probablement que vous n'êtes pas dans les listes d'inscription d'IF14. Contactez alors votre responsable de TD. 
 
-[[lasuli_IF14_categories.jpg]]
+Cliquez sur le point de vue '''Grille d'analyse des SI''' pour charger la grille. Vous pouvez alors commencer votre analyse.
 
 Trois catégories ont été définies pour résumer l'ensemble des éléments ayant un impact sur le système d'information :
 * '''Acteur''' : parties de l'organisation, métiers/fonctions, partenaires (fournisseurs, clients, etc.) ;
