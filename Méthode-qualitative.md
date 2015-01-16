@@ -18,14 +18,14 @@ Dépôt de la transcription
 -------------------------
 Voici les étapes à suivre scrupuleusement :
 
-1. Rendez-vous sur la [plateforme de dépôt des entretiens](http://www.cassandre-qda.ulg.ac.be/text/edtgestion_2014/?by=name) (Cassandre)
+1. Rendez-vous sur la [plateforme de dépôt des entretiens](http://www.cassandre-qda.ulg.ac.be/text/edtgestion_2015/?by=name) (Cassandre)
 1. Au bas de la page, actionnez le bouton `+` , pour initier un nouveau dépôt.
 1. Dans la page qui s'ouvre, renseignez les renseignements suivants
     - Titre : Saisissez, dans le champ intitulé `Titre`, le Nom et le Prénom de la personne qui a conduit l'entretien (il ne s'agit pas de la même personne que celle qui a transcrit l'entretien).``` Exemple : Dupont Émile```
     - `Corpus` : Ne modifiez pas le nom du corpus.
     - `Lieu` : lieu où s'est déroulé l'entretien
     - `Groupe` : consignez votre numéro de groupe (ne vous trompez pas)
-    - `Date` : date à laquelle l'entretien à été réalisé ```Exemple : 26/1/2012```
+    - `Date` : date à laquelle l'entretien à été réalisé ```Exemple : 26/1/2015```
     - `Transcription` : nom et prénom de la personne qui a transcrit l'entretien (il ne s'agit ''pas'' de la même personne que `Titre`). 
 ``` Exemple : Lynch Harold```
 1. Actionnez le bouton "Enregistrer les attributs".
