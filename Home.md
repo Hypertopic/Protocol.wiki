@@ -80,4 +80,4 @@ Other social semantic Web software
 * [Dolomite](http://dolomite.sourceforge.net/)
 * [SemioTag](http://www.semiotag.com)
 * [SOS21Server](https://github.com/benel/SOS21Server)
-* Lex4Lab
+* [Lex4Lab](http://www.lex4lab.com/)
