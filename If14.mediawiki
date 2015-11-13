@@ -35,8 +35,9 @@ Quel traitement vous semble le plus approprié pour repérer les fragments qui v
 ATTENTION : Pour éviter un bug d'affichage (multiplication des catégories à l'écran et ralentissement de l'application), merci de n’ouvrir qu’'''une seule fenêtre''' et qu’'''un seul onglet''' de Firefox à la fois. Il ne suffit pas de les fermer une fois qu'ils sont ouverts, ni même de fermer Firefox. Il se "souvient" de tout tant que le processus n'a pas été tué (par exemple en fermant la session).
 
 * Lancez '''Firefox'''.
-* Dans le menu de Firefox, choisissez l''''affichage''' du '''panneau latéral''' LaSuli. En bas à droite du panneau latéral, cliquez sur l'icône représentant des '''outils'''.
+* Dans le menu de Firefox, choisissez l''''affichage''' du '''panneau latéral''' LaSuli. En bas à droite du panneau latéral, cliquez sur l'icône représentant des '''outils'''. [[lasuli_settings_icon.png]]
 ** Indiquez de nouveau votre nom de connexion et votre mot de passe pour le serveur '''<nowiki>http://argos2.hypertopic.org/</nowiki>'''.
+[[lasuli_settings.png]]
 
 ATTENTION : Si vous êtes amené à continuer votre travail sur un autre ordinateur, vous devrez refaire ces étapes de configuration.
 
