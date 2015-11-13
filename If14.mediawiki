@@ -2,7 +2,7 @@ Pour analyser des entretiens, vous allez utiliser deux logiciels :
 * ''Cassandre'', application Web permettant d'archiver et de traiter des textes,
 * ''LaSuli'', extension du navigateur permettant l'annotation de pages Web. 
 
-ATTENTION : Pour éviter un bug d'affichage (multiplication des catégories à l'écran et ralentissement de l'application), merci de n’ouvrir qu’'''une seule fenêtre''' et qu’'''un seul onglet''' de Firefox à la fois. Il ne suffit pas de les fermer une fois qu'ils sont ouverts, ni même de fermer Firefox. Il se "souvient" de tout tant que le processus n'a pas été tué (par exemple en fermant la session).
+ATTENTION : Pour éviter un bug d'affichage (multiplication des catégories à l'écran et ralentissement de l'application), merci de n’ouvrir qu’'''une seule fenêtre''' et qu’'''un seul onglet''' de Firefox à la fois. Il ne suffit pas de les fermer une fois qu'ils sont ouverts, ni même de fermer Firefox. Il se "souvient" de tout tant que le processus n'a pas été tué (par exemple en fermant la session).<br/>
 
 Ouvrez dans '''Firefox''' (version 42 ou supérieure), le site '''http://hypertopic.org/'''. 
 Cliquez dans la page sur le symbole de '''téléchargement''' (flèche vers le bas), '''autorisez''' l'installation de LaSuli et '''redémarrez''' Firefox. 
