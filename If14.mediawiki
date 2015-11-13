@@ -44,7 +44,7 @@ ATTENTION : Lorsque votre navigation n'a rien à voir avec le cours, pensez à F
 
 Vous allez analyser l'entretien avec la grille d'analyse qui a été créée pour vous. 
 
-Pour accéder à ce point de vue, cliquez sur [[lasuli_tab.png]]. Vous verrez alors '''Grille d'analyse des SI'''.
+Pour accéder à ce point de vue, cliquez dans LaSuli, à droite de l'onglet '''document''', sur l'onglet '''+'''. Vous verrez alors '''Grille d'analyse des SI'''.
 
 SI VOUS NE TROUVEZ PAS CE POINT DE VUE, vérifiez dans la configuration de LaSuli (icône en forme d'outils) que vous avez bien indiqué votre nom de connexion de l'UTT. Si cela ne marche toujours pas, c'est probablement que vous n'êtes pas dans les listes d'inscription d'IF14. Contactez alors votre responsable de TD. 
 
