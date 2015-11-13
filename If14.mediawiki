@@ -2,7 +2,7 @@ Pour analyser des entretiens, vous allez utiliser deux logiciels :
 * ''Cassandre'', application Web permettant d'archiver et de traiter des textes,
 * ''LaSuli'', extension du navigateur permettant l'annotation de pages Web. 
 
-Ouvrez dans '''Firefox''' (version 33 ou supérieure), le site '''http://hypertopic.org/'''. 
+Ouvrez dans '''Firefox''' (version 42 ou supérieure), le site '''http://hypertopic.org/'''. 
 Cliquez dans la page sur le symbole de '''téléchargement''' (flèche vers le bas), '''autorisez''' l'installation de LaSuli et '''redémarrez''' Firefox. 
 Toujours sur le même site, allez dans '''Texts analysis''' et visionnez les deux premières vidéos de démonstration de ces logiciels.
 
@@ -14,7 +14,7 @@ Toujours sur le même site, allez dans '''Texts analysis''' et visionnez les deu
 * Décrivez votre entretien (les mentions sont facultatives, au cas où l’un des renseignements vous manquerait) :
 ** Titre (nom de l'entreprise),
 ** Corpus (laissez "IF14"),
-** Année (où vous avez fait passer l'entretien : 2014),
+** Année (où vous avez fait passer l'entretien : 2015),
 ** Interviewé (sa fonction dans l'entreprise),
 ** intervieweur (votre prénom et votre nom),
 ** Secteur (secteur d’activité de l'entreprise).
@@ -36,7 +36,7 @@ Quel traitement vous semble le plus approprié pour repérer les fragments qui v
 * Dans le menu de Firefox, choisissez l''''affichage''' du '''panneau latéral''' LaSuli. En bas à droite du panneau latéral, cliquez sur l'icône représentant des '''outils'''.
 ** Indiquez de nouveau votre nom de connexion et votre mot de passe pour le serveur '''<nowiki>http://argos2.hypertopic.org/</nowiki>'''.
 
-ATTENTION : Pour éviter un bug d'affichage (multiplication des catégories à l'écran et ralentissement de l'application), merci de n‘ouvrir qu‘'''une seule fenêtre''' et qu‘'''un seul onglet''' de Firefox à la fois.
+ATTENTION : Pour éviter un bug d'affichage (multiplication des catégories à l'écran et ralentissement de l'application), merci de n‘ouvrir qu’'''une seule fenêtre''' et qu’'''un seul onglet''' de Firefox à la fois.
 
 ATTENTION : Lorsque votre navigation n'a rien à voir avec le cours, pensez à FERMER LaSuli de sorte que votre navigation reste privée.
 
