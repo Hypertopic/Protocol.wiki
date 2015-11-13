@@ -21,6 +21,7 @@ Toujours sur le même site, allez dans '''Texts analysis''' et visionnez les deu
 * Après avoir validé le premier formulaire, un second apparaît :
 ** Indiquez la première personne qui a parlé ('''Acteur''') et ce qu'elle a dit ('''Tour de parole''').
 ** Créez une nouvelle réplique ('''+''') et faites de même jusqu'à ce que votre entretien soit entièrement retranscrit.
+* Si la retranscription est achevée, choisissez "'''Terminé'''", sinon '''enregistrez''' seulement et revenez plus tard à la même adresse.
 
 Observez le résultat des fonctions d'aide à la lecture rapide de Cassandre :
 * mots spécifiques au texte par rapport au corpus ('''Spécificités'''),
@@ -31,22 +32,27 @@ Quel traitement vous semble le plus approprié pour repérer les fragments qui v
 
 == Avant de commencer l'analyse ==
 
-* Si ce n'est pas déjà le cas, ouvrez ce guide dans un '''autre''' navigateur que Firefox. Vous éviterez ainsi de recharger les annotations à chaque changement de fenêtre ou d'onglet.
+ATTENTION : Pour éviter un bug d'affichage (multiplication des catégories à l'écran et ralentissement de l'application), merci de n’ouvrir qu’'''une seule fenêtre''' et qu’'''un seul onglet''' de Firefox à la fois. Il ne suffit pas de les fermer une fois qu'ils sont ouverts, ni même de fermer Firefox. Il se "souvient" de tout tant que le processus n'a pas été tué (par exemple en fermant la session).
+
 * Lancez '''Firefox'''.
 * Dans le menu de Firefox, choisissez l''''affichage''' du '''panneau latéral''' LaSuli. En bas à droite du panneau latéral, cliquez sur l'icône représentant des '''outils'''.
 ** Indiquez de nouveau votre nom de connexion et votre mot de passe pour le serveur '''<nowiki>http://argos2.hypertopic.org/</nowiki>'''.
 
-ATTENTION : Pour éviter un bug d'affichage (multiplication des catégories à l'écran et ralentissement de l'application), merci de n‘ouvrir qu’'''une seule fenêtre''' et qu’'''un seul onglet''' de Firefox à la fois.
+ATTENTION : Si vous êtes amené à continuer votre travail sur un autre ordinateur, vous devrez refaire ces étapes de configuration.
 
-ATTENTION : Lorsque votre navigation n'a rien à voir avec le cours, pensez à FERMER LaSuli de sorte que votre navigation reste privée.
+ATTENTION : Lorsque votre navigation n'a rien à voir avec le cours, pensez à FERMER LaSuli (avec la petite croix en haut à droite du panneau latéral) de sorte que votre navigation reste privée.
 
 == Analyser votre entretien ==
 
 Vous allez analyser l'entretien avec la grille d'analyse qui a été créée pour vous. 
 
-Pour accéder à ce point de vue, cliquez dans LaSuli, à droite de l'onglet "'''document'''", sur l'onglet "'''+'''". Vous verrez alors "'''Grille d'analyse des SI'''".
+Pour accéder à ce point de vue, cliquez dans LaSuli, à droite de l'onglet "'''document'''", sur l'onglet "'''+'''". Vous verrez alors "'''Grille d'analyse des SI'''" dans la liste des '''points de vue'''.
 
-SI VOUS NE TROUVEZ PAS CE POINT DE VUE, vérifiez dans la configuration de LaSuli (icône en forme d'outils) que vous avez bien indiqué votre nom de connexion de l'UTT. Si cela ne marche toujours pas, c'est probablement que vous n'êtes pas dans les listes d'inscription d'IF14. Contactez alors votre responsable de TD. 
+SI VOUS NE TROUVEZ PAS CE POINT DE VUE, vérifiez dans la configuration de LaSuli (icône en forme d'outils) que vous avez bien indiqué votre nom de connexion et votre mot de passe de l'UTT. Indiquez les.
+
+Ça ne marche toujours pas ? Saisissez à nouveau votre nom de connexion et votre mot de passe. Vous avez probablement fait une faute de frappe. Si vous êtes sur un ordinateur inhabituel pour vous (ex : un mac), vous n'appuyez peut-être pas sur les bonnes touches...
+
+Dans le cas (très rare) où la correction de votre nom de connexion et de votre mot de passe ne suffit pas, c'est que vous n'êtes pas dans les listes d'inscription d'IF14 ou que votre nom de connexion à l'UTT n'est pas "standard". Contactez alors votre responsable de TD. 
 
 Cliquez sur le point de vue '''Grille d'analyse des SI''' pour charger la grille. Vous pouvez alors commencer votre analyse.
 
