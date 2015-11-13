@@ -47,7 +47,7 @@ ATTENTION : Lorsque votre navigation n'a rien à voir avec le cours, pensez à F
 
 Vous allez analyser l'entretien avec la grille d'analyse qui a été créée pour vous. 
 
-Pour accéder à ce point de vue, cliquez dans LaSuli, à droite de l'onglet "'''document'''", sur l'onglet "'''+'''". Vous verrez alors "'''Grille d'analyse des SI'''" dans la liste des '''points de vue'''.
+Pour accéder à ce point de vue, cliquez en haut du panneau latéral, à droite de l'onglet "'''document'''", sur l'onglet "'''+'''". Vous verrez alors "'''Grille d'analyse des SI'''" dans la liste des '''points de vue'''.
 
 SI VOUS NE TROUVEZ PAS CE POINT DE VUE, vérifiez dans la configuration de LaSuli (icône en forme d'outils) que vous avez bien indiqué votre nom de connexion et votre mot de passe de l'UTT. Indiquez les.
 
