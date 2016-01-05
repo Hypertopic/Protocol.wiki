@@ -23,8 +23,8 @@ Note pour ceux qui auraient installé LaSuli autrefois :
 
 == Analyser une image ==
 
-Afin de pouvoir revenir à tout moment à ce guide, ouvrez les liens dans une AUTRE fenêtre.
-Merci aussi de n'utiliser qu'UN SEUL onglet par fenêtre. 
+Afin de pouvoir revenir à tout moment à ce guide, ouvrez les liens dans un AUTRE navigateur.
+Merci de n'utiliser qu'UNE SEULE fenêtre dans Firefox ! 
 
 Ouvrez [http://steatite.hypertopic.org/picture/f8a1a2518a20e1f0bc27c465957d0c90ecd5e2fc une image] sur le site de Steatite.
 
