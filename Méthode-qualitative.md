@@ -71,7 +71,7 @@ Assurez vous d'avoir une version à jour de Lasuli : `Outils>Modules complément
 * Continuez l'analyse en essayant de garder un nombre raisonnable d'étiquettes. Notez que vous pouvez également déplacer un fragment d'une étiquette vers une autre.
 
 `ATTENTION`
-* Lorsque LaSuli est ouvert, n'ouvrez qu'une seule fenêtre de Firefox (et qu'un seul onglet) à la fois
+* Lorsque LaSuli est ouvert, n'ouvrez qu'une seule fenêtre de Firefox à la fois
 * Lorsque votre navigation n'a rien à voir avec le cours, pensez à **fermer** LaSuli de sorte que votre navigation reste privée.
 * Si vous vous trompez de nom de connexion ou de mot de passe, ne les corrigez **pas** dans la fenêtre de dialogue mais directement dans le panneau de configuration de LaSuli (via le menu `Outils` [[lasuli_settings_icon.png]]).
 * Si un décalage de fragments apparaît, veillez à immédiatement rafraîchir la page. 
