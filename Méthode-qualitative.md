@@ -18,13 +18,13 @@ Dépôt de la transcription
 -------------------------
 Voici les étapes à suivre scrupuleusement :
 
-1. Rendez-vous sur la [plateforme de dépôt des entretiens](http://www.cassandre-qda.ulg.ac.be/text/edtgestion_2016/?by=name) (Cassandre)
+1. Rendez-vous sur la [plateforme de dépôt des entretiens](http://www.cassandre-qda.ulg.ac.be/text/gdoc0006_2016/?by=name) (Cassandre)
 1. Au bas de la page, actionnez le bouton `+` , pour initier un nouveau dépôt.
 1. Dans la page qui s'ouvre, renseignez les renseignements suivants
     - Titre : Saisissez, dans le champ intitulé `Titre`, le Nom et le Prénom de la personne qui a conduit l'entretien (il ne s'agit pas de la même personne que celle qui a transcrit l'entretien).``` Exemple : Dupont Émile```
     - `Corpus` : Ne modifiez pas le nom du corpus.
     - `Lieu` : lieu où s'est déroulé l'entretien
-    - `Groupe` : consignez votre numéro de groupe (ne vous trompez pas)
+    - `Équipe` : consignez votre numéro d'équipe (ne vous trompez pas)
     - `Date` : date à laquelle l'entretien à été réalisé ```Exemple : 26/1/2015```
     - `Transcription` : nom et prénom de la personne qui a transcrit l'entretien (il ne s'agit ''pas'' de la même personne que `Titre`). 
 ``` Exemple : Lynch Harold```
@@ -34,12 +34,12 @@ Voici les étapes à suivre scrupuleusement :
 1. Le bouton permettant d' `Ajoutez un tour de parole` se situe au bas de la page. Dans le champ `Acteur`, saisissez `Informateur` et dans le champ `Tour de parole`, saisissez ce que l'informateur vous a dit.
 1. Et ainsi de suite jusqu'à la fin de l'entretien (voyez plus bas, à gauche, une illustration de l'apparence du formulaire)
 
-Lorsque vous avez terminé la transcription, pensez à sauvegarder votre travail (bouton `Tour de parole`). Une fois sauvegardé, l'entretien apparaît, correctement mis en forme (voyez plus bas, à droite, une illustration de l'apparence de l'entretien mis en forme). Relisez-le pour vérifier que l'orthographe est correcte. Si vous repérez une coquille, utilisez le bouton `Éditer` (au bas de la page) pour la corriger.
+Lorsque vous avez terminé la transcription, pensez à sauvegarder votre travail (bouton `Terminé`). Une fois sauvegardé, l'entretien apparaît, correctement mis en forme (voyez plus bas, à droite, une illustration de l'apparence de l'entretien mis en forme). Relisez-le pour vérifier que l'orthographe est correcte. Si vous repérez une coquille, utilisez le bouton `Éditer` (au bas de la page) pour la corriger.
 
-Si vous devez fermer Firefox avant d'avoir terminé la retranscription, enregistrer votre travail (bouton `Enregistrer`). Vous pourrez ultérieurement reprendre une transcription interrompue grâce au bouton `Éditer` au bas de la page. 
+Si vous devez fermer Firefox avant d'avoir terminé la retranscription, enregistrer votre travail (bouton `Terminé`). Vous pourrez ultérieurement reprendre une transcription interrompue grâce au bouton `Éditer` au bas de la page. 
  
-Étiquetage
-==========
+Étiqueter
+=========
 Avant de commencer
 ------------------
 La première étape consiste à installer et configurer le module d'étiquetage, appelé ''LaSuli''.
