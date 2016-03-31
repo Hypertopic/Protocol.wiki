@@ -1,5 +1,5 @@
-- [Philosophy](wiki#philosophy)
-- [Software suite](wiki#software-suite)
+- [Philosophy](#philosophy)
+- [Software suite](../wiki#software-suite)
 - [Case studies](wiki#case-studies)
 - [Frequently asked questions](wiki#frequently-asked-questions)
 - [Tutorials](wiki#tutorials)
