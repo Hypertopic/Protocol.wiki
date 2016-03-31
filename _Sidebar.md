@@ -1,4 +1,4 @@
-# Hypertopic
+# [Hypertopic](../wiki)
 - [Philosophy](../wiki#philosophy)
 - [Software suite](../wiki#software-suite)
 - [Case studies](../wiki#case-studies)
