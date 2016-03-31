@@ -5,11 +5,16 @@ Ce projet est réalisé en collaboration avec les [Archives de l'Aube](http://ww
 Corpus photographiques
 ----------------------
 
+![](http://steatite.hypertopic.org/thumbnail/3040d85ad6c93f7ae989d7009a0a25f7c066e8e0)
+![](http://steatite.hypertopic.org/thumbnail/85035b1d70582249a6672d48a73beb0c1a942fa8)
+![](http://steatite.hypertopic.org/thumbnail/09ed0231d8b5efa8cd345611282e4022a995b0fb)
+![](http://steatite.hypertopic.org/thumbnail/f6acc1b11ccf6bc3a759abe68202c32f40a3f5e7)
++
+![](http://steatite.hypertopic.org/thumbnail/8c52e585a03733b6690839490f1c49107c38dded)
+...
 
 Description des photographies
 -----------------------------
 
-
 Analyse des vitraux historiés
 -----------------------------
-
