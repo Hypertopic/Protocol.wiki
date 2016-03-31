@@ -2,14 +2,14 @@ Ce projet est réalisé en collaboration avec les [Archives de l'Aube](http://ww
 
 À ce stade, il s'agit d'une simple "preuve de concept", réalisée sur fonds propres, afin d'expérimenter ce que l'approche et les outils du Web "socio-sémantique" pourraient apporter à l'étude scientifique des vitraux de l'Aube et à leur diffusion auprès des citoyens et des touristes.
 
-Le corpus
----------
+Corpus photographiques
+----------------------
 
 
-Les données de description
---------------------------
+Description des photographies
+-----------------------------
 
 
-L'analyse des scènes
---------------------
+Analyse des vitraux historiés
+-----------------------------
 
