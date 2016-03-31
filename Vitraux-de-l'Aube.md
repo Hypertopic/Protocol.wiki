@@ -18,6 +18,7 @@ Démonstration avec [Steatite](http://steatite.hypertopic.org/) – *Serveur de 
 Description des photographies
 -----------------------------
 
+![](../wiki/vitraux-attributes2.png)
 ![](../wiki/vitraux-attributes.png)
 
 Démonstration avec [LaSuli](https://hypertopic.s3.amazonaws.com/lasuli.xpi) – *Logiciel d'annotation sociale à l'usage des lecteurs-interprètes* (nécessite Firefox).
