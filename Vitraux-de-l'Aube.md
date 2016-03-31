@@ -13,12 +13,18 @@ Corpus photographiques
 ![](http://steatite.hypertopic.org/thumbnail/8c52e585a03733b6690839490f1c49107c38dded)
 ...
 
+Démonstration avec [Steatite](http://steatite.hypertopic.org/) – *Serveur de traitement, d'émission et d'archivage d'images*.
+
 Description des photographies
 -----------------------------
 
 ![](../wiki/vitraux-attributes.png)
 
+Démonstration avec [LaSuli](https://hypertopic.s3.amazonaws.com/lasuli.xpi) – *Logiciel d'annotation sociale à l'usage des lecteurs-interprètes*.
+
 Analyse des vitraux historiés
 -----------------------------
 
 ![](../wiki/vitraux-viewpoints.png)
+
+Démonstration avec [Porphyry](https://hypertopic.s3.amazonaws.com/porphyry.6.jnlp) – *logiciel de feuilletage multi-dimensionnel d'arborescences documentaires*. 
