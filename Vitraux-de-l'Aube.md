@@ -20,11 +20,11 @@ Description des photographies
 
 ![](../wiki/vitraux-attributes.png)
 
-Démonstration avec [LaSuli](https://hypertopic.s3.amazonaws.com/lasuli.xpi) – *Logiciel d'annotation sociale à l'usage des lecteurs-interprètes*.
+Démonstration avec [LaSuli](https://hypertopic.s3.amazonaws.com/lasuli.xpi) – *Logiciel d'annotation sociale à l'usage des lecteurs-interprètes* (nécessite Firefox).
 
 Analyse des vitraux historiés
 -----------------------------
 
 ![](../wiki/vitraux-viewpoints.png)
 
-Démonstration avec [Porphyry](https://hypertopic.s3.amazonaws.com/porphyry.6.jnlp) – *logiciel de feuilletage multi-dimensionnel d'arborescences documentaires*. 
+Démonstration avec [Porphyry](https://hypertopic.s3.amazonaws.com/porphyry.6.jnlp) – *logiciel de feuilletage multi-dimensionnel d'arborescences documentaires* (nécessite Java). 
