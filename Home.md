@@ -37,6 +37,7 @@ Qualitative analysis of texts:
 
 Qualitative analysis of pictures:
 
+* [[Vitraux de l'Aube]] (FRENCH)
 * [[Iron age]]
 * [[Dionysos & banquets]]
 * [[Megara Hyblaea necropolis]]
