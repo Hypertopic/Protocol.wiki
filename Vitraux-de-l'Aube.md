@@ -16,9 +16,9 @@ Corpus photographiques
 Description des photographies
 -----------------------------
 
-![](../vitraux-attributes.png)
+![](../wiki/vitraux-attributes.png)
 
 Analyse des vitraux historiés
 -----------------------------
 
-![](../vitraux-viewpoints.png)
+![](../wiki/vitraux-viewpoints.png)
