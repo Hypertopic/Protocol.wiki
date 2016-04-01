@@ -29,3 +29,9 @@ Analyse des vitraux historiés
 ![](../wiki/vitraux-viewpoints.jpg)
 
 Démonstration avec [Porphyry](https://hypertopic.s3.amazonaws.com/porphyry.6.jnlp) – *logiciel de feuilletage multi-dimensionnel d'arborescences documentaires* (nécessite Java). 
+
+En savoir plus ?
+-----------------
+
+Notre site officiel se trouve à l'adresse <http://hypertopic.org/>.
+Vous y trouverez des copies d'écran, des vidéos, des articles scientifiques, ainsi qu'un lien vers [notre site communautaire](https://github.com/Hypertopic/Protocol/wiki).
