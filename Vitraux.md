@@ -42,7 +42,9 @@ C'est mon point de vue !
 - Si ce n'est pas déjà fait, il peut définir l'auteur (`creator: Denis Krieger`) et le lieu (`spatial: Cathédrale Saint-Pierre Saint-Paul, Troyes`) de la prise de vue.
 - Il va enrichir la description du vitrail grâce à ce qu'en dit le fascicule. 
 - Il crée son point de vue avec ![plus](http://tosi.eu/mecano/img/plus.png "+"), le nomme ( ***Analyse par Lorraine*** )
-![Point de vue](http://tosi.eu/mecano/img/vue.png "Point de vue") et ajoute des mots clefs ![aj](http://tosi.eu/mecano/img/aj.png "Ajouter mot-clef").
+![Point de vue](http://tosi.eu/mecano/img/vue.png "Point de vue") et ajoute des mots clefs.
+
+![aj](http://tosi.eu/mecano/img/aj.png "Ajouter mot-clef").
 
 ![tag](http://tosi.eu/mecano/img/tag.png "tag")Attacher le mot-clef à ce vitrail
 
@@ -60,7 +62,9 @@ Aussi, vous pouvez créer des arborescence de mot-clefs en sélectionnant le mot
 
 - L'usager indique à son voisin quel vitrail il avait choisi et inversement.
 - Depuis son point de vue, l'usager attache d'autres mots-clefs au vitrail de son voisin .
-- Dans le volet "document", il peut voir une synthèse des mots-clefs attachés par l'ensemble des analystes sous la forme d'un nuage de thèmes. ![Thèmes](http://tosi.eu/mecano/img/themes.png "Thèmes")
+- Dans le volet "document", il peut voir une synthèse des mots-clefs attachés par l'ensemble des analystes sous la forme d'un nuage de thèmes. 
+
+![Thèmes](http://tosi.eu/mecano/img/themes.png "Thèmes")
 
 Un point de vue partagé
 -----------------------
@@ -74,7 +78,7 @@ Sélectionnez le point de vue ***Histoire de l'art***
 
 - Il utilise les mots-clefs disponibles pour tagger le vitrail. Le point de vue "Histoire de l'art" est riche, on peut explorer l'arborescence.
 
-![art](http://tosi.eu/mecano/img/art.png "Mots clefs art")"
+![art](http://tosi.eu/mecano/img/art.png "Mots clefs art")
 
 Recommencez la manipulation avec le point de vue ***Histoire des religions***
 
@@ -83,5 +87,5 @@ Feuilleter les analyses et faire des hypothèses
 
 - L'usager installe et lance Porphyry.
 - Ouvrir les deux points de vue de l'analyste "aaf".
-- Les analyses sont très basiques, le corpus incomplet, mais les co-occurences sont déjà potentiellement intéressantes : l'usager explore le graphe (un clic : faire une nouvelle requête ; CTRL+clic : ajouter à la requête).
+- Les analyses sont très basiques, le corpus incomplet, mais les co-occurences sont déjà potentiellement intéressantes : l'usager explore le graphe (clic : faire une nouvelle requête ; CTRL+clic : ajouter à la requête).
 
