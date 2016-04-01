@@ -26,6 +26,6 @@ Démonstration avec [LaSuli](https://hypertopic.s3.amazonaws.com/lasuli.xpi) –
 Analyse des vitraux historiés
 -----------------------------
 
-![](../wiki/vitraux-viewpoints.png)
+![](../wiki/vitraux-viewpoints.jpg)
 
 Démonstration avec [Porphyry](https://hypertopic.s3.amazonaws.com/porphyry.6.jnlp) – *logiciel de feuilletage multi-dimensionnel d'arborescences documentaires* (nécessite Java). 
