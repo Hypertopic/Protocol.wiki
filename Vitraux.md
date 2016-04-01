@@ -22,7 +22,7 @@ Note : Pour la suite, les adresses de Steatite, LaSuli, Porphyry sont indiquées
 --------------------
 
 - L'usager va sur le site de Steatite, ouvre le corpus du recensement de 1907-1914, choisit une photographie de vitrail.
-- Il installe LaSuli et l'affiche ( *Affichage> Panneau latéral > LaSuli *).
+- Il installe LaSuli et l'affiche (*Affichage> Panneau latéral > LaSuli*).
 - Il voit un certain nombre de métadonnées.
 - Il va dans les réglages, en bas à droite de LaSuli ![Réglages](http://tosi.eu/mecano/img/settings.png "Réglages") et saisit son login et son mot de passe.
 - Il ajoute la clef `created` et la valeur `1907/1914` (date de création selon la norme Dublin Core).
@@ -41,8 +41,9 @@ C'est mon point de vue !
 - L'usager retourne dans la page des corpus, et va voir celui du Dr Krieger. Il choisit une photographie de la cathédrale qu'il a dans son fascicule.
 - Si ce n'est pas déjà fait, il peut définir l'auteur (`creator: Denis Krieger`) et le lieu (`spatial: Cathédrale Saint-Pierre Saint-Paul, Troyes`) de la prise de vue.
 - Il va enrichir la description du vitrail grâce à ce qu'en dit le fascicule. 
-- Il crée son point de vue avec ![plus](http://tosi.eu/mecano/img/plus.png "+"), le nomme ( ***Analyse par Lorraine*** )
-![Point de vue](http://tosi.eu/mecano/img/vue.png "Point de vue") et ajoute des mots clefs.
+- Il crée son point de vue avec ![plus](http://tosi.eu/mecano/img/plus.png "+"), le nomme ( ***Analyse par Lorraine*** ) et ajoute des mots clefs.
+
+![Point de vue](http://tosi.eu/mecano/img/vue.png "Point de vue") 
 
 ![aj](http://tosi.eu/mecano/img/aj.png "Ajouter mot-clef").
 
@@ -61,7 +62,7 @@ C'est mon point de vue !
 Aussi, vous pouvez créer des arborescence de mot-clefs en sélectionnant le mot-clef avant d'en créer un fils.
 
 - L'usager indique à son voisin quel vitrail il avait choisi et inversement.
-- Depuis son point de vue, l'usager attache d'autres mots-clefs au vitrail de son voisin .
+- Depuis son point de vue, l'usager attache d'autres mots-clefs au vitrail de son voisin.
 - Dans le volet "document", il peut voir une synthèse des mots-clefs attachés par l'ensemble des analystes sous la forme d'un nuage de thèmes. 
 
 ![Thèmes](http://tosi.eu/mecano/img/themes.png "Thèmes")
@@ -88,4 +89,3 @@ Feuilleter les analyses et faire des hypothèses
 - L'usager installe et lance Porphyry.
 - Ouvrir les deux points de vue de l'analyste "aaf".
 - Les analyses sont très basiques, le corpus incomplet, mais les co-occurences sont déjà potentiellement intéressantes : l'usager explore le graphe (clic : faire une nouvelle requête ; CTRL+clic : ajouter à la requête).
-
