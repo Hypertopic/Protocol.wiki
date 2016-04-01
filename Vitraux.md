@@ -57,9 +57,9 @@ C'est mon point de vue !
 
 ![Supprimer](http://tosi.eu/mecano/img/poubelle.png "supprimer")Supprimer le mot-clef pour tous les vitraux
 
-**Attention :** si vous ne cliquez pas sur ![tag](http://tosi.eu/mecano/img/tag.png "tag"), le mot clef sélectionné ne sera pas appliqué au vitrail.
+**Attention :** s'il ne clique pas sur ![tag](http://tosi.eu/mecano/img/tag.png "tag"), le mot clef sélectionné ne sera pas appliqué au vitrail.
 
-Aussi, vous pouvez créer des arborescence de mot-clefs en sélectionnant le mot-clef avant d'en créer un fils.
+Aussi, il peut créer des arborescence de mot-clefs en sélectionnant le mot-clef avant d'en créer un fils.
 
 - L'usager indique à son voisin quel vitrail il avait choisi et inversement.
 - Depuis son point de vue, l'usager attache d'autres mots-clefs au vitrail de son voisin.
