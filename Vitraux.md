@@ -14,7 +14,7 @@ Pendant qu'Aurélien fait l'introduction
 
 - Sur votre propre ordinateur, inviter chaque personne ayant un ordinateur à rejoindre la communauté "Vitraux" : http://vitraux.community.hypertopic.org
 - Vérifier qu'elle crée son mot de passe (à partir du courriel reçu)... et l'a retenu !
-- L'abonner (son login est de la forme `son_nom.son_prenom`) aux *deux* points de vue : http://argos2.hypertopic.org/user/aaf
+- L'abonner (son login est de la forme `son_prenom.son_nom`) aux *deux* points de vue : http://argos2.hypertopic.org/user/aaf
 
 Note : Pour la suite, les adresses de Steatite, LaSuli, Porphyry sont indiquées sur https://git.io/vitraux
 
@@ -31,36 +31,18 @@ Note : Pour la suite, les adresses de Steatite, LaSuli, Porphyry sont indiquées
 Tous les serveurs naissent égaux
 --------------------------------
 
-- Toujours sur la même photographie. Il va dans les réglages de LaSuli et ajoute un autre serveur : `http://steatite.hypertopic.org/`. Il voit que le nom du fichier (éventuellement modifié) est affiché ainsi que la date de prise de vue et la géolocalisation qui sont extraites à la volée.
+- Toujours sur la même photographie. Il va dans les réglages de LaSuli et ajoute un autre serveur : `http://steatite.hypertopic.org/`. Il voit que sont affichés le nom du fichier (éventuellement modifié par un humain) ainsi que la date de prise de vue et la géolocalisation qui sont extraites à la volée.
 - Il retourne au corpus et ouvre la photographie intitulée "sacrifice" (CTRL+F). Il voit qu'il y a deux noms concurrents.
 
-Exercice 2: Mener son analyse
------------------------------
+C'est mon point de vue !
+------------------------
 
-### Corpus Krieger
-
-Retournez sur la page principale de l'inventaire (<http://steatite.hypertopic.org>). 
-
-Ouvrir le corpus *Vitraux - Dr. Krieger*.
-
-Trier la liste par Nom.
-
-Choisissez un corpus papier à propos d'une église Troyenne.
-Choisissez-y un vitrail.
-
-Dans le panneau LaSuli, créez votre point de vue avec ![plus](http://tosi.eu/mecano/img/plus.png "+"). Nommez-le ( ***Analyse par Lorraine*** )
-![Point de vue](http://tosi.eu/mecano/img/vue.png "Point de vue")
-
-#### Ajouter des mots-clefs
-
-Enrichissez la description du vitrail grâce au corpus papier.
-Pour cela, ajoutez des mots-clefs.
-( Ne pas se soucier des catégories d'analyse)
-
-![aj](http://tosi.eu/mecano/img/aj.png "Ajouter mot-clef")
-
-Dans la fenêtre "Feuilleter les mots-clefs", cliquez sur votre analyse.
-La liste des mots-clefs disponibles s'affiche. Si vous n'en n'avez pas, vous pouvez en créer.
+- Distribuer les photocopies de l'extrait du Corpus vitrearum (aux éditions du CNRS). S'il y a plus de 10 usagers ayant un ordinateur utilisable, scinder les fascicules.
+- L'usager retourne dans la page des corpus, et va voir celui du Dr Krieger. Il choisit une photographie de la cathédrale qu'il a dans son fascicule.
+- Si ce n'est pas déjà fait, il peut définir l'auteur (`creator: Denis Krieger`) et le lieu (`spatial: Cathédrale Saint-Pierre Saint-Paul, Troyes`) de la prise de vue.
+- Il va enrichir la description du vitrail grâce à ce qu'en dit le fascicule. 
+- Il crée son point de vue avec ![plus](http://tosi.eu/mecano/img/plus.png "+"), le nomme ( ***Analyse par Lorraine*** )
+![Point de vue](http://tosi.eu/mecano/img/vue.png "Point de vue") et ajoute des mots clefs ![aj](http://tosi.eu/mecano/img/aj.png "Ajouter mot-clef").
 
 ![tag](http://tosi.eu/mecano/img/tag.png "tag")Attacher le mot-clef à ce vitrail
 
@@ -76,54 +58,30 @@ La liste des mots-clefs disponibles s'affiche. Si vous n'en n'avez pas, vous pou
 
 Aussi, vous pouvez créer des arborescence de mot-clefs en sélectionnant le mot-clef avant d'en créer un fils.
 
-Ajoutez des mots-clefs à votre vitrail.
+- L'usager indique à son voisin quel vitrail il avait choisi et inversement.
+- Depuis son point de vue, l'usager attache d'autres mots-clefs au vitrail de son voisin .
+- Dans le volet "document", il peut voir une synthèse des mots-clefs attachés par l'ensemble des analystes sous la forme d'un nuage de thèmes. ![Thèmes](http://tosi.eu/mecano/img/themes.png "Thèmes")
 
+Un point de vue partagé
+-----------------------
 
-#### Explorer les mots-clefs
-
-Echangez votre corpus avec votre voisin, en vous indiquant quel vitrail vous aviez choisi.
-
-En allant sur un vitrail, les infos affichées sur LaSuli indiquent les mots-clefs attachés par tous les analystes sous **Thèmes**.
-
-![Thèmes](http://tosi.eu/mecano/img/themes.png "Thèmes")
-
-Attachez d'autres mots-clefs au vitrail que l'on vous a donné, depuis votre point de vue.
-
-
-#### Utiliser les autres points de vue
-Positionnez vous sur le vitrail de votre choix.
-Vous pouvez vous aider des points de vue des autres analystes pour enrichir le document.
-Pour cela, ouvrez un autre point de vue ![plus](http://tosi.eu/mecano/img/plus.png "+").
+- L'usager se positionne sur le vitrail de son choix.
+- Il ouvre le point de vue "histoire de l'art" ![plus](http://tosi.eu/mecano/img/plus.png "+").
 
 ![Autres](http://tosi.eu/mecano/img/other.png "Autres")
 
 Sélectionnez le point de vue ***Histoire de l'art***
 
-À nouveau, servez-vous des mots-clefs disponible pour tagger le vitrail.
-
-Le point de vue Histoire de l'art est riche, vous pouvez explorer les catégories de mots clefs dans l'arbre.
+- Il utilise les mots-clefs disponibles pour tagger le vitrail. Le point de vue "Histoire de l'art" est riche, on peut explorer l'arborescence.
 
 ![art](http://tosi.eu/mecano/img/art.png "Mots clefs art")"
 
 Recommencez la manipulation avec le point de vue ***Histoire des religions***
 
+Feuilleter les analyses et faire des hypothèses
+-----------------------------------------------
 
-### Analyse
-
-Il est possible de visualiser toutes les informations attachées à un vitrail, ou à une liste de vitraux.
-Nous allons pour cela utiliser un autre logiciel : **Porphyry**.
-
-
-### Et après ?
-
-Vous voulez en savoir plus ?
-Notre site officiel se trouve à l'adresse <http://hypertopic.org/>.
-Vous y trouverez des copies d'écran, des vidéos, des articles scientifiques, ainsi qu'un lien vers [notre site communautaire](https://github.com/Hypertopic/Protocol/wiki).
-
-
-
-
-
-
-
+- L'usager installe et lance Porphyry.
+- Ouvrir les deux points de vue de l'analyste "aaf".
+- Les analyses sont très basiques, le corpus incomplet, mais les co-occurences sont déjà potentiellement intéressantes : l'usager explore le graphe (un clic : faire une nouvelle requête ; CTRL+clic : ajouter à la requête).
 
