@@ -9,84 +9,30 @@ Dans la suite de cet atelier, nous manipulerons trois logiciels conçus dans la 
 - **LaSuli**, *logiciel d'annotation sociale à l'usage des lecteurs-interprètes*,
 - **Porphyry**, *logiciel de feuilletage multi-dimensionnel d'arborescences documentaires*.
 
+Pendant qu'Aurélien fait l'introduction
+---------------------------------------
 
-Exercice 1: Exploration
------------------------
+- Sur votre propre ordinateur, inviter chaque personne ayant un ordinateur à rejoindre la communauté "Vitraux" : http://vitraux.community.hypertopic.org
+- Vérifier qu'elle crée son mot de passe (à partir du courriel reçu)... et l'a retenu !
+- L'abonner (son login est de la forme `son_nom.son_prenom`) aux *deux* points de vue : http://argos2.hypertopic.org/user/aaf
 
+Note : Pour la suite, les adresses de Steatite, LaSuli, Porphyry sont indiquées sur https://git.io/vitraux
 
+Écrire dans la marge
+--------------------
 
-### Téléchargements
+- L'usager va sur le site de Steatite, ouvre le corpus du recensement de 1907-1914, choisit une photographie de vitrail.
+- Il installe LaSuli et l'affiche ( *Affichage> Panneau latéral > LaSuli *).
+- Il voit un certain nombre de métadonnées.
+- Il va dans les réglages, en bas à droite de LaSuli ![Réglages](http://tosi.eu/mecano/img/settings.png "Réglages") et saisit son login et son mot de passe.
+- Il ajoute la clef `created` et la valeur `1907-1914` (attribut selon la norme Dublin Core).
+- L'usager retourne dans la page des corpus, et va voir celui d'A. Bénel, et ouvre la deuxième photographie. Il voit que l'on peut aussi mettre des attributs sur mesure comme le numéro de baie.
 
-Ouvrez une fenêtre [Firefox](http://firefox.com).
-Téléchargez [LaSuli](https://hypertopic.s3.amazonaws.com/lasuli.xpi).
-Une fois le téléchargement terminé, ouvrir le fichier nommé Lasuli
+Tous les serveurs naissent égaux
+--------------------------------
 
-Autorisez l'installation de ce module Firefox. 
-
-**Important** A partir de maintenant, assurez-vous de n'avoir qu'une seule fenêtre ouverte sous firefox.
-
-**A détailler**
-Se créer un compte hypertopic, le noter.
-
-Affichez le panneau latéral LaSuli ( *Affichage> Panneau latéral > LaSuli *).
-
-Allez dans les réglages, en bas à droite de LaSuli.
-![Réglages](http://tosi.eu/mecano/img/settings.png "Réglages")
-Entrez vos identifiants pour Hypertopic.
-
-**Parallèlement**
-*Leur donner accès au point de vue Histoire des religions et Histoire de l'Art.*
-
-
-**A détailler**
-Installer [Porphyry](https://hypertopic.s3.amazonaws.com/porphyry.6.jnlp).
-
-
-### Exploration du corpus des vitraux 1907-1914
-
-Rendez-vous sur l'inventaire (<http://steatite.hypertopic.org>). 
-Vous arrivez sur une page listant plusieurs corpus.
-
-Ouvrir le corpus *Vitraux - Recensement*.
-
-#### Ajout d'un attribut standard
-Choisissez un vitrail.
-
-Ajoutez-lui un attribut ( selon Dublin Core )
-
-
-ex. la date (attribut *created*)
-
-
-### Exploration du corpus de A. Bénel
-
-Retournez sur la page principale de l'inventaire (<http://steatite.hypertopic.org>). 
-
-Ouvrez le corpus *Vitraux - Bénel*.
-
-Triez la liste par Nom.
-
-Sur le panneau LaSuli, allez dans les réglages et ajoutez un nouveau service. Connectez-vous à l'aide des même identifiants.
-
-![nouveau service](http://tosi.eu/mecano/img/nouveauservice.png "Nouveau service")
-
-Quittez les réglages, LaSuli.
-
-Choisissez la photo nommée NDT 0001-...
-
-Observez ses attributs, qui s'affichent dans LaSuli. Ces attributs sont les métadonnées directement de la photo.
-
-#### Ajout d'un attribut non standard
-On peut ajouter des attributs non standard qui ont un intérêt avec le corpus.
-
-ex. Le numéro de baie d'un vitrail, disponible sur le plan d'une église, ou dans le nom du fichier (NDT **0001**-...).
-
-Essayez d'ajouter un attribut de la sorte à un vitrail du corpus.
-
-Vous avez à présent les clés pour utiliser LaSuli à des fins d'analyse.
-
-
-
+- Toujours sur la même photographie. Il va dans les réglages de LaSuli et ajoute un autre serveur : `http://steatite.hypertopic.org/`. Il voit que le nom du fichier (éventuellement modifié) est affiché ainsi que la date de prise de vue et la géolocalisation qui sont extraites à la volée.
+- Il retourne au corpus et ouvre la photographie intitulée "sacrifice" (CTRL+F). Il voit qu'il y a deux noms concurrents.
 
 Exercice 2: Mener son analyse
 -----------------------------
@@ -173,7 +119,6 @@ Nous allons pour cela utiliser un autre logiciel : **Porphyry**.
 Vous voulez en savoir plus ?
 Notre site officiel se trouve à l'adresse <http://hypertopic.org/>.
 Vous y trouverez des copies d'écran, des vidéos, des articles scientifiques, ainsi qu'un lien vers [notre site communautaire](https://github.com/Hypertopic/Protocol/wiki).
-
 
 
 
