@@ -71,21 +71,19 @@ Un point de vue partagé
 -----------------------
 
 - L'usager se positionne sur le vitrail de son choix.
-- Il ouvre le point de vue "histoire de l'art" ![plus](http://tosi.eu/mecano/img/plus.png "+").
+- Il ouvre le point de vue **histoire de l'art** ![plus](http://tosi.eu/mecano/img/plus.png "+").
 
 ![Autres](http://tosi.eu/mecano/img/other.png "Autres")
-
-Sélectionnez le point de vue ***Histoire de l'art***
 
 - Il utilise les mots-clefs disponibles pour tagger le vitrail. Le point de vue "Histoire de l'art" est riche, on peut explorer l'arborescence.
 
 ![art](http://tosi.eu/mecano/img/art.png "Mots clefs art")
 
-Recommencez la manipulation avec le point de vue ***Histoire des religions***
+Il recommence la manipulation avec le point de vue **Histoire des religions**.
 
 Feuilleter les analyses et faire des hypothèses
 -----------------------------------------------
 
 - L'usager installe et lance Porphyry.
-- Ouvrir les deux points de vue de l'analyste "aaf".
+- Il ouvre les deux points de vue de l'analyste "aaf".
 - Les analyses sont très basiques, le corpus incomplet, mais les co-occurences sont déjà potentiellement intéressantes : l'usager explore le graphe (clic : faire une nouvelle requête ; CTRL+clic : ajouter à la requête).
