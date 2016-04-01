@@ -25,7 +25,7 @@ Note : Pour la suite, les adresses de Steatite, LaSuli, Porphyry sont indiquées
 - Il installe LaSuli et l'affiche ( *Affichage> Panneau latéral > LaSuli *).
 - Il voit un certain nombre de métadonnées.
 - Il va dans les réglages, en bas à droite de LaSuli ![Réglages](http://tosi.eu/mecano/img/settings.png "Réglages") et saisit son login et son mot de passe.
-- Il ajoute la clef `created` et la valeur `1907-1914` (attribut selon la norme Dublin Core).
+- Il ajoute la clef `created` et la valeur `1907/1914` (date de création selon la norme Dublin Core).
 - L'usager retourne dans la page des corpus, et va voir celui d'A. Bénel, et ouvre la deuxième photographie. Il voit que l'on peut aussi mettre des attributs sur mesure comme le numéro de baie.
 
 Tous les serveurs naissent égaux
