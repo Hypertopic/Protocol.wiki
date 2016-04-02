@@ -5,4 +5,4 @@
 - [Frequently asked questions](../wiki#frequently-asked-questions)
 - [Tutorials](../wiki#tutorials)
 - [Protocol specification](../wiki#protocol-specification)
-- [Other social semantic Web software](../wiki#other-social-semantic-web)
+- [Other social semantic Web software](../wiki#other-social-semantic-web-software)
