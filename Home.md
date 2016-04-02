@@ -60,7 +60,7 @@ Frequently asked questions
 * on pictures analysis,
 * on knowledge management.
 
-Tutorials 
+Tutorials
 ---------
 
 * for students in [information systems](wiki/IF14) (FRENCH)
