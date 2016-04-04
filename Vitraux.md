@@ -1,4 +1,4 @@
-Atelier proposé à l'occasion du forum l'*Association des archivistes de France*.
+Atelier proposé à l'occasion du second forum de l'*Association des archivistes de France* (01/04/2016).
 
 Archives numériques et construction du sens : Les vitraux de Troyes
 ===================================================================
@@ -9,18 +9,17 @@ Dans la suite de cet atelier, nous manipulerons trois logiciels conçus dans la 
 - **LaSuli**, *logiciel d'annotation sociale à l'usage des lecteurs-interprètes*,
 - **Porphyry**, *logiciel de feuilletage multi-dimensionnel d'arborescences documentaires*.
 
-Pendant qu'Aurélien fait l'introduction
----------------------------------------
-
-- Sur votre propre ordinateur, inviter chaque personne ayant un ordinateur à rejoindre la communauté "Vitraux" : http://vitraux.community.hypertopic.org
-- Vérifier qu'elle crée son mot de passe (à partir du courriel reçu)... et l'a retenu !
-- L'abonner (son login est de la forme `son_prenom.son_nom`) aux *deux* points de vue : http://argos2.hypertopic.org/user/aaf
-
-Note : Pour la suite, les adresses de Steatite, LaSuli, Porphyry sont indiquées sur https://git.io/vitraux
+À un certain moment de l'atelier, vous aurez besoin d'un compte. Vous pouvez en demander un **dès maintenant** à l'adresse <contact@hypertopic.org>.
 
 Écrire dans la marge
 --------------------
 
+- Allez sur le site de [Steatite](http://steatite.hypertopic.org/). Vous pouvez voir un certain nombre de corpus iconographiques dont quatre qui commencent par "Vitraux" : 
+  - `Vitraux - Recensement` correspond à un recensement du mobilier des petites églises de l'Aube effectué entre 1907 et 1914 (série "7fi" des Archives de l'Aube),
+  - `Vitraux - Moleda` à des clichés réalisés par un photographe professionnel à la demande des Archives de l'Aube,
+  - `Vitraux - CNRS` à un extrait de l'ouvrage (actuellement épuisé) "Vitraux de Champagne-Ardenne" publié en 1992 par l'Inventaire général des monuments et richesses artistiques de la France aux Éditions du CNRS dans la collection "Corpus vitrearum",
+  - `Vitraux - Dr Krieger` au dépôt auprès des archives de l'Aube d'une série de photographie des vitraux de l'Aube par Denis Krieger – amateur de vitraux connu sur le Web pour son très beau site sur les vitraux d'Europe,
+  - `Vitraux - Bénel` qui ouvre le projet, dans le prolongement du précédent, aux amateurs qui pourraient ainsi contribuer en déposant leurs propres photographies. 
 - L'usager va sur le site de Steatite, ouvre le corpus du recensement de 1907-1914, choisit une photographie de vitrail.
 - Il installe LaSuli et l'affiche (*Affichage> Panneau latéral > LaSuli*).
 - Il voit un certain nombre de métadonnées.
