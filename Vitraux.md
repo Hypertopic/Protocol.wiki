@@ -25,19 +25,20 @@ Dans la suite de cet atelier, nous manipulerons trois logiciels conçus dans la 
 - [Installez LaSuli](https://hypertopic.s3.amazonaws.com/lasuli.xpi).
 - Alors que la photographie est à l'écran, affichez LaSuli (`Affichage> Panneau latéral > LaSuli`).
 - Observez les métadonnées.
-- Allez dans les réglages, en bas à droite de LaSuli ![Réglages](http://tosi.eu/mecano/img/settings.png "Réglages") et saisissez le login qui vous a été attribué et le mot de passe que vous avez défini.
+- Allez dans les réglages, en bas à droite de LaSuli ![Réglages](http://tosi.eu/mecano/img/settings.png "Réglages") et saisissez le nom d'utilisateur qui vous a été attribué et le mot de passe que vous avez défini.
 - Ajoutez la clef `created` et la valeur `1907/1914` (période de création du document selon la norme Dublin Core).
-- Retournez dans la page des corpus, et allez voir celui d'A. Bénel. Ouvre la deuxième photographie. Constatez que les attributs (comme le numéro de baie) peuvent aussi être "sur mesure".
+- Retournez dans la page des corpus, et allez voir celui d'A. Bénel. Ouvrez la deuxième photographie. Constatez que les attributs (comme le numéro de baie) peuvent aussi être "sur mesure".
 
 Tous les serveurs naissent égaux
 --------------------------------
 
-- Toujours sur la même photographie. Il va dans les réglages de LaSuli et ajoute un autre serveur : `http://steatite.hypertopic.org/`. Il voit que sont affichés le nom du fichier (éventuellement modifié par un humain) ainsi que la date de prise de vue et la géolocalisation qui sont extraites à la volée.
-- Il retourne au corpus et ouvre la photographie intitulée "sacrifice" (CTRL+F). Il voit qu'il y a deux noms concurrents.
+- Toujours sur la même photographie, allez à nouveau dans les réglages de LaSuli et ajoutez un autre serveur : `http://steatite.hypertopic.org/`. Vous constatez alors que s'affichent également le nom du fichier (éventuellement modifié par un humain) ainsi que la date de prise de vue et la géolocalisation qui sont extraites du fichier "à la volée".
+- Retournez au corpus et ouvrez la photographie intitulée "sacrifice" (CTRL+F). Vous constatez qu'il y a deux noms concurrents.
 
 C'est mon point de vue !
 ------------------------
 
+- Choisissez une des baies de la cathédrale décrite dans le corpus vitrearum (p. [219](http://steatite.hypertopic.org/picture/4444a6a76538a215ca60cfe9e721d6306a1eef86), [220](http://steatite.hypertopic.org/picture/d7ff2ab6274c632c50f8bd992b0468e28acdffae), [221](http://steatite.hypertopic.org/picture/60c4e6574563fdb5a620dd49c98addb8ac5a745c), [222](http://steatite.hypertopic.org/picture/fb067dd08bdc9751d2319f1217aff0c338358dab), [223](http://steatite.hypertopic.org/picture/bf1bdf89970bdc5121abf8e2233e3701df210f2b), [224](http://steatite.hypertopic.org/picture/418c82c3d88e6a62c483fc98692926bb2875c796), [226](http://steatite.hypertopic.org/picture/1ac2c8e6fad600c45078e366bfa853809b47b061), [227](http://steatite.hypertopic.org/picture/e6a950abe0c28da66e96c2f892bfec7f9805d58b), [228](http://steatite.hypertopic.org/picture/0fc011c5b004b5e29ce03a7889d90bf0829aa10f), [229](http://steatite.hypertopic.org/picture/0fc011c5b004b5e29ce03a7889d90bf0829aa10f), [230](http://steatite.hypertopic.org/picture/0fc011c5b004b5e29ce03a7889d90bf0829aa10f), [231](http://steatite.hypertopic.org/picture/ae8ea3d589aee8317071af6eed4965b9f4bd6bc1), [232](http://steatite.hypertopic.org/picture/d4760ce130af765434894ca9bf4750ac1accca28), [233](http://steatite.hypertopic.org/picture/f3463aa6093178b46293a3f21c43344c1a2b77b0), [234](http://steatite.hypertopic.org/picture/a5aeda24cdd04f151eb0a2308740fe222854849f), [235](http://steatite.hypertopic.org/picture/ce15abb33e5e36a49c670df6a61a2403a5ac79eb), [236](http://steatite.hypertopic.org/picture/cf25b094d6869c74022287022a718cd0d798181c), [238](http://steatite.hypertopic.org/picture/0e7ebb1a5c73c72ad7ed11a4842dc03c8de8b68a), [239](http://steatite.hypertopic.org/picture/c9fa622ce40a9e5963088cfba2bb474d719dc78b), [240](http://steatite.hypertopic.org/picture/7700c29b51585d0e138c279c3fcaf7ca22e7e66f), [241](http://steatite.hypertopic.org/picture/24f553ba10e830ae6c9cb2ca3597ebf6368cba09))
 - Distribuer les photocopies de l'extrait du Corpus vitrearum (aux éditions du CNRS). S'il y a plus de 10 usagers ayant un ordinateur utilisable, scinder les fascicules.
 - L'usager retourne dans la page des corpus, et va voir celui du Dr Krieger. Il choisit une photographie de la cathédrale qu'il a dans son fascicule.
 - Si ce n'est pas déjà fait, il peut définir l'auteur (`creator: Denis Krieger`) et le lieu (`spatial: Cathédrale Saint-Pierre Saint-Paul, Troyes`) de la prise de vue.
