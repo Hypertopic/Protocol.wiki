@@ -75,7 +75,7 @@ Un point de vue partagé
 
 - Utilisez les mots-clefs disponibles pour tagger le vitrail. Le point de vue "Histoire de l'art" est riche, on peut explorer l'arborescence.
 
-![art](http://tosi.eu/mecano/img/art.png "Mots clefs art")
+![art](http://tosi.eu/mecano/img/art.png "Mots-clefs art")
 
 - Recommencez la manipulation avec le point de vue **Histoire des religions**.
 
