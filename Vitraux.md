@@ -14,18 +14,20 @@ Dans la suite de cet atelier, nous manipulerons trois logiciels conçus dans la 
 Écrire dans la marge
 --------------------
 
-- Allez sur le site de [Steatite](http://steatite.hypertopic.org/). Vous pouvez voir un certain nombre de corpus iconographiques dont quatre qui commencent par "Vitraux" : 
+- Ouvrez Firefox (LaSuli est une extension de ce dernier).
+- Allez sur le site de [Steatite](http://steatite.hypertopic.org/). Parmi les corpus iconographiques proposés, quatre commencent par "Vitraux" : 
   - `Vitraux - Recensement` correspond à un recensement du mobilier des petites églises de l'Aube effectué entre 1907 et 1914 (série "7fi" des Archives de l'Aube),
   - `Vitraux - Moleda` à des clichés réalisés par un photographe professionnel à la demande des Archives de l'Aube,
   - `Vitraux - CNRS` à un extrait de l'ouvrage (actuellement épuisé) "Vitraux de Champagne-Ardenne" publié en 1992 par l'Inventaire général des monuments et richesses artistiques de la France aux Éditions du CNRS dans la collection "Corpus vitrearum",
   - `Vitraux - Dr Krieger` au dépôt auprès des archives de l'Aube d'une série de photographie des vitraux de l'Aube par Denis Krieger – amateur de vitraux connu sur le Web pour son très beau site sur les vitraux d'Europe,
   - `Vitraux - Bénel` qui ouvre le projet, dans le prolongement du précédent, aux amateurs qui pourraient ainsi contribuer en déposant leurs propres photographies. 
-- L'usager va sur le site de Steatite, ouvre le corpus du recensement de 1907-1914, choisit une photographie de vitrail.
-- Il installe LaSuli et l'affiche (*Affichage> Panneau latéral > LaSuli*).
-- Il voit un certain nombre de métadonnées.
-- Il va dans les réglages, en bas à droite de LaSuli ![Réglages](http://tosi.eu/mecano/img/settings.png "Réglages") et saisit son login et son mot de passe.
-- Il ajoute la clef `created` et la valeur `1907/1914` (date de création selon la norme Dublin Core).
-- L'usager retourne dans la page des corpus, et va voir celui d'A. Bénel, et ouvre la deuxième photographie. Il voit que l'on peut aussi mettre des attributs sur mesure comme le numéro de baie.
+- Ouvrez le corpus du recensement de 1907-1914, puis choisissez une photographie de vitrail.
+- [Installez LaSuli](https://hypertopic.s3.amazonaws.com/lasuli.xpi).
+- Alors que la photographie est à l'écran, affichez LaSuli (`Affichage> Panneau latéral > LaSuli`).
+- Observez les métadonnées.
+- Allez dans les réglages, en bas à droite de LaSuli ![Réglages](http://tosi.eu/mecano/img/settings.png "Réglages") et saisissez le login qui vous a été attribué et le mot de passe que vous avez défini.
+- Ajoutez la clef `created` et la valeur `1907/1914` (période de création du document selon la norme Dublin Core).
+- Retournez dans la page des corpus, et allez voir celui d'A. Bénel. Ouvre la deuxième photographie. Constatez que les attributs (comme le numéro de baie) peuvent aussi être "sur mesure".
 
 Tous les serveurs naissent égaux
 --------------------------------
