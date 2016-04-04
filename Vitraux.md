@@ -14,7 +14,7 @@ Dans la suite de cet atelier, nous manipulerons trois logiciels conçus dans la 
 Écrire dans la marge
 --------------------
 
-- Ouvrez Firefox (LaSuli est une extension de ce dernier).
+- Ouvrez Firefox (il est nécessaire pour installer LaSuli).
 - Allez sur le site de [Steatite](http://steatite.hypertopic.org/). Parmi les corpus iconographiques proposés, quatre commencent par "Vitraux" : 
   - `Vitraux - Recensement` correspond à un recensement du mobilier des petites églises de l'Aube effectué entre 1907 et 1914 (série "7fi" des Archives de l'Aube),
   - `Vitraux - Moleda` à des clichés réalisés par un photographe professionnel à la demande des Archives de l'Aube,
