@@ -1,4 +1,4 @@
-Atelier proposé à l'occasion du second forum de l'*Association des archivistes de France* (01/04/2016).
+Atelier proposé le 1er avril 2016 à l'occasion du second forum de l'*Association des archivistes de France*.
 
 Archives numériques et construction du sens : Les vitraux de Troyes
 ===================================================================
