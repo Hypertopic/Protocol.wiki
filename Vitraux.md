@@ -9,7 +9,7 @@ Dans la suite de cet atelier, nous manipulerons trois logiciels conçus dans la 
 - **LaSuli**, *logiciel d'annotation sociale à l'usage des lecteurs-interprètes*,
 - **Porphyry**, *logiciel de feuilletage multi-dimensionnel d'arborescences documentaires*.
 
-À un certain moment de l'atelier, vous aurez besoin d'un compte. Vous pouvez en demander un **dès maintenant** à l'adresse <contact@hypertopic.org>.
+À un certain moment de l'atelier, vous aurez **besoin d'un compte**. Vous pouvez en demander un dès maintenant à l'adresse <contact@hypertopic.org>.
 
 Écrire dans la marge
 --------------------
