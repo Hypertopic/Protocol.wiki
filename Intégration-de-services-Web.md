@@ -1,4 +1,4 @@
-Troyes étant la "Cité du vitrail", nous allons développer ensemble une application mobile permettant aux touristes de suivre des parcours thématiques à travers la ville. La réalisation sera grandement facilitée par la réutilisation et l'intégration de services Web existants : 
+Troyes étant la "Cité du vitrail", nous allons développer ensemble une petite application permettant aux touristes de suivre des parcours thématiques à travers la ville. La réalisation sera grandement facilitée par la réutilisation et l'intégration de services Web existants : 
 
 * `http://steatite.hypertopic.org/` pour les photographies des vitraux (l'image proprement dite, son nom, ses métadonnées incorporées),
 * `http://argos2.hypertopic.org/` pour la description factuelle des photographies et l'indexation thématique des vitraux,
