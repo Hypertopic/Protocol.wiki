@@ -39,10 +39,37 @@ $.ajax({
 Vérifiez que le menu "Développement" est activé (à changer dans "Préférences... > Avancées").
 Grâce à l'"inspecteur Web", comparez le JSON récupéré et le DOM de la page HTML. Soyez sûr de comprendre exactement comment cela fonctionne avant de passer à la suite.
 
-Deuxième étape : Récupération des vignettes correspondantes
--------------------------------------------------------------------
+Deuxième étape : Vignettes correspondantes
+------------------------------------------
 
+Pour chacun des items, chargez avec Ajax la représentation de `http://steatite.hypertopic.org/item/{corpus}/{item}`.
+Récupérez l'adresse de la vignette, et référencez la dans une `img` que vous ajouterez à la `div` correpondante.
+
+Le résultat dans le DOM est surprenant ? Attention le "A" de "Ajax" signifie "asynchrone". L'état de vos variables n'est pas forcément celui que vous croyez. Corrigez votre programme en conséquence.
+
+Une fois que cela fonctionne dans Safari. Ouvrez votre page avec Firefox (ou Chrome). Que dit le message d'erreur dans la console ? Quel mécanisme vu en cours en est la cause ?
+Expliquez la différence de comportement en comparant les entêtes envoyées et reçues dans les deux cas.
+Quelles raisons peuvent expliquer l'une et l'autre politiques de sécurité ?
+Que pourrait-on faire pour que notre application fonctionne avec n'importe quel navigateur ?
 
 Troisième étape : Optimisation
 ------------------------------
 
+Dans l'onglet réseau, notez la latence totale de chargement de votre page. 
+Quelle technique vue lors d'un cours précédent pourrait être mise à contribution ?
+
+Faites de la réingénierie de la deuxième étape à l'aide de la représentation de `http://steatite.hypertopic.org/corpus/{corpus}`.
+
+De quel facteur avez-vous réduit la latence totale ?
+
+Quatrième étape : Lieux de visite
+---------------------------------
+
+Chargez avec Ajax la représentation de `http://argos2.hypertopic.org/corpus/{corpus}`.
+Récupérez le lieu et ajoutez le à la `div` correspondante (dans une sous `div`).
+
+Cinquième étape : Cartes des lieux de visite
+--------------------------------------------
+
+Sur chacun des lieux, ajoutez un lien vers la carte correspondante.
+Cette dernière intégration nécessite-t-elle Ajax ? Pourquoi ?
