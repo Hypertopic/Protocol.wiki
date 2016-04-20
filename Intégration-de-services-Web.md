@@ -72,4 +72,5 @@ Cinquième étape : Cartes des lieux de visite
 --------------------------------------------
 
 Sur chacun des lieux, ajoutez un lien vers la carte correspondante.
-Cette dernière intégration nécessite-t-elle Ajax ? Pourquoi ?
+
+Quelles sont les trois méthodes d'intégration que vous avez utilisées lors de ce TP ?
