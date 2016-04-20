@@ -50,6 +50,7 @@ Le résultat dans le DOM est surprenant ? Attention le "A" de "Ajax" signifie "a
 Une fois que cela fonctionne dans Safari. Ouvrez votre page avec Firefox (ou Chrome). Que dit le message d'erreur dans la console ? Quel mécanisme vu en cours en est la cause ?
 Expliquez la différence de comportement en comparant les entêtes envoyées et reçues dans les deux cas.
 Quelles raisons peuvent expliquer l'une et l'autre politiques de sécurité ?
+Comparez avec Firefox (ou Chrome) les entêtes envoyées et reçues dans le cas d'Argos et celui de Steatite.
 Que pourrait-on faire pour que notre application fonctionne avec n'importe quel navigateur ?
 
 Troisième étape : Optimisation
