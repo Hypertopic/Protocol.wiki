@@ -9,7 +9,7 @@ Le TP sera réalisé dans un fichier HTML local testé dans Safari (nous verrons
 Première étape : Liste des vitraux représentant un personnage donné
 -------------------------------------------------------------------
 
-Le code de la première étape vous est fourni : 
+La plupart du code de la première étape vous est fourni : 
 
 ```html
 <html>
@@ -17,6 +17,8 @@ Le code de la première étape vous est fourni :
 <link rel='stylesheet' type='text/css' href='http://steatite.hypertopic.org/stylesheet.css' />  
 </head>
 <body>
+<h1>Troyes, Cité du vitrail</h1>
+<h2>Parcours "<span id="topic"></span>"</h2>
 <script src="https://code.jquery.com/jquery-2.2.3.min.js"></script>
 <script>
 $.ajax({
@@ -38,6 +40,8 @@ $.ajax({
 
 Vérifiez que le menu "Développement" est activé (à changer dans "Préférences... > Avancées").
 Grâce à l'"inspecteur Web", comparez le JSON récupéré et le DOM de la page HTML. Soyez sûr de comprendre exactement comment cela fonctionne avant de passer à la suite.
+
+Ajoutez le code nécessaire pour inclure dans la page Web, à partir du flux JSON, le nom du parcours thématique.
 
 Deuxième étape : Vignettes correspondantes
 ------------------------------------------
