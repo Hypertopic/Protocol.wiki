@@ -17,7 +17,7 @@ La plupart du code de la première étape vous est fourni :
 <link rel='stylesheet' type='text/css' href='http://steatite.hypertopic.org/stylesheet.css' />  
 </head>
 <body>
-<h1>Troyes, Cité du vitrail</h1>
+<h1>Vitraux de Troyes</h1>
 <h2>Parcours "<span id="topic"></span>"</h2>
 <script src="https://code.jquery.com/jquery-2.2.3.min.js"></script>
 <script>
