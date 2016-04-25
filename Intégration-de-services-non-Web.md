@@ -1,8 +1,8 @@
-Le but de ce TP est d'intégrer à des services Web, des services non-Web.
+Le sujet de la semaine est l'intégration de services non-Web à des services Web.
 
 L'exemple qui sera pris sera celui d'un service LDAP (*Lightweight Directory Access Protocol*), service non-Web très largement utilisé dans les systèmes d'information des moyennes et grandes organisations.
 
-## LDAP ?
+## LDAP
 
 Comme son nom l'indique, LDAP est un service d'annuaire, c'est-à-dire une sorte de gestionnaire de base de données stockant des entrées (*entries*), décrites par des attributs librement choisis parmi des "schémas" plus ou moins standards. Les entrées sont stockées dans une arborescence dans laquelle chaque embranchement correspond aux différentes valeurs d'un attribut (par exemple, dans la Fig. 1, le pays, l'état, l'organisation, le service, le nom usuel). Le chemin dans cet arbre est appelé "nom distinctif" (`dn`), c'est l'identifiant universel de l'entrée.
 
@@ -12,3 +12,13 @@ Aujourd'hui, pour être compatibles avec ActiveDirectory, la plupart des organis
 
 ![Arborescence ActiveDirectory](http://www.openldap.org/doc/admin24/intro_dctree.png)
 
+## Objectifs du TP
+
+En nous appuyant sur le service LDAP de l'université, nous allons développer un adaptateur (*adapter*) et un mandataire (*proxy*) : 
+
+- l'adaptateur permettra de "brancher" le service LDAP à une application prévue pour consommer un service Web,
+- le mandataire permettra de limiter les droits d'écriture (de cette même application sur le service Web initial) aux seuls utilisateurs référencés dans l'annuaire. 
+
+## Adaptateur 
+
+## Mandataire
