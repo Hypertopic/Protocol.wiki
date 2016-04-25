@@ -8,7 +8,7 @@ Comme son nom l'indique, LDAP est un service d'annuaire, c'est-à-dire une sorte
 
 ![Arborescence LDAP](http://www.openldap.org/doc/admin24/intro_tree.png)
 
-Aujourd'hui, pour être compatibles avec ActiveDirectory (l'implémentation de LDAP par Microsoft), la plupart des organisations utilisent la même structure dans laquelle les premiers niveaux correspondent au composants de domaine internet (`dc`) de l'organisation, puis dans lequel les entrées sont regroupées par classe (ex. : `People` pour les personnes), puis identifiées par un identifiant sur mesure (`uid` pour les utilisateurs).
+Aujourd'hui, pour être compatibles avec ActiveDirectory (l'implémentation de LDAP par Microsoft), la plupart des organisations ont adopté une structure dans laquelle les premiers niveaux correspondent au composants de domaine internet (`dc`) de l'organisation, puis dans lequel les entrées sont regroupées par classe (ex. : `People` pour les personnes), puis identifiées par un identifiant sur mesure (`uid` pour les utilisateurs).
 
 ![Arborescence ActiveDirectory](http://www.openldap.org/doc/admin24/intro_dctree.png)
 
