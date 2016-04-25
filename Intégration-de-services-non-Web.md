@@ -39,8 +39,9 @@ On veut mettre en place un annuaire participatif. Au lieu de développer une app
   ```
 Ouvrez l'URI <http://localhost:1337/corpus/faculty>.
 
-3. Ce flux est-il conforme à la [spécification d'un corpus selon Hypertopic](https://github.com/Hypertopic/Protocol/#corpus-1) ? Si oui, on devrait pouvoir le charger dans [un client compatible](http://larue.agorae/hypertopic.org/). Que manque-t-il ? En utilisant [une bibliothèque](https://www.npmjs.com/), ajoutez les deux lignes de code nécessaire.
+3. Ce flux est-il conforme à la [spécification d'un corpus selon Hypertopic](https://github.com/Hypertopic/Protocol/#corpus-1) ? Si oui, on devrait pouvoir le charger dans [un consommateur compatible](http://larue.agorae/hypertopic.org/). Que manque-t-il ? En utilisant [une bibliothèque](https://www.npmjs.com/), ajoutez les deux lignes de code nécessaire.
 
-4. Réessayez le client. Jusqu'où pouvez-vous aller dans la navigation. Quelle autre partie de la spécification devez-vous implémenter ? Inspectez le fichier `config/default.json`. Que retrouvez-vous ? Inspectez le fichier `index.js`. À quoi correspond la variable `filter` ? 
+4. Réessayez [le consommateur](http://larue.agorae/hypertopic.org/). Jusqu'où pouvez-vous aller dans la navigation. Quelle autre partie de [la spécification](https://github.com/Hypertopic/Protocol#views) devez-vous implémenter ? Inspectez le fichier `index.js`. Où est le chemin déjà pris en charge ? Remplacez le par un tableau contenant également le nouveau chemin à ajouter. À quoi sert la variable `filter` ? Gérez le cas correspondant au nouveau chemin. Après avoir comparé la définition de la méthode `init` et son appel, gérez le cas correspondant au nouveau chemin. Testez le nouveau chemin directement dans le navigateur puis à travers le consommateur du service.
 
 ## Mandataire
+
