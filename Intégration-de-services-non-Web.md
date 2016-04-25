@@ -21,4 +21,14 @@ En nous appuyant sur le service LDAP de l'université, nous allons développer u
 
 ## Adaptateur 
 
+On veut mettre en place un annuaire participatif. Au lieu de développer une application complète, on va réutiliser l'application Agorae et la "brancher" sur le service LDAP.
+
+1. À votre avis à quoi correspond la requête suivante ?
+
+```{r, engine='bash', count_lines}
+ldapsearch -h "ldap.utt.fr" -x -b "ou=People,dc=utt,dc=fr" -s "sub" "(eduPersonAffiliation=student)"
+``` 
+
+Testez la. Puis remplacez `student` par `faculty` puis `employee`.
+
 ## Mandataire
