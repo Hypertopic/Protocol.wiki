@@ -46,7 +46,7 @@ Ouvrez l'URI <http://localhost:1337/corpus/faculty>.
 ## Mandataire
 
 * Étudiez le code Node.js d'un [proxy HTTP](http://www.catonmat.net/c/41023). Pour vous aider à comprendre son fonctionnement, changez le nom des variables en `requestIn`, `requestOut`, `responseIn` et `responseOut`. Expliquez pourquoi et comment le "streaming" est utilisé. 
-* Inspirez vous de ce code pour écrire un reverse proxy capable de déléguer toutes les requêtes de `http://localhost:8080/{chemin}` vers ` http://couchdb.test.hypertopic.org/abroad/_design/{votreNom}/_rewrite/{chemin}`.
+* Inspirez vous de ce code pour écrire un reverse proxy capable de déléguer toutes les requêtes de `http://localhost:8080/{chemin}` vers ` http://agorae.test.hypertopic.org/argos/{chemin}`.
 * Étudiez le code suivant:
 
 ```javascript
