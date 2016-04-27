@@ -33,7 +33,7 @@ On veut mettre en place un annuaire participatif. Au lieu de développer une app
 
 2. Une partie du code de votre adaptateur a été développée. Récupérez la, installez-la puis lancez la : 
   ```shell
-  git clone https://github.com/Hypertopic/ldap2hypertopic.git
+  git clone -b lo10 https://github.com/Hypertopic/ldap2hypertopic.git
   npm install
   node index.js
   ```
