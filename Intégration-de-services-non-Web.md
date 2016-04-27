@@ -2,16 +2,6 @@ Le sujet de la semaine est l'intégration de services non-Web à des services We
 
 L'exemple qui sera pris sera celui d'un service LDAP (*Lightweight Directory Access Protocol*), service non-Web très largement utilisé dans les systèmes d'information des moyennes et grandes organisations.
 
-## LDAP
-
-Comme son nom l'indique, LDAP est un service d'annuaire, c'est-à-dire une sorte de gestionnaire de base de données stockant des entrées (*entries*), décrites par des attributs librement choisis parmi des "schémas" plus ou moins standards. Les entrées sont stockées dans une arborescence dans laquelle chaque embranchement correspond aux différentes valeurs d'un attribut (par exemple, dans la Fig. 1, le pays, l'état, l'organisation, le service, le nom usuel). Le chemin dans cet arbre est appelé "nom distinctif" (`dn`), c'est l'identifiant universel de l'entrée.
-
-![Arborescence LDAP](http://www.openldap.org/doc/admin24/intro_tree.png)
-
-Aujourd'hui, pour être compatibles avec ActiveDirectory (l'implémentation de LDAP par Microsoft), la plupart des organisations ont adopté une structure dans laquelle les premiers niveaux correspondent au composants de domaine internet (`dc`) de l'organisation, puis dans lequel les entrées sont regroupées par classe (ex. : `People` pour les personnes), puis identifiées par un identifiant sur mesure (`uid` pour les utilisateurs).
-
-![Arborescence ActiveDirectory](http://www.openldap.org/doc/admin24/intro_dctree.png)
-
 ## Objectifs du TP
 
 En nous appuyant sur le service LDAP de l'université, nous allons développer un adaptateur (*adapter*) et un mandataire (*proxy*) : 
