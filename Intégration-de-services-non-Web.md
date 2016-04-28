@@ -50,9 +50,9 @@ var configuration = {
   upstreamHost: 'agorae.test.hypertopic.org',
   upstreamPort: 80,
   upstreamPath: '/argos',
-  ldapUrl: 'ldap://ldap.hypertopic.org',
-  ldapId: 'cn', 
-  ldapBase: 'dc=hypertopic,dc=org' 
+  ldapUrl: 'ldap://ldap.utt.fr',
+  ldapId: 'uid', 
+  ldapBase: 'ou=Person,dc=utt,dc=fr' 
 };
 
 /**
