@@ -69,11 +69,11 @@ Un point de vue partagé
 -----------------------
 
 - Toujours parmi les vitraux de la Cathédrale, choisissez en un sur un thème biblique.
-- CAvec avec ![plus](http://tosi.eu/mecano/img/plus.png "+") Ouvrez le **point de vue** **histoire de l'art** ![plus](http://tosi.eu/mecano/img/plus.png "+").
+- Avec avec ![plus](http://tosi.eu/mecano/img/plus.png "+") Ouvrez le **point de vue** **histoire de l'art** ![plus](http://tosi.eu/mecano/img/plus.png "+").
 
 ![Autres](http://tosi.eu/mecano/img/other.png "Autres")
 
-- Utilisez les mots-clefs disponibles pour tagger le vitrail. Le point de vue "Histoire de l'art" est riche, on peut explorer l'arborescence.
+- Utilisez les **mots-clefs** disponibles pour tagger le vitrail. Le point de vue "Histoire de l'art" est riche, on peut explorer l'arborescence (en cliquant sur les triangles sous l'oeil) pour sélectionner le mot-clef le plus précis.
 
 ![art](http://tosi.eu/mecano/img/art.png "Mots-clefs art")
 
@@ -82,6 +82,7 @@ Un point de vue partagé
 Feuilleter les analyses et faire des hypothèses
 -----------------------------------------------
 
-- [Installez Porphyry](https://hypertopic.s3.amazonaws.com/porphyry.6.jnlp) et lancez le.
-- Ouvrez les deux points de vue de l'analyste "aaf".
-- Les analyses sont très basiques, le corpus incomplet, mais les co-occurences sont déjà potentiellement intéressantes : explorez le graphe (clic : faire une nouvelle requête ; CTRL+clic ou CMD+clic : ajouter à la requête).
+- [Installez Porphyry](https://hypertopic.s3.amazonaws.com/porphyry.6.jnlp) et lancez le. Java est nécessaire.
+- Ouvrez les deux **points de vue** de l'analyste "aaf" (barre de menu Porphyry).
+- Les analyses sont très basiques, le corpus incomplet, mais les co-occurences sont déjà potentiellement intéressantes : explorez le graphe (clic : faire une nouvelle requête ; CTRL+clic ou CMD+clic : ajouter à la requête). Vous pouvez fermer une des deux analyses (Histoire de l'art ou Histoire biblique) pour avoir une vision d'ensemble de celle qui reste affichée ou au contraire affichée les deux analyses.
+Émettez des hypothèses en suivant ces quelques pistes d'exploration; observez au fil des siècles la fréquence des occurrences "Torah", "Légende Dorée", des "Scènes Évangéliques".
