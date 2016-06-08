@@ -82,8 +82,8 @@ Un point de vue partagé
 Feuilleter les analyses et faire des hypothèses
 -----------------------------------------------
 
-- [Installez Porphyry](https://hypertopic.s3.amazonaws.com/porphyry.6.jnlp) et lancez le. Java est nécessaire.
+- [Installez Porphyry](https://hypertopic.s3.amazonaws.com/porphyry.6.jnlp) et lancez le. [Java](https://www.java.com/download/) est nécessaire.
 - Ouvrez les deux **points de vue** de l'analyste "aaf" (barre de menu Porphyry).
-- Les analyses sont très basiques, le corpus incomplet, mais les co-occurences sont déjà potentiellement intéressantes : explorez le graphe (clic : faire une nouvelle requête ; CTRL+clic ou CMD+clic : ajouter à la requête). Vous pouvez fermer une des deux analyses (Histoire de l'art ou Histoire biblique) pour avoir une vision d'ensemble de celle qui reste affichée ou au contraire affichée les deux analyses.
+- Les analyses sont très basiques, le corpus incomplet, mais les co-occurences sont déjà potentiellement intéressantes : explorez le graphe (clic : faire une nouvelle requête ; CTRL+clic ou CMD+clic : ajouter à la requête). Vous pouvez fermer une des deux analyses (Histoire de l'art ou Histoire des religions) pour avoir une vision d'ensemble de celle qui reste affichée ou au contraire affichée les deux analyses.
 - En cliquant sur les mots-clefs taggés, vous devriez retrouver le vitrail choisi lors des étapes précédentes.
 - Émettez des hypothèses en suivant ces quelques pistes d'exploration; observez au fil des siècles la fréquence des occurrences "Torah", "Évangile", "Légende Dorée".
