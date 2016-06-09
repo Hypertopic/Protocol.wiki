@@ -83,11 +83,11 @@ Feuilleter les analyses et faire des hypothèses
 -----------------------------------------------
 
 - [Installez Porphyry](https://hypertopic.s3.amazonaws.com/porphyry.6.jnlp) et lancez le. [Java](https://www.java.com/download/) est nécessaire.
-- Ouvrez le **point de vue** histoire des religions de l'analyste "aaf" (barre de menu Porphyry). Vous pouvez élargir la colonne vers la droite.
+- Ouvrez le **point de vue** **histoire des religions** de l'analyste "**aaf**" (barre de menu Porphyry). Vous pouvez élargir la colonne vers la droite.
 - Les analyses sont très basiques, le corpus incomplet, mais les co-occurences sont déjà potentiellement intéressantes, explorez le graphe :
 Observez la fréquence des occurrences, elle correspond à la taille des mots. 
 Cliquez sur un mot au choix pour voir les liens qui s’opèrent. Les vitraux correspondants à votre sélection apparaissent à droite. Cliquez sur "crèche pour un boeuf et un âne", observez à quel récit il se rattache.
 Cliquez sur "Marie (Mère de Jésus)", identifiez les co-occurences les plus fréquentes. 
 Ajoutez à la requête première une autre requête de votre choix  (CTRL+clic ou CMD+clic).
-- Ajoutez le **point de vue** histoire de l'art de l'analyste "aaf" (barre de menu Porphyry).
+- Ajoutez le ****point de vue**** **histoire de l'art** de l'analyste "**aaf**" (barre de menu Porphyry).
 - Émettez des hypothèses en suivant ces quelques pistes d'exploration; observez au fil des siècles la fréquence des occurrences "Torah", "Évangile", "Légende Dorée".
