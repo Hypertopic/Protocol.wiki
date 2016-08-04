@@ -1,4 +1,4 @@
-Voici la liste des questions posées à propos de Cassandre 1.0. La version 1.0 de Cassandre est la seule en production. La version 2.0 est actuellement en développement. Vous êtes donc vraisemblablement sur la bonne page. 
+Cette liste des questions posées concerne Cassandre 1.0. Cette version n'est '''plus''' en production; cette page est conservée à des fins de documentation. La version de Cassandre actuellement en production est la version 2.0. La version 3.0 est en développement.  
 
 =Préparation des textes=
 
