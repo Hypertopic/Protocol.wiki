@@ -1,4 +1,4 @@
-Cette liste des questions posées concerne Cassandre 1.0. Cette version n'est '''plus''' en production; cette page est conservée à des fins de documentation. [https://github.com/Hypertopic/Protocol/wiki//Cassandre-2-|-Débuter La version de Cassandre actuellement en production est la version 2.0]. La version 3.0 est en développement.  
+Cette liste des questions posées concerne Cassandre 1.0. Cette version n'est '''plus''' en production; cette page est conservée à des fins de documentation. [https://github.com/Hypertopic/Protocol/wiki/Méthode-qualitative La version de Cassandre actuellement en production est la version 2.0]. La version 3.0 est en développement.  
 
 =Préparation des textes=
 
