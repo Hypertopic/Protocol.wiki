@@ -4,7 +4,7 @@ Pour analyser des entretiens, vous allez utiliser deux logiciels :
 
 ATTENTION : Pour éviter un bug d'affichage (multiplication des catégories à l'écran et ralentissement de l'application), merci de n’ouvrir qu’'''une seule fenêtre''' de Firefox à la fois. Il ne suffit pas de les fermer une fois qu'elles sont ouvertes, ni même de fermer Firefox. Il se "souvient" de tout tant que le processus n'a pas été tué (par exemple en fermant la session).<br/><br/>
 
-Ouvrez dans '''Firefox''' (version 41 ou supérieure), le site '''http://hypertopic.org/'''. 
+Ouvrez dans '''Firefox''' (version 49 ou supérieure), le site '''http://hypertopic.org/'''. 
 Cliquez dans la page sur le symbole de '''téléchargement''' (flèche vers le bas), '''autorisez''' l'installation de LaSuli et '''redémarrez''' Firefox. 
 Toujours sur le même site, allez dans '''Texts analysis''' et visionnez les deux premières vidéos de démonstration de ces logiciels.
 
@@ -16,7 +16,7 @@ Toujours sur le même site, allez dans '''Texts analysis''' et visionnez les deu
 * Décrivez votre entretien (les mentions sont facultatives, au cas où l’un des renseignements vous manquerait) :
 ** Titre (nom de l'entreprise),
 ** Corpus (laissez "IF14"),
-** Année (où vous avez fait passer l'entretien : 2015),
+** Année (où vous avez fait passer l'entretien : 2016),
 ** Interviewé (sa fonction dans l'entreprise),
 ** intervieweur (votre prénom et votre nom),
 ** Secteur (secteur d’activité de l'entreprise).
