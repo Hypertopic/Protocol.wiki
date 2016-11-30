@@ -1,3 +1,5 @@
+Cette documentation se rapporte à Cassandre 2.0. Cassandre 3.0 est entré en production début 2017. Si vous utilisez la version 3.0 de Cassandre, rapportez-vous à la [page consacrée aux journaux de bord pour l'analyse qualitative](Journal-pour-l'analyse-qualitative).     
+
 Avant de commencer
 ------------------
 Vous devez disposer des éléments suivants avant de commencer :
