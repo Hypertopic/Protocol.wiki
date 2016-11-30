@@ -18,7 +18,7 @@ Nourrir son journal de bord
 ---------------------------
 Vous pouvez créer les comptes-rendus suivants à partir de l'icône à droite du titre de votre premier compte-rendu. Il existe différents types de comptes-rendus, identifié par des icônes de couleur différente. Respecter ce code couleur vous permettra de bénéficier de fonctionnalités adaptées à chacun d'entre eux.  
 
-| Icône | Compte-rendu | Couleur |
+| Icône | Compte-rendu | Contenu et visée |
 | --- | --- | --- |
 | ![Compte-rendu théorique](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/theoretical.png) | Théorique | Questions de recherche, problématisation, théorisation |
 | ![Compte-rendu opérationnel](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/operational.png) | Opérationnel | Guides d'observation ou de terrain préparant chaque contact avec le terrain |
@@ -37,6 +37,10 @@ Par défaut, même si vous vous êtes identifié-e, vous partagez tout ce que vo
 Vous pouvez évidemment restreindre l'accès de n'importe quel compte-rendu à un ou plusieurs utilisateur(s) de plateforme. Pour ce faire, saisissez l'identifiant des utilisateurs à qui vous réservez l'accès via le bouton ... à droite de "Lisible par tout le monde". 
 
 Pour plus de facilité, les comptes-rendus créés à partir d'un compte-rendu à l'accès réservé reprennent les mêmes restrictions. 
+
+Mettre en forme
+---------------
+Les comptes-rendus peuvent être mis en forme en mubilisant les conventions markdown. L''italique' et le ''gras'' s'obtiennent avec des guillemets simples ou doubles. Le saut de paragraphe nécessite deux retours à la ligne (et une espace typographique dans la ligne vide). Les listes s'obtiennent avec des étoiles (" * ") ou des tirets (" - ").
 
 Supprimer un compte-rendu
 -------------------------
