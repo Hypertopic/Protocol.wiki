@@ -13,3 +13,14 @@ Créer un journal de bord
 * Initiez votre journal de bord via l'icône verte ![Compte-rendu théorique](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/theoretical.png), en bas à gauche de la page listant les journaux de bord existant. 
 * Une boîte de dialogue vous demande de lui donner un nom.  
 * Vous vous retrouvez directement dans votre premier compte-rendu. Réfléchissez-y à votre question de recherche. Formulez-la telle que vous l'envisagez aujourd'hui. Vous pourrez en amélorez la formulation ultérieurement et y reviendrez manifestement au fur et à mesure qu'avancent vos recherches. 
+
+| Icône | Compte rendu | Couleur |
+| --- | --- | --- |
+| ![Compte-rendu de terrain](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/field.png) | 
+| Terrain | noir |
+| ![Compte-rendu de codage](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/cofing.png) | Codage | jaune |
+| ![Compte-rendu théorique](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/theoretical.png) | Théorique | vert |
+| ![Compte-rendu opérationnel](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/operationnal.png) | 
+ Opérationnel | rouge |
+| ![Compte-rendu de scénario](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/storyline.png) | 
+| Scénario | bleu |
