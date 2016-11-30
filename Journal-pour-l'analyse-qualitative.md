@@ -28,7 +28,7 @@ Vous pouvez créer les comptes-rendus suivants à partir de l'icône à droite d
 | ![Schématisation de codage axial](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/graph.png) | Graphe | Schématisation de codage sélectif |
 | ![Compte-rendu de scénario](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/storyline.png) | Scénario | Résultats utilisés lors d'une restitution ou d'une publication |
 
-Reportez-vous au Manuel d'analyse qualitative pour plus de précision sur la visée et la fonction de chaque type de comptes-rendus.
+Reportez-vous au [Manuel d'analyse qualitative](http://www.deboecksuperieur.com/ouvrage/9782801117491-manuel-danalyse-qualitative) pour plus de précision sur la visée et la fonction de chaque type de comptes-rendus.
 
 Gêrer les accès
 ---------------
@@ -40,7 +40,7 @@ Pour plus de facilité, les comptes-rendus créés à partir d'un compte-rendu �
 
 Mettre en forme
 ---------------
-Les comptes-rendus peuvent être mis en forme en mubilisant les conventions markdown. L''italique' et le ''gras'' s'obtiennent avec des guillemets simples ou doubles. Le saut de paragraphe nécessite deux retours à la ligne (et une espace typographique dans la ligne vide). Les listes s'obtiennent avec des étoiles (" * ") ou des tirets (" - ").
+Les comptes-rendus peuvent être mis en forme en mubilisant les conventions markdown. L''italique' et le ''gras'' s'obtiennent avec en encadrant le passage à souligner d'étoiles simples ou doubles. Le saut de paragraphe nécessite deux retours à la ligne (et une espace typographique dans la ligne vide). Les listes s'obtiennent avec des étoiles (" * ") ou des tirets (" - ").
 
 Supprimer un compte-rendu
 -------------------------
