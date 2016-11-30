@@ -14,10 +14,26 @@ Créer un journal de bord
 * Une boîte de dialogue vous demande de lui donner un nom.  
 * Vous vous retrouvez directement dans votre premier compte-rendu. Réfléchissez-y à votre question de recherche. Formulez-la telle que vous l'envisagez aujourd'hui. Vous pourrez en amélorez la formulation ultérieurement et y reviendrez manifestement au fur et à mesure qu'avancent vos recherches. 
 
+Nourrir son journal de bord
+---------------------------
+Vous pouvez créer les comptes-rendus suivants à partir de l'icône à droite du titre de votre premier compte-rendu. Il existe différents types de comptes-rendus, identifié par des icônes de couleur différente. Respecter ce code couleur vous permettra de bénéficier de fonctionnalités adaptées à chacun d'entre eux.  
+
 | Icône | Compte-rendu | Couleur |
 | --- | --- | --- |
-| ![Compte-rendu de terrain](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/field.png) | Terrain | noir |
-| ![Compte-rendu de codage](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/coding.png) | Codage | jaune |
-| ![Compte-rendu théorique](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/theoretical.png) | Théorique | vert |
-| ![Compte-rendu opérationnel](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/operational.png) | Opérationnel | rouge |
-| ![Compte-rendu de scénario](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/storyline.png) | Scénario | bleu |
+| ![Compte-rendu théorique](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/theoretical.png) | Théorique | Questions de recherche, problématisation, théorisation |
+| ![Compte-rendu opérationnel](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/operational.png) | Opérationnel | Guides d'observation ou de terrain préparant chaque contact avec le terrain |
+| ![Compte-rendu de terrain](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/field.png) | Terrain | Notes d'observation & transcriptions d'entretien |
+| ![Compte-rendu de codage](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/coding.png) | Codage | Premiers éléments analytique (appelés étiquettes, codes ou nœuds) |
+| ![Schématisation de codage axial](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/diagram.png) | Diagramme | Schématisation de codage axial |
+| ![Schématisation de codage axial](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/graph.png) | Graphe | Schématisation de codage sélectif |
+| ![Compte-rendu de scénario](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/storyline.png) | Scénario | Résultats utilisés lors d'une restitution ou d'une publication |
+
+Reportez-vous au Manuel d'analyse qualitative pour plus de précision sur la visée et la fonction de chaque type de comptes-rendus.
+
+Gêrer les accès
+---------------
+Par défaut, même si vous vous êtes identifié-e, vous partagez tout ce que vous déposez sur la plateforme avec l'ensemble des utilisateurs d'Internet (ça fait pas mal de monde). Prenez donc toujours la précaution d'anonymiser les informations personnelles, en particulier les notes d'observation et les transcriptions d'entretien ![Compte-rendu de terrain](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/field.png).
+
+Vous pouvez évidemment restreindre l'accès de n'importe quel compte-rendu à un ou plusieurs utilisateur(s) de plateforme. Pour ce faire, saisissez l'identifiant des utilisateurs à qui vous réservez l'accès via le bouton ... à droite de "Lisible par tout le monde". 
+
+Pour plus de facilité, les comptes-rendus créés à partir d'un compte-rendu à l'accès réservé reprennent les mêmes restrictions. 
