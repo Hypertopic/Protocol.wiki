@@ -37,3 +37,9 @@ Par défaut, même si vous vous êtes identifié-e, vous partagez tout ce que vo
 Vous pouvez évidemment restreindre l'accès de n'importe quel compte-rendu à un ou plusieurs utilisateur(s) de plateforme. Pour ce faire, saisissez l'identifiant des utilisateurs à qui vous réservez l'accès via le bouton ... à droite de "Lisible par tout le monde". 
 
 Pour plus de facilité, les comptes-rendus créés à partir d'un compte-rendu à l'accès réservé reprennent les mêmes restrictions. 
+
+Supprimer un compte-rendu
+-------------------------
+Vous pouvez évidemment supprimer un compte-rendu que vous auriez créé par erreur. En bas à gauche de la page du journal, le bouton "supprimer" vous permettra de choisir les comptes-rendus de trop. Ne vous trompez pas en les sélectionnant car cette opération est irréversible.
+
+NB: Si vous le compte-rendu a été créé par un utilisateur authentifié, il ne peut être supprimé que par un utilisateur apparaissant dans la liste des contributeurs (en gris clair, sous le titre du compte-rendu). Si aucun contributeur n'est mentionné, le compte-rendu peut-être modifié ou supprimé par tout le monde.  
