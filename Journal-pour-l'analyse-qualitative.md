@@ -9,6 +9,7 @@ Avant de commencer
 Créer un journal de bord
 ========================
 * Rendez-vous sur la [plateforme des journaux de bord en ligne](http://www.cassandre-qda.ulg.ac.be/) (Cassandre)
+* Si vous disposez d'un compte, identifiez-vous (menu en haut à droite). Une telle authentification n'est pas obligatoire; vous accédez aux mêmes fonctionnalités sans être connecté. 
 * Initiez votre journal de bord via l'icône verte ![Compte-rendu théorique](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/theoretical.png), en bas à gauche de la page listant les journaux de bord existant. 
 * Une boîte de dialogue vous demande de lui donner un nom.  
 * Vous vous retrouvez directement dans votre premier compte-rendu. Réfléchissez-y à votre question de recherche. Formulez-la telle que vous l'envisagez aujourd'hui. Vous pourrez en amélorez la formulation ultérieurement et y reviendrez manifestement au fur et à mesure qu'avancent vos recherches. 
