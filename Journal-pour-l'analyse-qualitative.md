@@ -44,6 +44,9 @@ Les comptes-rendus peuvent être mis en forme en mubilisant les conventions mark
 
 Supprimer un compte-rendu
 -------------------------
-Vous pouvez évidemment supprimer un compte-rendu que vous auriez créé par erreur. En bas à gauche de la page du journal, le bouton "supprimer" vous permettra de choisir les comptes-rendus de trop. Ne vous trompez pas en les sélectionnant car cette opération est irréversible.
+Vous pouvez évidemment supprimer un compte-rendu que vous auriez créé par erreur. Voici comment faire. 
+* Cliquez le bouton "Supprimer..." en bas à gauche de la page du journal. Ce bouton affiche la liste de tout les comptes-rendus, chacun précédé d'une case à cocher
+* Sélectionnez les comptes-rendus à supprimer. Ne vous trompez pas en les sélectionnant car la suppression est irréversible.
+* Une fois que vous êtes sur-e de vous, cliquer sur "Supprimer". Les comptes-rendus sélectionnés sont supprimés et la page du journal se met à jour. 
 
 NB: Si vous le compte-rendu a été créé par un utilisateur authentifié, il ne peut être supprimé que par un utilisateur apparaissant dans la liste des contributeurs (en gris clair, sous le titre du compte-rendu). Si aucun contributeur n'est mentionné, le compte-rendu peut-être modifié ou supprimé par tout le monde.  
