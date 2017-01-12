@@ -68,4 +68,4 @@ Vous pouvez évidemment supprimer un compte-rendu que vous auriez créé par err
 * Sélectionnez les comptes-rendus à supprimer. Ne vous trompez pas en les sélectionnant car la suppression est irréversible.
 * Une fois que vous êtes sûr-e de vous, cliquer sur `Supprimer`. Les comptes-rendus sélectionnés sont supprimés et la page du journal se met à jour. 
 
-NB: Si vous le compte-rendu a été créé par un utilisateur authentifié, il ne peut être supprimé que par un utilisateur apparaissant dans la liste des contributeurs (en gris clair, sous le titre du compte-rendu). Si aucun contributeur n'est mentionné, le compte-rendu peut-être modifié ou supprimé par tout le monde.  
+NB: Si vous le compte-rendu a été créé par un utilisateur authentifié, il ne peut être supprimé que par un utilisateur apparaissant dans la liste des contributeurs (en gris clair, à droite de `Modifiable par`). Si aucun contributeur n'est mentionné, le compte-rendu peut-être modifié ou supprimé par tout le monde.  
