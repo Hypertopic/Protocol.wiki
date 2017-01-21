@@ -50,7 +50,7 @@ Restreindre la lecture de vos comptes-rendus
 La liste des personnes qui peuvent lire un compte-rendu apparaît en gris sous son titre, à droite de `Lisible par`. Restreindre l'accès d'un compte-rendu implique de préciser qui y aura accès. Voici comment faire. 
 
 * Cliquez sur le bouton `...` à droite de `Lisible par`. Un champ de saisie apparaît. 
-* Saisissez l'identifiant de l'utilisateur à quoi vous souhaitez réserver l'accès en lecture. Si vous ne souhaitez partager ledit compte-rendu avec personne, saisissez votre propre identifiant. Saisissez-en un seul à la fois. 
+* Saisissez l'identifiant de l'utilisateur à quoi vous souhaitez réserver l'accès en lecture. Si vous ne souhaitez partager ledit compte-rendu avec personne, saisissez votre propre identifiant. Saisissez un seul identifiant à la fois. 
 * Valider avec la touche `Entrée` (`↵`). La page se rafraîchit. L'identifiant que vous venez d'introduire à intégré la liste des personnes pouvant lire le compte-rendu. 
 
 Pour vérifiez que l'accès est bien réservé, déconnectez vous (via le bouton en haut à droite de la fenêtre). Une fois déconnecté, vous ne devriez plus avoir accès aux comptes-rendus dont l'accès est réservé. 
