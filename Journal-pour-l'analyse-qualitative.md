@@ -59,7 +59,7 @@ Pour plus de facilité, les comptes-rendus créés à partir d'un compte-rendu �
 
 Mettre en forme
 ===============
-Les comptes-rendus peuvent être mis en forme en mubilisant les conventions markdown. L'*italique* et le **gras** s'obtiennent avec en encadrant le passage à souligner d'étoiles (`*`) simples ou doubles. Le saut de paragraphe nécessite deux retours à la ligne (et une espace typographique dans la ligne vide). Les listes s'obtiennent avec des étoiles (` * `) ou des tirets (` - `).
+Les comptes-rendus peuvent être mis en forme en mobilisant les conventions markdown. L'*italique* et le **gras** s'obtiennent avec en encadrant le passage à souligner d'étoiles (`*`) simples ou doubles. Le saut de paragraphe nécessite deux retours à la ligne (et une espace typographique dans la ligne vide). Les listes s'obtiennent avec des étoiles (` * `) ou des tirets (` - `).
 
 Supprimer un compte-rendu
 =========================
