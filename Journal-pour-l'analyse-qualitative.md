@@ -21,9 +21,9 @@ Vous pouvez créer les comptes-rendus suivants à partir de l'icône à droite d
 | Icône | Compte-rendu | Contenu et visée |
 | ----- | ------------ | ---------------- |
 | ![Compte-rendu théorique](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/theoretical.png) | Théorique | Questions de recherche, problématisation, théorisation |
-| ![Compte-rendu opérationnel](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/operational.png) | Opérationnel | Guides d'observation ou de terrain préparant chaque contact avec le terrain |
+| ![Compte-rendu opérationnel](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/operational.png) | Opérationnel | Guides d'observation ou d'entretien préparant chaque contact avec le terrain |
 | ![Compte-rendu de terrain](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/field.png) | Terrain | Notes d'observation & transcriptions d'entretien |
-| ![Compte-rendu de codage](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/coding.png) | Codage | Premiers éléments analytique (appelés étiquettes, codes ou nœuds) |
+| ![Compte-rendu de codage](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/coding.png) | Codage | Premiers éléments analytiques : étiquettes (codes ou nœuds), propriétés ou dimensions |
 | ![Schématisation de codage axial](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/diagram.png) | Diagramme | Schématisation de codage axial |
 | ![Schématisation de codage axial](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/graph.png) | Graphe | Schématisation de codage sélectif |
 | ![Compte-rendu de scénario](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/storyline.png) | Scénario | Résultats utilisés lors d'une restitution ou d'une publication |
