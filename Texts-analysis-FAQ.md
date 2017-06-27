@@ -39,7 +39,7 @@ This means first that their fix is already scheduled, and secondly that we found
 
 In particular, you will avoid known bugs if you carefully follow these simple rules:
 
-1. While LaSuli is on, keep only one Firefox window (and only one tab) opened.
+1. While LaSuli is on, keep only one Firefox window opened.
 2. If your login or password was wrong, don't type them in the dialog. Go back to the settings panel to set them up again.
 3. As soon as LaSuli displays an offset in highlights, refresh the Web page.
 4. Close LaSuli, before you visit Web sites unrelated with your analysis.
