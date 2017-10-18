@@ -39,7 +39,7 @@ Qualitative analysis of pictures:
 
 * [[Vitraux de l'Aube]] (FRENCH)
 * [[Iron age]]
-* [[Dionysos & banquets]]
+* [[Dionysos and banquets]]
 * [[Megara Hyblaea necropolis]]
 
 Digital libraries:
