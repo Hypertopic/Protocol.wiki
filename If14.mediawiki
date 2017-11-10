@@ -16,7 +16,7 @@ Toujours sur le même site, allez dans '''Texts analysis''' et visionnez les deu
 * Décrivez votre entretien (les mentions sont facultatives, au cas où l’un des renseignements vous manquerait) :
 ** Titre (nom de l'entreprise),
 ** Corpus (laissez "IF14"),
-** Année (où vous avez fait passer l'entretien : 2016),
+** Année (où vous avez fait passer l'entretien : 2017),
 ** Interviewé (sa fonction dans l'entreprise),
 ** intervieweur (votre prénom et votre nom),
 ** Secteur (secteur d’activité de l'entreprise).
