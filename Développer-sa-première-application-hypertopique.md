@@ -59,7 +59,8 @@ En lieu et place de la fonction d'affichage, mettez la fonction suivante :
 ```js
 x => this.setState({places: x})
 ``` 
-Enregistrez et observez le résultat dans le navigateur. Interprétez la manière dont cela fonctionne.
-9. Bravo ! Vous avez fabriqué votre première application hypertopique !!!
+Enregistrez et observez le résultat dans le navigateur. Interprétez la manière dont cela fonctionne. Comptez le nombre de lignes de code de la classe que vous avez ajoutée.
 
-En espérant que ce petit tutoriel vous donnera envie d'en faire beaucoup d'autres...
+9. Bravo 👏👩🏽‍🎓👨‍🎓🍾🥇🎉 Vous avez fabriqué votre première application hypertopique... et avec les toutes dernières technologies JavaScript !!!
+
+En espérant que cette première application vous donnera envie d'en faire beaucoup d'autres... 😉
