@@ -11,5 +11,7 @@
   1. pour n'avoir que le second niveau des données,
   2. pour n'avoir que le troisième niveau,
   3. pour ne garder que les clefs,
-  4. Pour fusionner les lieux en une seule liste sans (utiliser `Set` et l'opérateur de décomposition d'ES6).
+  4. Fusionnez les lieux (avec `concat` et l'opérateur de décomposition d'ES6).
+  4. Supprimez les doublons (avec `Array.from` et `new Set` d'ES6).
   5. Filtrer les lieux qui sont à Troyes.
+  6. Échangez les lignes de traitement pour que ce soit plus optimisé.
