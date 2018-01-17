@@ -59,7 +59,7 @@ En lieu et place de la fonction d'affichage, mettez la fonction suivante :
 ```js
 x => this.setState({places: x})
 ``` 
-Enregistrez et observez le résultat dans le navigateur. Rechargez la page plusieurs fois de suite. Comment interprétez-vous ce que vous voyez ? Quel en est l'intérêt ?
+Enregistrez et observez le résultat dans le navigateur. Rechargez la page plusieurs fois de suite. Comment interprétez-vous ce que vous voyez ? Quels en sont les avantages ? Observez ce qui se passe quand vous coupez momentanément le réseau et que vous rechargez la page.
 
 10. Nettoyez un peu votre code : 
 - en supprimant les méthodes inutilisées (elles sont indiquées dans le terminal),
