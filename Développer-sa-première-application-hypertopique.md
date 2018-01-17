@@ -1,7 +1,7 @@
 # Paquetages, fonctions fléchées et promesses
 
 1. Sur www.npmjs.org : 
-   1. chercher le paquetage `hypertopic`,
+   1. Cherchez le paquetage `hypertopic`.
    2. Choisissez de le tester en ligne ("Test hypertopic in your browser").
 3. À partir d'éléments de code glanés dans la documentation (à droite), interrogez les serveurs pour avoir la liste des corpus de l'utilisateur `vitraux`.
    1. Lors de la construction de l'objet Hypertopic, pourquoi y a-t-il plusieurs serveurs ?
