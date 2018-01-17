@@ -49,10 +49,14 @@ Puis, au début de la méthode `render`, la ligne suivante :
 Remplacez enfin l'URI de l'image par la concaténation de la chaîne existante et de `markers` (entourez le tout par des accolades pour que ce soit interprété).
 Enregistrez et observez le résultat dans le navigateur. Interprétez la manière dont cela fonctionne.
 
-8. Ajoutez une méthode `componentDidMount` et copiez-collez le code de la première partie du TD.
+8 Il est temps maintenant d'interroger les services Hypertopic... Dans un nouveau terminal, à l'intérieur du dossier du projet, installez la bibliothèque Hypertopic : 
+
+        npm install --save hypertopic 
+
+8. Dans le fichier source, toujours dans la même classe, ajoutez une méthode `componentDidMount` et copiez-collez le code de la première partie du TD.
 En lieu et place de la fonction d'affichage, mettez la fonction suivante : 
 
 ```js
-(x => this.setState({places: x}))
+x => this.setState({places: x})
 ``` 
 Enregistrez et observez le résultat dans le navigateur. Interprétez la manière dont cela fonctionne.
