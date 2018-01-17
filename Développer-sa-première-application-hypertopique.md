@@ -60,3 +60,6 @@ En lieu et place de la fonction d'affichage, mettez la fonction suivante :
 x => this.setState({places: x})
 ``` 
 Enregistrez et observez le résultat dans le navigateur. Interprétez la manière dont cela fonctionne.
+9. Bravo ! Vous avez fabriqué votre première application hypertopique !!!
+
+En espérant que ce petit tutoriel vous donnera envie d'en faire beaucoup d'autres...
