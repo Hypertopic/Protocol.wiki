@@ -66,7 +66,7 @@ Enregistrez et observez le résultat dans le navigateur. Interprétez la manièr
 - en déplacant les déclarations au début du fichier (`hypertopic` et `db`),
 - en remplaçant la "vieille" syntaxe des `require` par celle des `import`.
 
-Comptez le nombre de lignes de code de la classe que vous avez ajoutée. Rappelez-vous de tout ce qu'elle fait.
+Comptez le nombre de lignes de code de la classe que vous avez ajoutée. Remémorez vous tout ce qu'elle fait.
 
 11. Bravo 👏👩🏽‍🎓👨‍🎓🍾🥇🎉 Vous avez fabriqué votre première application hypertopique... et avec les toutes dernières technologies JavaScript !!!
 
