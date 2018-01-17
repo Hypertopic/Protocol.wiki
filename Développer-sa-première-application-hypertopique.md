@@ -35,7 +35,7 @@
 4. En gardant le navigateur ouvert, suivez les instructions pour remplacer le message d'accueil de votre application par `Où voir des vitraux à Troyes ?`. Que se passe-t-il quand vous enregistrez cette modification ?
 5. Notez bien comment est défini le composant App, sa méthode `render` et la manière dont le code HTML est renvoyé. Faites de même pour une classe que vous nommerez CityMap avec pour tout code HTML l'image dont l'URI est `https://maps.googleapis.com/maps/api/staticmap?center=Troyes&size=600x480&zoom=14`. Enregistrez et corriger éventuellement les erreurs qui apparaissent dans le navigateur.
 6. Dans le composant `App`, remplacez le paragraphe par un appel à votre composant : `<CityMap/>`. Enregistrez et observez le résultat dans le navigateur.
-8. Dans votre classe, ajoutez une méthode "constructeur" : 
+7. Dans votre classe, ajoutez une méthode "constructeur" : 
 ```js
   constructor() {
     super();
@@ -46,5 +46,12 @@ Puis, au début de la méthode `render`, la ligne suivante :
 ```js
     let markers = this.state.places.map(x => `&markers=${x}`);
 ```
-Remplacez enfin l'URI de l'image par la concaténation de la base existante et de `markers` (entourez le tout par des accolades pour que ce soit interprété).
-Enregistrez et observez le résultat dans le navigateur. Essayez de comprendre comment ça fonctionne.
+Remplacez enfin l'URI de l'image par la concaténation de la chaîne existante et de `markers` (entourez le tout par des accolades pour que ce soit interprété).
+Enregistrez et observez le résultat dans le navigateur. Interprétez la manière dont cela fonctionne.
+8. Ajoutez une méthode `componentDidMount` et copiez-collez le code de la première partie du TD.
+En lieu et place de la fonction d'affichage, mettez la fonction suivante : 
+
+```js
+(x => this.setState({places: x}))
+``` 
+Enregistrez et observez le résultat dans le navigateur. Interprétez la manière dont cela fonctionne.
