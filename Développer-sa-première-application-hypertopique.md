@@ -70,4 +70,4 @@ Comptez le nombre de lignes de code de la classe que vous avez ajoutée. Rappele
 
 11. Bravo 👏👩🏽‍🎓👨‍🎓🍾🥇🎉 Vous avez fabriqué votre première application hypertopique... et avec les toutes dernières technologies JavaScript !!!
 
-En espérant que cette première application vous donnera envie d'en faire beaucoup d'autres... 😉
+En espérant que cette première application vous donnera envie d'en faire beaucoup d'autres ! 😉
