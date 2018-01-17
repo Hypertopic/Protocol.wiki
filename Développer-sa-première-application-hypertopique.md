@@ -59,7 +59,7 @@ En lieu et place de la fonction d'affichage, mettez la fonction suivante :
 ```js
 x => this.setState({places: x})
 ``` 
-Enregistrez et observez le résultat dans le navigateur. Déconnectez vous momentanément du réseau. 
+Enregistrez et observez le résultat dans le navigateur. Déconnectez vous momentanément du réseau et rechargez la page. 
 Interprétez la manière dont tout cela fonctionne. 
 
 10. Nettoyez un peu votre code : 
