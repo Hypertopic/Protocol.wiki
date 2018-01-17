@@ -8,10 +8,10 @@
    2. Adaptez votre code pour demander les attributs de ces mêmes corpus. Quel attribut correspond au lieu ?
    3. Adaptez votre code pour demander les valeurs de cet attribut.
 5. Traiter les données 
-  1. pour n'avoir que le second niveau des données,
-  2. pour n'avoir que le troisième niveau,
-  3. pour ne garder que les clefs,
-  4. Fusionnez les lieux (avec `concat` et l'opérateur de décomposition d'ES6).
-  4. Supprimez les doublons (avec `Array.from` et `new Set` d'ES6).
-  5. Filtrer les lieux qui sont à Troyes.
-  6. Échangez les lignes de traitement pour que ce soit plus optimisé.
+   1. pour n'avoir que le second niveau des données,
+   2. pour n'avoir que le troisième niveau,
+   3. pour ne garder que les clefs,
+   4. Fusionnez les lieux (avec `concat` et l'opérateur de décomposition d'ES6).
+   4. Supprimez les doublons (avec `Array.from` et `new Set` d'ES6).
+   5. Filtrer les lieux qui sont à Troyes.
+   6. Échangez les lignes de traitement pour que ce soit plus optimisé.
