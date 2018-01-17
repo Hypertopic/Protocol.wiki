@@ -4,18 +4,17 @@
    1. chercher le paquetage `hypertopic`,
    2. Choisissez de le tester en ligne ("Test hypertopic in your browser").
 3. À partir d'éléments de code glanés dans la documentation (à droite), interrogez les serveurs pour avoir la liste des corpus de l'utilisateur `vitraux`.
-   2. Lors de la construction de l'objet Hypertopic, pourquoi y a-t-il plusieurs serveurs ?
-   3. D'après vous que fait la première ligne du bloc principal (`getView`) ? Combien de fois ?
-   4. Que fait la deuxième ligne ? Quand ? À partir de quelles données ?
+   1. Lors de la construction de l'objet Hypertopic, pourquoi y a-t-il plusieurs serveurs ?
+   3. D'après vous que fait le premier traitement de la chaîne (`getView`) ? Combien de fois ?
+   4. Étudiez le deuxième traitement de la chaîne. Que fait cette fonction mais surtout quand et à partir de quelles données ? Qu'en déduisez-vous sur ce que l'on pourra qualifier de "promesse" ?
 4. À partir du code permettant d'obtenir le contenu des points de vue et des corpus d'un utilisateur.
-   1. Que fait exactement la seconde ligne du bloc principal ? Simplifiez la pour n'avoir que le contenu des corpus.
-   2. Adaptez votre code pour demander les attributs de ces mêmes corpus. Quel attribut correspond au lieu ?
-   3. Adaptez votre code pour demander les valeurs de cet attribut.
-5. Traitez les données : 
-   1. pour n'avoir que le second niveau des données,
+   1. Étudiez le second traitement de la chaîne ? Comment comprenez-vous cette nouvelle notation "fléchée" ? Que fait exactement cette fonction ? Simplifiez la pour avoir en bout de chaîne uniquement le contenu des corpus (et plus des points de vue).
+   2. Adaptez l'URI pour demander les attributs de ces mêmes corpus (en se basant sur le [protocole](https://github.com/Hypertopic/Protocol#attributes-by-corpus)). Dans le résulat, quel attribut correspond au lieu ?
+   3. Adaptez l'URI pour demander les valeurs de cet attribut (en se basant sur le [protocole](https://github.com/Hypertopic/Protocol#attribute)).
+5. Traitez les données (en une ou plusieurs étapes) : 
+   1. pour n'avoir que le second niveau des données (avec [`Object.values()`](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object/values)),
    2. pour n'avoir que le troisième niveau,
-   3. pour ne garder que les clefs,
-   4. pour que les listes de lieux soient fusionnées (avec `concat` et l'opérateur de décomposition d'ES6).
-   4. pour que les doublons soient supprimés (avec `Array.from` et `new Set` d'ES6).
+   3. pour ne garder que les clefs (avec [`Object.keys()`](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object/keys)),
+   4. pour que les listes de lieux soient fusionnées (avec [`reduce` et `concat`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce#Flatten_an_array_of_arrays)),
+   4. pour que les doublons soient supprimés (avec `Array.from` et `new Set` d'ES6),
    5. pour que seul les lieux qui sont à Troyes soient conservés (`filter` d'ES5.1).
-   6. Échangez les lignes de traitement pour que ce soit plus optimisé.
