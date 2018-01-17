@@ -12,9 +12,9 @@
    2. Adaptez l'URI pour demander les attributs de ces mêmes corpus (en se basant sur le [protocole](https://github.com/Hypertopic/Protocol#attributes-by-corpus)). Dans le résulat, quel attribut correspond au lieu ?
    3. Adaptez l'URI pour demander les valeurs de cet attribut (en se basant sur le [protocole](https://github.com/Hypertopic/Protocol#attribute)).
 5. Traitez les données (en une ou plusieurs étapes) : 
-   1. pour n'avoir que le second niveau des données (avec [`Object.values()` du futur ES 2017](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object/values)),
+   1. pour n'avoir que le second niveau des données (avec [`Object.values()`](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object/values) du futur ES 2017),
    2. pour n'avoir que le troisième niveau,
-   3. pour ne garder que les clefs (avec [`Object.keys()` d'ES 2015](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object/keys)),
+   3. pour ne garder que les clefs (avec [`Object.keys()`](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object/keys)  d'ES 2015),
    4. pour que les listes de lieux soient fusionnées (avec `concat` et [`reduce`](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce#Flatten_an_array_of_arrays)) d'ES 2011,
    4. pour que les doublons soient supprimés (avec [`Array.from`](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array/from) et [`new Set`](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Objets_globaux/Set) d'ES 2015),
    5. pour que seul les lieux qui sont à Troyes soient conservés ([`filter`](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/Array/filter) d'ES 2011).
