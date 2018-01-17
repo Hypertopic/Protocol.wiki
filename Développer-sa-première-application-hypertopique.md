@@ -32,5 +32,5 @@
         create-react-app vitraux-a-troyes
 
 3. Faites en suite ce que l'écran vous suggère de faire.
-4. En gardant le navigateur ouvert, suivez les instructions pour remplacer le message d'accueil de votre application par `œù voir des vitraux à Troyes ?`. Que se passe-t-il quand vous enregistrez cette modification ?
+4. En gardant le navigateur ouvert, suivez les instructions pour remplacer le message d'accueil de votre application par `Où voir des vitraux à Troyes ?`. Que se passe-t-il quand vous enregistrez cette modification ?
 
