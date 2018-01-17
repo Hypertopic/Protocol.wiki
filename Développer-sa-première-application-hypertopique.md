@@ -49,18 +49,25 @@ Puis, au début de la méthode `render`, la ligne suivante :
 Remplacez enfin l'URI de l'image par la concaténation de la chaîne existante et de `markers` (entourez le tout par des accolades pour que ce soit interprété).
 Enregistrez et observez le résultat dans le navigateur. Interprétez la manière dont cela fonctionne.
 
-8 Il est temps maintenant d'interroger les services Hypertopic... Dans un nouveau terminal, à l'intérieur du dossier du projet, installez la bibliothèque Hypertopic : 
+8. Il est temps maintenant d'interroger les services Hypertopic... Dans un nouveau terminal, à l'intérieur du dossier du projet, installez la bibliothèque Hypertopic : 
 
         npm install --save hypertopic 
 
-8. Dans le fichier source, toujours dans la même classe, ajoutez une méthode `componentDidMount` et copiez-collez le code de la première partie du TD.
+9. Dans le fichier source, toujours dans la même classe, ajoutez une méthode `componentDidMount` et copiez-collez le code de la première partie du TD.
 En lieu et place de la fonction d'affichage, mettez la fonction suivante : 
 
 ```js
 x => this.setState({places: x})
 ``` 
-Enregistrez et observez le résultat dans le navigateur. Interprétez la manière dont cela fonctionne. Comptez le nombre de lignes de code de la classe que vous avez ajoutée.
+Enregistrez et observez le résultat dans le navigateur. Interprétez la manière dont cela fonctionne. 
 
-9. Bravo 👏👩🏽‍🎓👨‍🎓🍾🥇🎉 Vous avez fabriqué votre première application hypertopique... et avec les toutes dernières technologies JavaScript !!!
+10. Nettoyez un peu votre code : 
+- en supprimant les méthodes inutilisées (elles sont indiquées dans le terminal),
+- en déplacant les déclarations au début du fichier (`hypertopic` et `db`),
+- en remplaçant la "vieille" syntaxe des `require` par celle des `import`.
+
+Comptez le nombre de lignes de code de la classe que vous avez ajoutée. Rappelez-vous de tout ce qu'elle fait.
+
+11. Bravo 👏👩🏽‍🎓👨‍🎓🍾🥇🎉 Vous avez fabriqué votre première application hypertopique... et avec les toutes dernières technologies JavaScript !!!
 
 En espérant que cette première application vous donnera envie d'en faire beaucoup d'autres... 😉
