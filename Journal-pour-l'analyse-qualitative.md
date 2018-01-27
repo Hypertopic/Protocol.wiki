@@ -10,7 +10,7 @@ Créer un journal de bord
 ========================
 * Rendez-vous sur la [plateforme des journaux de bord en ligne](http://www.cassandre-qda.ulg.ac.be/) (Cassandre)
 * Si vous disposez d'un compte, identifiez-vous (menu en haut à droite). Une telle authentification n'est pas obligatoire; vous accédez aux mêmes fonctionnalités sans être connecté-e. 
-* Initiez votre journal de bord via l'icône verte ![Compte-rendu théorique](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/theoretical.png), en bas à gauche de la page listant les journaux de bord existant. 
+* Initiez votre journal de bord via l'icône verte ![Compte-rendu théorique](https://github.com/Hypertopic/Cassandre/blob/master/_attachments/theoretical.png), en bas à gauche de la page listant les journaux de bord existant. 
 * Une boîte de dialogue vous demande de lui donner un nom.  
 * Vous vous retrouvez directement dans votre premier compte-rendu. Réfléchissez-y à votre question de recherche. Formulez-la telle que vous l'envisagez aujourd'hui. Vous pourrez en amélorez la formulation ultérieurement et y reviendrez manifestement au fur et à mesure qu'avancent vos recherches. 
 
@@ -20,19 +20,19 @@ Vous pouvez créer les comptes-rendus suivants à partir de l'icône à droite d
 
 | Icône | Compte-rendu | Contenu et visée |
 | ----- | ------------ | ---------------- |
-| ![Compte-rendu théorique](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/theoretical.png) | Théorique | Questions de recherche, problématisation, théorisation |
-| ![Compte-rendu opérationnel](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/operational.png) | Opérationnel | Guides d'observation ou d'entretien préparant chaque contact avec le terrain |
-| ![Compte-rendu de terrain](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/field.png) | Terrain | Notes d'observation & transcriptions d'entretien |
-| ![Compte-rendu de codage](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/coding.png) | Codage | Premiers éléments analytiques : étiquettes (codes ou nœuds), propriétés ou dimensions |
-| ![Schématisation de codage axial](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/diagram.png) | Diagramme | Schématisation de codage axial |
-| ![Schématisation de codage axial](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/graph.png) | Graphe | Schématisation de codage sélectif |
-| ![Compte-rendu de scénario](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/storyline.png) | Scénario | Résultats utilisés lors d'une restitution ou d'une publication |
+| ![Compte-rendu théorique](https://github.com/Hypertopic/Cassandre/blob/master/_attachments/theoretical.png) | Théorique | Questions de recherche, problématisation, théorisation |
+| ![Compte-rendu opérationnel](https://github.com/Hypertopic/Cassandre/blob/master/_attachments/operational.png) | Opérationnel | Guides d'observation ou d'entretien préparant chaque contact avec le terrain |
+| ![Compte-rendu de terrain](https://github.com/Hypertopic/Cassandre/blob/master/_attachments/field.png) | Terrain | Notes d'observation & transcriptions d'entretien |
+| ![Compte-rendu de codage](https://github.com/Hypertopic/Cassandre/blob/master/_attachments/coding.png) | Codage | Premiers éléments analytiques : étiquettes (codes ou nœuds), propriétés ou dimensions |
+| ![Schématisation de codage axial](https://github.com/Hypertopic/Cassandre/blob/master/_attachments/diagram.png) | Diagramme | Schématisation de codage axial |
+| ![Schématisation de codage axial](https://github.com/Hypertopic/Cassandre/blob/master/_attachments/graph.png) | Graphe | Schématisation de codage sélectif |
+| ![Compte-rendu de scénario](https://github.com/Hypertopic/Cassandre/blob/master/_attachments/storyline.png) | Scénario | Résultats utilisés lors d'une restitution ou d'une publication |
 
 Reportez-vous au [Manuel d'analyse qualitative](http://www.deboecksuperieur.com/ouvrage/9782801117491-manuel-danalyse-qualitative) pour plus de précision sur la visée et la fonction de chaque type de comptes-rendus.
 
 Gêrer les accès
 ===============
-Par défaut, même si vous vous êtes identifié-e, vous partagez tout ce que vous déposez sur la plateforme avec l'ensemble des utilisateurs d'Internet (ça fait pas mal de monde). Prenez donc toujours la précaution d'anonymiser les informations personnelles, en particulier les notes d'observation et les transcriptions d'entretien ![Compte-rendu de terrain](https://github.com/Hypertopic/Cassandre/blob/diary/_attachments/field.png).
+Par défaut, même si vous vous êtes identifié-e, vous partagez tout ce que vous déposez sur la plateforme avec l'ensemble des utilisateurs d'Internet (ça fait pas mal de monde). Prenez donc toujours la précaution d'anonymiser les informations personnelles, en particulier les notes d'observation et les transcriptions d'entretien ![Compte-rendu de terrain](https://github.com/Hypertopic/Cassandre/blob/master/_attachments/field.png).
 
 Vous pouvez évidemment restreindre l'accès de n'importe quel compte-rendu à un ou plusieurs utilisateur(s) de plateforme. 
 
