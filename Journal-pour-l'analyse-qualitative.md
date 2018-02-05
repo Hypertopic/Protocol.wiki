@@ -24,6 +24,7 @@ Vous pouvez créer les comptes-rendus suivants à partir de l'icône à droite d
 | ![Compte-rendu opérationnel](https://github.com/Hypertopic/Cassandre/blob/master/_attachments/operational.png) | Opérationnel | Guides d'observation ou d'entretien préparant chaque contact avec le terrain |
 | ![Compte-rendu de terrain](https://github.com/Hypertopic/Cassandre/blob/master/_attachments/field.png) | Terrain | Notes d'observation & transcriptions d'entretien |
 | ![Compte-rendu de codage](https://github.com/Hypertopic/Cassandre/blob/master/_attachments/coding.png) | Codage | Premiers éléments analytiques : étiquettes (codes ou nœuds), propriétés ou dimensions |
+| ![Table des propriétés](https://github.com/Hypertopic/Cassandre/blob/master/_attachments/table.png) | Table | Identifier différentes situation et organiser l'échantillonnage |
 | ![Schématisation de codage axial](https://github.com/Hypertopic/Cassandre/blob/master/_attachments/diagram.png) | Diagramme | Schématisation de codage axial |
 | ![Schématisation de codage axial](https://github.com/Hypertopic/Cassandre/blob/master/_attachments/graph.png) | Graphe | Schématisation de codage sélectif |
 | ![Compte-rendu de scénario](https://github.com/Hypertopic/Cassandre/blob/master/_attachments/storyline.png) | Scénario | Résultats utilisés lors d'une restitution ou d'une publication |
