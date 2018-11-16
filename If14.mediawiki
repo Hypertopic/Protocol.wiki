@@ -2,11 +2,9 @@ Pour analyser des entretiens, vous allez utiliser deux logiciels :
 * ''Cassandre'', application Web permettant d'archiver et de traiter des textes,
 * ''LaSuli'', extension du navigateur permettant l'annotation de pages Web. 
 
-ATTENTION : Pour éviter un bug d'affichage (multiplication des catégories à l'écran et ralentissement de l'application), merci de n’ouvrir qu’'''une seule fenêtre''' de Firefox à la fois. Il ne suffit pas de les fermer une fois qu'elles sont ouvertes, ni même de fermer Firefox. Il se "souvient" de tout tant que le processus n'a pas été tué (par exemple en fermant la session).<br/><br/>
-
-Ouvrez dans '''Firefox''' (version 56 maximum !), le site '''http://hypertopic.org/'''. 
-Cliquez dans la page sur le symbole de '''téléchargement''' (flèche vers le bas), '''autorisez''' l'installation de LaSuli et '''redémarrez''' Firefox. 
-Toujours sur le même site, allez dans '''Texts analysis''' et visionnez les deux premières vidéos de démonstration de ces logiciels.
+Ouvrez dans '''Firefox''', le site '''http://hypertopic.org/lasuli'''. 
+Cliquez dans la page sur '''installer''', '''autorisez''' l'installation de LaSuli et '''redémarrez''' Firefox. 
+Toujours sur le même site, visionnez les deux premières vidéos de démonstration de ces logiciels.
 
 == Déposer votre entretien ==
 
@@ -16,7 +14,7 @@ Toujours sur le même site, allez dans '''Texts analysis''' et visionnez les deu
 * Décrivez votre entretien (les mentions sont facultatives, au cas où l’un des renseignements vous manquerait) :
 ** Titre (nom de l'entreprise),
 ** Corpus (laissez "IF14"),
-** Année (où vous avez fait passer l'entretien : 2017),
+** Année (où vous avez fait passer l'entretien : 2018),
 ** Interviewé (sa fonction dans l'entreprise),
 ** intervieweur (votre prénom et votre nom),
 ** Secteur (secteur d’activité de l'entreprise).
@@ -32,24 +30,11 @@ Observez le résultat des fonctions d'aide à la lecture rapide de Cassandre :
 
 Quel traitement vous semble le plus approprié pour repérer les fragments qui vous intéressent en IF14 ?
 
-== Avant de commencer l'analyse ==
-
-* Lancez '''Firefox'''.
-* Dans le menu de Firefox, choisissez l''''affichage''' du '''panneau latéral''' LaSuli. En bas à droite du panneau latéral, cliquez sur l'icône représentant des '''outils'''. [[lasuli_settings_icon.png]]
-** Indiquez de nouveau votre nom de connexion et votre mot de passe pour le service Hypertopic '''<nowiki>http://argos2.hypertopic.org/</nowiki>'''.
-** Ajoutez '''<nowiki>http://cassandre.hypertopic.org/</nowiki>''' comme second service Hypertopic.
-
-ATTENTION : Si vous êtes amené à continuer votre travail sur un autre ordinateur, vous devrez refaire ces étapes de configuration.<br/><br/>
-
-ATTENTION : Lorsque votre navigation n'a rien à voir avec le cours, pensez à FERMER LaSuli (avec la petite croix en haut à droite du panneau latéral) de sorte que votre navigation reste privée.
-
 == Analyser votre entretien ==
 
 Vous allez analyser l'entretien avec la grille d'analyse qui a été créée pour vous. 
 
 Pour accéder à ce point de vue, cliquez en haut du panneau latéral, à droite de l'onglet "'''document'''", sur l'onglet "'''+'''". Vous verrez alors "'''Grille d'analyse des SI'''" dans la liste des '''points de vue'''.
-
-SI VOUS NE TROUVEZ PAS CE POINT DE VUE, vérifiez dans la configuration de LaSuli (icône en forme d'outils) que vous avez bien indiqué votre nom de connexion et votre mot de passe de l'UTT. Indiquez les.
 
 Ça ne marche toujours pas ? Saisissez à nouveau votre nom de connexion et votre mot de passe. Vous avez probablement fait une faute de frappe. Si vous êtes sur un ordinateur inhabituel pour vous (ex : un mac), vous n'appuyez peut-être pas sur les bonnes touches...
 
@@ -65,5 +50,4 @@ Trois catégories ont été définies pour résumer l'ensemble des éléments ay
 Sélectionnez un fragment de texte intéressant, faites un clic droit sur le fragment, choisissez de souligner ceci avec l'une de ces catégories. Continuez l'analyse. 
 
 Notez que vous pouvez également : 
-* déplacer un fragment d'une catégorie vers une autre par glisser-déposer,
-* supprimer un fragment en cliquant sur la petite poubelle rouge (à gauche du fragment).
+* supprimer un fragment en cliquant sur la petite croix (à droite du fragment).
