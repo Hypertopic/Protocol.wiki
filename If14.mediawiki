@@ -1,4 +1,4 @@
-Pour analyser des entretiens, vous allez utiliser deux logiciels :
+Pour analyser votre entretien, vous allez utiliser deux logiciels :
 * ''Cassandre'', application Web permettant d'archiver et de traiter des textes,
 * ''LaSuli'', extension du navigateur permettant l'annotation de pages Web. 
 
