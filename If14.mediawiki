@@ -3,7 +3,7 @@ Pour analyser des entretiens, vous allez utiliser deux logiciels :
 * ''LaSuli'', extension du navigateur permettant l'annotation de pages Web. 
 
 Ouvrez dans '''Firefox''', le site '''http://hypertopic.org/lasuli'''. 
-Cliquez dans la page sur '''installer''', '''autorisez''' l'installation de LaSuli et '''redémarrez''' Firefox. 
+Cliquez dans la page sur '''installer''' puis '''autorisez''' l'installation. 
 Toujours sur le même site, visionnez les deux premières vidéos de démonstration de ces logiciels.
 
 == Déposer votre entretien ==
