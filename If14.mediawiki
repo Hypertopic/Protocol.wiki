@@ -34,11 +34,9 @@ Quel traitement vous semble le plus approprié pour repérer les fragments qui v
 
 Vous allez analyser l'entretien avec la grille d'analyse qui a été créée pour vous. 
 
-Pour accéder à ce point de vue, cliquez en haut du panneau latéral, à droite de l'onglet "'''document'''", sur l'onglet "'''+'''". Vous verrez alors "'''Grille d'analyse des SI'''" dans la liste des '''points de vue'''.
+Pour accéder à ce point de vue, affichez LaSuli (bouton en forme d’arbre), puis connectez vous avec le nom de connexion et le mot de passe qui vous seront indiqués. Vous verrez alors "'''Grille d'analyse des SI'''" dans la liste des '''points de vue'''.
 
-Ça ne marche toujours pas ? Saisissez à nouveau votre nom de connexion et votre mot de passe. Vous avez probablement fait une faute de frappe. Si vous êtes sur un ordinateur inhabituel pour vous (ex : un mac), vous n'appuyez peut-être pas sur les bonnes touches...
-
-Dans le cas (très rare) où la correction de votre nom de connexion et de votre mot de passe ne suffit pas, c'est que vous n'êtes pas dans les listes d'inscription d'IF14 ou que votre nom de connexion à l'UTT n'est pas "standard". Contactez alors votre responsable de TD. 
+Ça ne marche toujours pas ? Saisissez à nouveau le nom de connexion et le mot de passe. Vous avez probablement fait une faute de frappe. Si vous êtes sur un ordinateur inhabituel pour vous (ex : un mac), vous n'appuyez peut-être pas sur les bonnes touches...
 
 Cliquez sur le point de vue '''Grille d'analyse des SI''' pour charger la grille. Vous pouvez alors commencer votre analyse.
 
@@ -47,7 +45,7 @@ Trois catégories ont été définies pour résumer l'ensemble des éléments ay
 * '''Flux''' : matières premières, produits intermédiaires, produits finaux ;
 * '''Action''' : actions réalisées par les acteurs dans le cadre de l'activité de l'organisation.
 
-Sélectionnez un fragment de texte intéressant, faites un clic droit sur le fragment, choisissez de souligner ceci avec l'une de ces catégories. Continuez l'analyse. 
+Sélectionnez un fragment de texte intéressant, faites un clic droit sur le fragment, choisissez d’'''étiqueter''' celui-ci avec l'une de ces catégories. Continuez l'analyse. 
 
 Notez que vous pouvez également : 
 * supprimer un fragment en cliquant sur la petite croix (à droite du fragment).
