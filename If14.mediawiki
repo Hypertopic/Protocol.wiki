@@ -21,13 +21,6 @@ Téléchargez LaSuli https://hypertopic.s3.amazonaws.com/lasuli.xpi et installez
 ** Créez une nouvelle réplique ('''+''') et faites de même jusqu'à ce que votre entretien soit entièrement retranscrit.
 * Si la retranscription est achevée, choisissez "'''Terminé'''", sinon '''enregistrez''' seulement et revenez plus tard à la même adresse.
 
-Observez le résultat des fonctions d'aide à la lecture rapide de Cassandre :
-* mots spécifiques au texte par rapport au corpus ('''Spécificités'''),
-* mots rares dans le corpus ('''Raretés'''),
-* expressions répétées dans le corpus ('''Segments répétés''').
-
-Quel traitement vous semble le plus approprié pour repérer les fragments qui vous intéressent en IF14 ?
-
 == Analyser votre entretien ==
 
 Vous allez analyser l'entretien avec la grille d'analyse qui a été créée pour vous. 
