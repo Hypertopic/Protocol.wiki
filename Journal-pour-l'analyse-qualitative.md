@@ -1,22 +1,21 @@
 Avant de commencer
 ------------------
 * Assurez-vous que vous disposez du navigateur approprié. Un navigateur est un programme permettant de surfer sur Internet. Le navigateur par défaut sous PC est Internet Explorer; sous Mac, c'est Safari. En plus de ce navigateur par défaut, vous aurez besoin de Firefox. Vérifiez dans le menu Aide (ou ?), item "à propos" de Firefox que vous utilisez une version comprise entre 10 et 56. Si ce n'est pas le cas, [installez Firefox Extended Support Release](https://www.mozilla.org/firefox/organizations/all/).
-* Il n'est pas nécessaire de disposer d'un compte sur nos serveurs pour utiliser le journal de bord de Cassandre. Un tel compte n'est nécessaire que si vous ne souhaitez pas partager le contenu de votre journal avec le monde entier. Si vous souhaitez en limiter l'accès, un nom de connexion et un mot de passe seront nécessaire. Si vous n'en disposez pas encore, adressez-vous à la personne qui encadre les travaux pratiques. Celle-ci montrera à une personne par équipe comment créer un compte (cette personne pourra alors créer les autres comptes).
+* Il n'est pas nécessaire de disposer d'un compte sur nos serveurs pour visualiser un journal de bord sur Cassandre. Un tel compte est par contre nécessaire pour en créer un. Si vous souhaitez en limiter l'accès, un nom de connexion et un mot de passe seront nécessaire. Si vous n'en disposez pas encore, adressez-vous à la personne qui encadre les travaux pratiques. Celle-ci montrera à une personne par équipe comment créer un compte (cette personne pourra alors créer les autres comptes).
 * Le journal de bord de Cassandre tire ses principes du 
 [Manuel d'analyse qualitative](http://www.deboecksuperieur.com/ouvrage/9782801117491-manuel-danalyse-qualitative) publié chez De Boeck en 2014. La consultation de ce manuel est vivement conseillée.
 
-
 Créer un journal de bord
 ========================
-* Rendez-vous sur la [plateforme des journaux de bord en ligne](http://www.cassandre-qda.ulg.ac.be/) (Cassandre)
-* Si vous disposez d'un compte, identifiez-vous (menu en haut à droite). Une telle authentification n'est pas obligatoire; vous accédez aux mêmes fonctionnalités sans être connecté•e.
-* Initiez votre journal de bord via l'icône verte ![Compte-rendu théorique](https://github.com/Hypertopic/Cassandre/blob/master/_attachments/theoretical.svg), en bas à gauche de la page listant les journaux de bord existant.
-* Une boîte de dialogue vous demande de lui donner un nom.
-* Vous vous retrouvez directement dans votre premier compte-rendu. Réfléchissez-y à votre question de recherche. Formulez-la telle que vous l'envisagez aujourd'hui. Vous pourrez en améliorez la formulation ultérieurement et y reviendrez manifestement au fur et à mesure qu'avancent vos recherches.
+* Rendez-vous sur la [plateforme des journaux de bord en ligne](http://www.cassandre-qda.ulg.ac.be/) (Cassandre). Entrez dans l'application en suivant le lien au milieu de la page.
+* Si vous disposez d'un compte, identifiez-vous (menu en haut à droite). Une telle authentification est nécessaire pour créer un journal.
+* Pour initier votre journal de bord, saisissez son nom dans la boîte à la fin de la liste des journaux de bord existant (vous pourrez modifier ce nom ultérieurement).
+* Vous vous retrouvez directement dans votre premier compte-rendu. Réfléchissez-y à votre question de recherche. Formulez-la telle que vous l'envisagez aujourd'hui. Vous pourrez en améliorez la formulation ultérieurement et y reviendrez manifestement au fur et à mesure qu'avancent vos recherches. 
+* Enregistrez ce compte-rendu grâce au bouton `Terminer` en bas à gauche. 
 
 Nourrir son journal de bord
----------------------------
-Vous pouvez créer les comptes-rendus suivants à partir de l'icône à droite du titre de votre premier compte-rendu. Il existe différents types de comptes-rendus, identifié par des icônes de couleur différente. Respecter ce code couleur vous permettra de bénéficier de fonctionnalités adaptées à chacun d'entre eux. 
+===========================
+Vous pouvez créer les comptes-rendus suivants à partir du champ de saisie et de l'icône en bas à droite de votre premier compte-rendu. Il existe différents types de comptes-rendus, identifié par des icônes de couleur différente. Respecter ce code couleur vous permettra de bénéficier de fonctionnalités adaptées à chacun d'entre eux. 
 
 | Icône | Compte-rendu | Contenu et visée |
 | ----- | ------------ | ---------------- |
@@ -34,30 +33,23 @@ Reportez-vous au [Manuel d'analyse qualitative](http://www.deboecksuperieur.com/
 
 Gérer les accès
 ===============
-Par défaut, même si vous vous êtes identifié•e, vous partagez tout ce que vous déposez sur la plateforme avec l'ensemble des utilisateurs d'Internet (ça fait pas mal de monde). Prenez donc toujours la précaution d'anonymiser les informations personnelles, en particulier les notes d'observation ![Compte-rendu de terrain](https://github.com/Hypertopic/Cassandre/blob/master/_attachments/field.svg) et les transcriptions d'entretien ![Compte-rendu de terrain](https://github.com/Hypertopic/Cassandre/blob/master/_attachments/transcript.svg).
+La gestion des accès vous permet de décider qui peut lire ou modifier vos comptes-rendus. Même si vous restreignez les accès, il est impératif d'anonymiser les informations personnelles, en particulier les notes d'observation ![Compte-rendu de terrain](https://github.com/Hypertopic/Cassandre/blob/master/_attachments/field.svg) et les transcriptions d'entretien ![Compte-rendu de terrain](https://github.com/Hypertopic/Cassandre/blob/master/_attachments/transcript.svg).
 
-Vous pouvez évidemment restreindre l'accès de n'importe quel compte-rendu à un ou plusieurs utilisateur(s) de plateforme.
+Par défaut, vous seul•e avez accès à votre journal de bord (en lecture comme en écriture). Pour vous en assurer, vérifiez la liste des utilisateurs pouvant modifier et lire votre compte-rendu. Leur liste est lisible sous le titre du compte-rendu, précédée de la mention `Modifiable par` et `Lisible par` (en gris). 
 
-Permettre à d'autre personne de modifier vos comptes-rendus
------------------------------------------------------------
-Si vous étiez authentifié en créant un compte-rendu, celui-ci ne peut être modifié que par certains utilisateurs. Leur liste est lisible sous le titre du compte-rendu, précédée de la mention `Modifiable par` (en gris). Dans le cadre d'un travail en équipe, par exemple, vous pourriez souhaiter permettre à d'autres personnes de modifier ces comptes-rendus. Voici comment faire.
-* Cliquez sur le bouton `+` à droite de `Modifiable par`. Un champ de saisie apparaît.
-* Saisissez l'identifiant de l'utilisateur à quoi vous souhaitez réserver l'accès en lecture. Saisissez-en un seul à la fois. Valider avec la touche `Entrée` (`↵`).
-* La page se rafraîchit. L'identifiant que vous venez d'introduire à intégré la liste des contributeurs. Cela signifie que cette personne peut désormais modifier ce compte-rendu.
+Voici comment modifiez les droits d'accès d'un compte-rendu : 
+* Cliquez sur le bouton `...` à droite de `Lisible`. Une boîte de dialogue apparaît, listant les contributeurs et les lecteurs (en deux colonnes distinctes). 
+* Pour donner un droit de lecture ou d'écriture, saisissez le nom ou l'identifiant de l'utilisateur dans le champ de la colonne correspondante. Saisissez-en un seul à la fois. Valider avec la touche `Entrée` (`↵`).
+* La page se rafraîchit. L'identifiant que vous venez d'introduire a intégré la liste des contributeurs ou des lecteurs. Cela signifie que cette personne peut désormais modifier ou lire ce compte-rendu.
+* Pour supprimez un accès, utilisez le bouton `x` à droite du nom de l'utilisateur. Laissez le temps à la page se rafraîchir et vérifiez si les droits correspondent bien à ce que vous souhaitez. 
 
-Notez que cette manœuvre ne restreint pas l'accès de vos comptes-rendus. Par défaut, tout le monde peut les lire. Voyez comment en restreindre l'accès dans la section suivante.
+Attention
+---------
+* Une personne pouvant modifier un compte-rendu peut toujours le lire. Il est donc inutile d'ajouter aux lecteurs un utilisateur qui apparaît déjà comme contributeur.
+* Si vous retirez le dernier lecteur d'un compte-rendu, le compte-rendu devient lisible par `tout le monde`. Vous le partagez alors avec l'ensemble des utilisateurs d'Internet (ça fait pas mal de monde). 
+* Pour plus de facilité, les comptes-rendus créés à partir d'un compte-rendu à l'accès réservé reprennent les mêmes restrictions.
 
-Restreindre la lecture de vos comptes-rendus
---------------------------------------------
-La liste des personnes qui peuvent lire un compte-rendu apparaît en gris sous son titre, à droite de `Lisible par`. Restreindre l'accès d'un compte-rendu implique de préciser qui y aura accès. Voici comment faire.
-
-* Cliquez sur le bouton `...` à droite de `Lisible par`. Un champ de saisie apparaît.
-* Saisissez l'identifiant de l'utilisateur à quoi vous souhaitez réserver l'accès en lecture. Si vous ne souhaitez partager ledit compte-rendu avec personne, saisissez votre propre identifiant. Saisissez un seul identifiant à la fois.
-* Valider avec la touche `Entrée` (`↵`). La page se rafraîchit. L'identifiant que vous venez d'introduire à intégré la liste des personnes pouvant lire le compte-rendu.
-
-Pour vérifiez que l'accès est bien réservé, déconnectez vous (via le bouton en haut à droite de la fenêtre). Une fois déconnecté, vous ne devriez plus avoir accès aux comptes-rendus dont l'accès est réservé.
-
-Pour plus de facilité, les comptes-rendus créés à partir d'un compte-rendu à l'accès réservé reprennent les mêmes restrictions.
+Pour vérifiez que l'accès à un journal ou un compte-rend est bien réservé, déconnectez-vous (via le bouton en haut à droite de la fenêtre). Une fois déconnecté, vous ne devriez plus avoir accès aux comptes-rendus dont l'accès est réservé.
 
 Mettre en forme
 ===============
