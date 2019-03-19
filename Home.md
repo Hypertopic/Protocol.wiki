@@ -77,9 +77,8 @@ Protocol specification
 Other social semantic Web software
 ----------------------------------
 
-* [TraduXio](http://traduxio.sourceforge.net/) 
+* [TraduXio](https://traduxio.org/) 
 * [Dolomite](http://dolomite.sourceforge.net/)
 * [AAAforREST](https://github.com/Hypertopic/AAAforREST)
-* [SemioTag](http://www.semiotag.com)
 * [SOS21Server](https://github.com/benel/SOS21Server)
-* [Lex4Lab](http://www.lex4lab.com/)
+* [Lex4Lab](https://lex4lab.utt.fr/)
