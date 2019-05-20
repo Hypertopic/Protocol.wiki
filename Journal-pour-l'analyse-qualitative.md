@@ -51,6 +51,14 @@ Attention
 
 Pour vérifiez que l'accès à un journal ou un compte-rend est bien réservé, déconnectez-vous (via le bouton en haut à droite de la fenêtre). Une fois déconnecté, vous ne devriez plus avoir accès aux comptes-rendus dont l'accès est réservé.
 
+Renommer un compte-rendu
+========================
+* Pour modifier le nom d'un compte-rendu, il suffit de cliquer sur son nom. Celui-ci devient alors éditable (un champ textuel apparaît autour de lui). 
+* Modifiez le nom du compte-rendu. 
+* Valider avec la touche `Entrée` (`↵`). Le page se rafraichit, avec le nouveau nom que vous lui avez donné. 
+
+Vous ne pouvez modifier le nom d'un compte-rendu que si vous faîtes partie de ses contributeurs. Assurez-vous donc que vous êtes connecté pour y parvenir. 
+
 Mettre en forme
 ===============
 Les comptes-rendus peuvent être mis en forme en mobilisant les conventions markdown. L'*italique* et le **gras** s'obtiennent avec en encadrant le passage à souligner d'étoiles (`*`) simples ou doubles. Le saut de paragraphe nécessite deux retours à la ligne (et une espace typographique dans la ligne vide). Les listes s'obtiennent avec des étoiles (` * `) ou des tirets (` - `).
