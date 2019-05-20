@@ -57,7 +57,7 @@ Renommer un compte-rendu
 * Modifiez le nom du compte-rendu. 
 * Valider avec la touche `Entrée` (`↵`). Le page se rafraichit, avec le nouveau nom que vous lui avez donné. 
 
-Vous ne pouvez modifier le nom d'un compte-rendu que si vous faîtes partie de ses contributeurs. Assurez-vous donc que vous êtes connecté pour y parvenir. 
+NB: Vous ne pouvez modifier le nom d'un compte-rendu que si vous faîtes partie de ses contributeurs. Assurez-vous donc que vous êtes connecté-e pour y parvenir. 
 
 Mettre en forme
 ===============
