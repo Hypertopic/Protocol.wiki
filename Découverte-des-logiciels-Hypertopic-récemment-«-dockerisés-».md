@@ -8,9 +8,9 @@ Grâce à Docker (en ligne de commande ou avec Kitematic) :
 3. Testez Porphyry dans un navigateur
 
 ### Pour ceux qui découvrent la suite Hypertopic :
-- consultez la description de Porphyry sur https://hypertopic.org
-- dans l’application, repérez les points de vue et les rubriques (ou « catégories »), les corpus et les items, les attributs.
-- Sans vous authentifiez (pour ne pas « casser les données », testez les fonctions d’édition.
+- Consultez la description de Porphyry sur https://hypertopic.org
+- Dans l’application, repérez les points de vue et les rubriques (ou « catégories »), les corpus et les items, les attributs.
+- Sans vous authentifier (pour ne pas « casser les données », testez les fonctions d’édition.
 - Cherchez les items correspondant aux requêtes suivantes :
     - Abram/Abraham
     - Abram/Abraham ET XIXe s.
@@ -25,17 +25,16 @@ Grâce à Docker (en ligne de commande ou avec Kitematic) :
 ## II. Argos (en conteneur) + Cassandre + LaSuli
 
 Pour des raisons techniques, Argos ne peut être considéré comme une image Docker (parce que le code d’Argos est en fait une donnée pour CouchDB).
-1. Aller sur https://github.com/Hypertopic/Argos et télécharger le code source (pour de vrai, seul le ficher `docker-compose.yml` et le dossier `conf` sont nécessaires).
-2. Suivre les instructions d’installation.
+1. Allez sur https://github.com/Hypertopic/Argos et télécharger le code source (pour de vrai, seul le ficher `docker-compose.yml` et le dossier `conf` sont nécessaires).
+2. Suivez les instructions d’installation.
  
 ### Pour ceux qui découvrent la suite Hypertopic :
-- consultez la description de LaSuli et de Cassandre sur https://hypertopic.org
-- installez LaSuli.
-- Rendez vous sur http://cassandre3.hypertopic.org et ouvrez l’entretien.
+- Consultez la description de LaSuli et de Cassandre sur https://hypertopic.org et installez LaSuli.
+- Rendez vous sur http://cassandre3.hypertopic.org et ouvrez un entretien dans un journal public.
 - Suivez les instructions données précédemment par les vidéos pour analyser l’entretien (riemann/password).
 
 ### Pour ceux qui découvrent Docker :
-- Ouvrez le fichier docker-compose et proposez une première interprétation. Quelles étapes vues lors de la première partie sont automatisées ?
+- Ouvrez le fichier `docker-compose.yml` et proposez une première interprétation. Quelles étapes vues lors de la première partie sont automatisées ?
 - Où sont stockées les données ? Redémarrez les services. Les données sont-elles toujours là ? Éteignez les services.
 - Lancez maintenant CouchDB « à la main » (comme lors de la section I). Ajoutez des données. Arrêtez CouchDB. Lancez en un autre ? Les données sont-elles toujours là ? Essayez de retrouver vos données. Pour localiser vos données, faites la liste des volumes. Quelle est la durée de vie d’un conteneur et d’un volume ? Réévaluez la pertinence du lieu des stockage des données indiqué dans le fichier `docker-compose.yml`.
 
