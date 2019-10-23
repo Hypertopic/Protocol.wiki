@@ -25,8 +25,8 @@ Grâce à Docker (en ligne de commande ou avec Kitematic) :
 ## II. Argos (en conteneur) + Cassandre + LaSuli
 
 Pour des raisons techniques, Argos ne peut être considéré comme une image Docker (parce que le code d’Argos est en fait une donnée pour CouchDB).
-1. Allez sur https://github.com/Hypertopic/Argos et télécharger le code source (pour de vrai, seul le ficher `docker-compose.yml` et le dossier `conf` sont nécessaires).
-2. Suivez les instructions d’installation.
+1. Allez sur https://github.com/Hypertopic/Argos et téléchargez le code source (pour de vrai, seul le ficher `docker-compose.yml` et le dossier `conf` sont nécessaires).
+2. Suivez les instructions d’installation. D'après ce qui est écrit quelle est l'adresse du service Argos (nécessaire par la suite pour configurer LaSuli).
  
 ### Pour ceux qui découvrent la suite Hypertopic :
 - Consultez la description de LaSuli et de Cassandre sur https://hypertopic.org et installez LaSuli.
