@@ -65,8 +65,10 @@ Enregistrez et observez le résultat dans le navigateur. Interprétez la manièr
 
         npm install hypertopic 
 
-9. Dans le fichier source, toujours dans la même classe, ajoutez une méthode `componentDidMount` et copiez-collez le code de la première partie du TD.
-En lieu et place de la fonction d'affichage, mettez la fonction suivante : 
+Importez maintenant la bibliothèque dans votre fichier source.
+
+9. Dans votre classe, ajoutez une méthode `componentDidMount` et copiez-collez le code de la première partie du TD.
+En lieu et place de la fonction d'affichage (`_log`), mettez la fonction suivante : 
 
 ```js
 x => this.setState({places: x})
