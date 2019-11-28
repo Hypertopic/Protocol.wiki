@@ -58,7 +58,7 @@ Puis, au début de la méthode `render`, la ligne suivante :
 ```js
     let markers = this.state.places.map(x => `&markers=${x}`);
 ```
-Remplacez enfin l'URI de l'image par la concaténation de la chaîne existante et de `markers` (entourez le tout par des accolades pour que ce soit interprété).
+Remplacez enfin l'URI de l'image par la concaténation de la chaîne existante et de `markers`.
 Enregistrez et observez le résultat dans le navigateur. Interprétez la manière dont cela fonctionne.
 
 8. Il est temps maintenant d'interroger les services Hypertopic... Dans un nouveau terminal, à l'intérieur du dossier du projet, installez la bibliothèque Hypertopic : 
