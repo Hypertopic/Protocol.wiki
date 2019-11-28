@@ -43,13 +43,10 @@ class CityMap extends React.Component {
   }
 }
 ```
-Enregistrez et observez le résultat dans le navigateur. 
+Enregistrez et corriger éventuellement les erreurs qui apparaissent dans le navigateur.
 
 6. Modifiez le code de la méthode `render` afin de remplacer le texte par une image dont l'URI est `https://maps.googleapis.com/maps/api/staticmap?center=Troyes&size=600x480&zoom=14&key=API_KEY` (remplacez `API_KEY` par une clef obtenue auprès de Google).
-
-Notez bien comment est défini le composant App, sa méthode `render` et la manière dont le code HTML est renvoyé. Faites de même pour une classe que vous nommerez CityMap avec pour tout code HTML l'image dont l'URI est `https://maps.googleapis.com/maps/api/staticmap?center=Troyes&size=600x480&zoom=14`. Enregistrez et corriger éventuellement les erreurs qui apparaissent dans le navigateur.
-
-6. Dans le composant `App`, remplacez le paragraphe par un appel à votre composant : `<CityMap/>`. Enregistrez et observez le résultat dans le navigateur.
+Enregistrez et corriger éventuellement les erreurs qui apparaissent dans le navigateur.
 7. Dans votre classe, ajoutez une méthode "constructeur" : 
 ```js
   constructor() {
