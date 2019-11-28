@@ -63,7 +63,7 @@ Enregistrez et observez le résultat dans le navigateur. Interprétez la manièr
 
 8. Il est temps maintenant d'interroger les services Hypertopic... Dans un nouveau terminal, à l'intérieur du dossier du projet, installez la bibliothèque Hypertopic : 
 
-        npm install --save hypertopic 
+        npm install hypertopic 
 
 9. Dans le fichier source, toujours dans la même classe, ajoutez une méthode `componentDidMount` et copiez-collez le code de la première partie du TD.
 En lieu et place de la fonction d'affichage, mettez la fonction suivante : 
