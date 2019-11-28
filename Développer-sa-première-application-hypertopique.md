@@ -31,7 +31,7 @@
 
         create-react-app vitraux-a-troyes
 
-3. Faites en suite ce que l'écran vous suggère de faire.
+3. Faites ensuite ce que l'écran vous suggère de faire.
 4. En gardant le navigateur ouvert, suivez les instructions pour remplacer le message d'accueil de votre application par `Où voir des vitraux à Troyes ?`. Que se passe-t-il quand vous enregistrez cette modification ?
 5. Notez bien comment est défini le composant App, sa méthode `render` et la manière dont le code HTML est renvoyé. Faites de même pour une classe que vous nommerez CityMap avec pour tout code HTML l'image dont l'URI est `https://maps.googleapis.com/maps/api/staticmap?center=Troyes&size=600x480&zoom=14`. Enregistrez et corriger éventuellement les erreurs qui apparaissent dans le navigateur.
 6. Dans le composant `App`, remplacez le paragraphe par un appel à votre composant : `<CityMap/>`. Enregistrez et observez le résultat dans le navigateur.
