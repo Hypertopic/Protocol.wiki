@@ -73,15 +73,8 @@ En lieu et place de la fonction d'affichage (`_log`), mettez la fonction suivant
 ```js
 x => this.setState({places: x})
 ``` 
-Enregistrez et observez le résultat dans le navigateur. Rechargez la page plusieurs fois de suite. Comment interprétez-vous ce que vous voyez ? Quels en sont les avantages ? Observez ce qui se passe quand vous coupez momentanément le réseau et que vous rechargez la page.
+Enregistrez et observez le résultat dans le navigateur.
 
-10. Nettoyez un peu votre code : 
-- en supprimant les méthodes inutilisées (elles sont indiquées dans le terminal),
-- en déplacant les déclarations au début du fichier (`hypertopic` et `db`),
-- en remplaçant la "vieille" syntaxe des `require` par celle des `import`.
-
-Comptez le nombre de lignes de code de la classe que vous avez ajoutée. Remémorez vous tout ce qu'elle fait.
-
-Bravo 👏👩🏽‍🎓👨‍🎓🍾🥇🎉 Vous avez fabriqué votre première application hypertopique... et avec les toutes dernières technologies JavaScript !!!
+Bravo 👏👩🏽‍🎓👨‍🎓🍾🥇🎉 Vous avez fabriqué votre première application hypertopique !!!
 
 En espérant que cette première application vous donnera envie d'en faire beaucoup d'autres ! 😉
