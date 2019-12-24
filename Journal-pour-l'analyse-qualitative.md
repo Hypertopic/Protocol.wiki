@@ -19,26 +19,26 @@ Vous pouvez créer les comptes-rendus suivants à partir du champ de saisie et d
 
 | Icône | Compte-rendu | Contenu et visée |
 | ----- | ------------ | ---------------- |
-| ![Compte-rendu théorique](https://github.com/Hypertopic/Cassandre/blob/master/_attachments/theoretical.svg) | Théorique | Questions de recherche, problématisation, théorisation |
-| ![Compte-rendu opérationnel](https://github.com/Hypertopic/Cassandre/blob/master/_attachments/operational.svg) | Opérationnel | Guides d'observation ou d'entretien préparant chaque contact avec le terrain |
-| ![Compte-rendu de terrain](https://github.com/Hypertopic/Cassandre/blob/master/_attachments/field.svg) | Terrain | Notes d'observation |
-| ![Compte-rendu de terrain](https://github.com/Hypertopic/Cassandre/blob/master/_attachments/transcript.svg) | Terrain | Transcriptions d'entretien |
-| ![Compte-rendu de codage](https://github.com/Hypertopic/Cassandre/blob/master/_attachments/coding.svg) | Codage | Premiers éléments analytiques : étiquettes (codes ou nœuds), propriétés ou dimensions |
-| ![Table des propriétés](https://github.com/Hypertopic/Cassandre/blob/master/_attachments/table.svg) | Table | Identifier différentes situations et organiser l'échantillonnage |
-| ![Schématisation de codage axial](https://github.com/Hypertopic/Cassandre/blob/master/_attachments/diagram.svg) | Diagramme | Schématisation de codage axial |
-| ![Schématisation de codage axial](https://github.com/Hypertopic/Cassandre/blob/master/_attachments/graph.svg) | Graphe | Schématisation de codage sélectif |
-| ![Compte-rendu de scénario](https://github.com/Hypertopic/Cassandre/blob/master/_attachments/storyline.svg) | Scénario | Résultats utilisés lors d'une restitution ou d'une publication |
+| ![Compte-rendu théorique](https://github.com/Hypertopic/Cassandre/blob/master/app/_attachments/theoretical.svg) | Théorique | Questions de recherche, problématisation, théorisation |
+| ![Compte-rendu opérationnel](https://github.com/Hypertopic/Cassandre/blob/master/app/_attachments/operational.svg) | Opérationnel | Guides d'observation ou d'entretien préparant chaque contact avec le terrain |
+| ![Compte-rendu de terrain](https://github.com/Hypertopic/Cassandre/blob/master/app/_attachments/field.svg) | Terrain | Notes d'observation |
+| ![Compte-rendu de terrain](https://github.com/Hypertopic/Cassandre/blob/master/app/_attachments/transcript.svg) | Terrain | Transcriptions d'entretien |
+| ![Compte-rendu de codage](https://github.com/Hypertopic/Cassandre/blob/master/app/_attachments/coding.svg) | Codage | Premiers éléments analytiques : étiquettes (codes ou nœuds), propriétés ou dimensions |
+| ![Table des propriétés](https://github.com/Hypertopic/Cassandre/blob/master/app/_attachments/table.svg) | Table | Identifier différentes situations et organiser l'échantillonnage |
+| ![Schématisation de codage axial](https://github.com/Hypertopic/Cassandre/blob/master/app/_attachments/diagram.svg) | Diagramme | Schématisation de codage axial |
+| ![Schématisation de codage axial](https://github.com/Hypertopic/Cassandre/blob/master/app/_attachments/graph.svg) | Graphe | Schématisation de codage sélectif |
+| ![Compte-rendu de scénario](https://github.com/Hypertopic/Cassandre/blob/master/app/_attachments/storyline.svg) | Scénario | Résultats utilisés lors d'une restitution ou d'une publication |
 
 Reportez-vous au [Manuel d'analyse qualitative](http://www.deboecksuperieur.com/ouvrage/9782801117491-manuel-danalyse-qualitative) pour plus de précision sur la visée et la fonction de chaque type de comptes-rendus.
 
 Gérer les accès
 ===============
-La gestion des accès vous permet de décider qui peut lire ou modifier vos comptes-rendus. Même si vous restreignez les accès, il est impératif d'anonymiser les informations personnelles, en particulier les notes d'observation ![Compte-rendu de terrain](https://github.com/Hypertopic/Cassandre/blob/master/_attachments/field.svg) et les transcriptions d'entretien ![Compte-rendu de terrain](https://github.com/Hypertopic/Cassandre/blob/master/_attachments/transcript.svg).
+La gestion des accès vous permet de décider qui peut lire ou modifier vos comptes-rendus. Même si vous restreignez les accès, il est impératif d'anonymiser les informations personnelles, en particulier les notes d'observation ![Compte-rendu de terrain](https://github.com/Hypertopic/Cassandre/blob/master/app/_attachments/field.svg) et les transcriptions d'entretien ![Compte-rendu de terrain](https://github.com/Hypertopic/Cassandre/blob/master/app/_attachments/transcript.svg).
 
 Par défaut, vous seul•e avez accès à votre journal de bord (en lecture comme en écriture). Pour vous en assurer, vérifiez la liste des utilisateurs pouvant modifier et lire votre compte-rendu. Leur liste est lisible sous le titre du compte-rendu, précédée de la mention `Modifiable par` et `Lisible par` (en gris). 
 
 Voici comment modifiez les droits d'accès d'un compte-rendu : 
-* Cliquez sur le bouton `...` à droite de `Lisible`. Une boîte de dialogue apparaît, listant les contributeurs et les lecteurs (en deux colonnes distinctes). 
+* Cliquez sur le bouton ![...](https://github.com/Hypertopic/Cassandre/blob/master/app/_attachments/gear.svg) à droite de `Lisible`. Une boîte de dialogue apparaît, listant les contributeurs et les lecteurs (en deux colonnes distinctes). 
 * Pour donner un droit de lecture ou d'écriture, saisissez le nom ou l'identifiant de l'utilisateur dans le champ de la colonne correspondante. Saisissez-en un seul à la fois. Valider avec la touche `Entrée` (`↵`).
 * La page se rafraîchit. L'identifiant que vous venez d'introduire a intégré la liste des contributeurs ou des lecteurs. Cela signifie que cette personne peut désormais modifier ou lire ce compte-rendu.
 * Pour supprimez un accès, utilisez le bouton `x` à droite du nom de l'utilisateur. Laissez le temps à la page se rafraîchir et vérifiez si les droits correspondent bien à ce que vous souhaitez. 
