@@ -1,6 +1,6 @@
 # Paquetages, fonctions fléchées et promesses
 
-🧙🏿‍♂️
+🧙🏿‍♂️🧙🏼‍♀️
 
 1. Sur www.npmjs.org : 
    1. Cherchez le paquetage `hypertopic`.
