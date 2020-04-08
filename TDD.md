@@ -97,4 +97,4 @@ Pour fêter l'événement, amendez votre contribution et publiez la :
     git commit --amend -m "FIX: Add a resource to an item as a link (fixes #143)"
     git push --force
 
-Avez-vous remarqué le petit symbole à côté de votre demande d'intégration ? Cliquez dessus pour voir à quoi cela correspond. À quoi cela sert-il ? Que signifient les initiales CI dans le nom "Travis CI" ?
+Vous devriez recevoir sous peu un courriel avec un lien. Suivez ce lien et observez les logs ? À quoi cela sert-il ? Que signifient les initiales CI dans le nom "Travis CI" ?
