@@ -2,12 +2,12 @@
 
 Dans cette section, vous allez devoir indiquer *comment* tester les différentes étapes d'un scénario (ce que vous n'aviez pas eu à faire dans le scénario précédent puisque vous aviez copié-collé toutes les étapes d'un autre scénario en changeant seulement les données). 
 
-Maintenant que vous avez bien compris le cycle du TDD, nous pouvons nous en écarter temporairement : nous allons tester une fonctionnalité existante (`#32`:`Assign an existing topic to an item`). Cela vous permettra de voir tout de suite si vos tests sont bien écrits.
+Maintenant que vous avez bien compris le cycle du TDD, nous pouvons nous en écarter temporairement : nous allons tester une fonctionnalité existante (`#33`:`Assign a new topic to an item`). Cela vous permettra de voir tout de suite si vos tests sont bien écrits.
 
-1. Créez une nouvelle branche `feature-32` à partir de la branche maître (`v7`) : 
+1. Créez une nouvelle branche `feature-33` à partir de la branche maître (`v7`) : 
 
        git checkout v7
-       git checkout -b feature-32
+       git checkout -b feature-33
 
 2. Faites une copie de `features/attribute_set.feature` en tant que `features/topic_assign.feature`. Ne gardez qu'un seul scénario et adaptez le pour décrire l'item non plus avec un attribut mais avec une rubrique existante (par exemple `Monture en chef d'œuvre` du point de vue `Histoire de l'art`). Pour éviter un petit bug de Cucumber, remplacez dans les textes les apostrophes droites `'` par des apostrophes courbes `‘`.
 
@@ -32,10 +32,6 @@ Maintenant que vous avez bien compris le cycle du TDD, nous pouvons nous en éca
      - le "placeholder" du champ de saisie,
      - l'identifiant du bouton.
     - Lancez les tests. Quel problème pose le placeholder pour repérer le champ de saisie ?
-    - Modifiez votre test en utilisant la structure de Capybara `within('div', text: ...) do ... end`.
-    - Lancez le test et observez le texte de l'erreur. Reproduisez les actions à la main. Qu'êtes-vous en train de faire ? Que faudrait-il changer dans la séquence des actions ? Inspectez l'élément pour voir comment l'atteindre.
-    - Ajoutez une action avec `click_on class: ...`.
-
-
-`
+    - Modifiez votre test en utilisant la structure de Capybara `within('.viewpoint', text: ...) do ... end`.
+    - Lancez le test et observez avec attention le texte de l'erreur. Reproduisez les actions à la main. Que manque-t-il dans votre séquence d'actions ? 
 
