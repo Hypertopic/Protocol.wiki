@@ -7,7 +7,7 @@ Maintenant que vous avez bien compris le cycle du TDD, nous pouvons nous en éca
 1. Créez une nouvelle branche `feature-33` à partir de la branche maître (`v7`) : 
 
        git checkout v7
-       git checkout -b feature-33
+       git checkout -b test-33
 
 2. Faites une copie de `features/attribute_set.feature` en tant que `features/topic_assign.feature`. Ne gardez qu'un seul scénario et adaptez le pour décrire l'item non plus avec un attribut mais avec une rubrique existante (par exemple `Monture en chef d'œuvre` du point de vue `Histoire de l'art`). Pour éviter un petit bug de Cucumber, remplacez dans les textes les apostrophes droites `'` par des apostrophes courbes `‘`.
 
@@ -28,10 +28,9 @@ Maintenant que vous avez bien compris le cycle du TDD, nous pouvons nous en éca
 
    - Copiez le squelette du `Quand` dans `features/step_definition/event.rb`,
    - Remplacez les noms des paramètres (`|string, string|`) pour qu'ils soient plus explicites,
-   - Il n'y a pas d'étape synonyme... Par contre l'ajout d'une rubrique ressemble un peu à l'ajout d'un attribut. Copiez l'étape et, pour correspondre à l'interface, remplacez : 
-     - le "placeholder" du champ de saisie,
-     - l'identifiant du bouton.
-    - Lancez les tests. Quel problème pose le placeholder pour repérer le champ de saisie ?
-    - Modifiez votre test en utilisant la structure de Capybara `within('.viewpoint', text: ...) do ... end`.
-    - Lancez le test et observez avec attention le texte de l'erreur. Reproduisez les actions à la main. Que manque-t-il dans votre séquence d'actions ? 
-
+   - Il n'y a pas d'étape synonyme... Par contre l'ajout d'une rubrique ressemble un peu à l'ajout d'un attribut. Copiez l'étape et adaptez la.
+   - Lancez le test. Ça semble fonctionner cependant faites le test à la main. À quelle étape, vous arrêtez-vous ?
+   - Corrigez le `Alors` en étant plus précis. Vérifiez que le test échoue.
+   - Ajoutez une action à votre test. Vérifiez que le test réussit.
+   - Bravo ! Faites de votre test une contribution, publiez la et demandez son intégration.
+   - Vous pouvez comparer votre solution avec le [corrigé fourni](https://github.com/Hypertopic/Porphyry/commit/f278736d9977d547091da4d8b625fbae27aee607).
