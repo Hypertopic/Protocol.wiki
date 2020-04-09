@@ -92,7 +92,7 @@ node
 ```
 Modifiez en conséquence le code et relancez les tests.
 
-Vous avez désormais 9 scénarios réussis (`passed` ou `flaky`) ? Bravo, vous avez fait votre première itération en TDD 🥇 
+Vous avez désormais 2 scénarios réussis (`passed` ou `flaky`) ? Bravo, vous avez fait votre première itération en TDD 🥇 
 Pour fêter l'événement, amendez votre contribution et publiez la : 
 
     git add src/components/Item/Item.jsx
