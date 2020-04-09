@@ -65,7 +65,7 @@ Au cas où il y aurait eu des contributions officielles depuis votre clone, appl
     git rebase v7 fix-143
     git checkout fix-143
 
-Lancez les tests avec `cucumber features/attribute_set.feature --retry 1` et vérifiez que le nouveau scénario échoue : 
+Lancez les tests avec `cucumber features/attribute_set.feature --retry 1` : 
 
     Failing Scenarios:
     cucumber features/attribute_set.feature:12 # Scénario: ayant pour valeur des URI
