@@ -63,14 +63,14 @@ Au cas où il y aurait eu des contributions officielles depuis votre clone, appl
     git rebase v7 fix-143
     git checkout fix-143
 
-Lancez les tests avec `cucumber --retry 2` et vérifiez qu'ils échouent : 
+Lancez les tests avec `cucumber features/attribute_set.feature --retry 1` et vérifiez que le nouveau scénario échoue : 
 
     Failing Scenarios:
     cucumber features/attribute_set.feature:12 # Scénario: ayant pour valeur des URI
 
-    10 scenarios (1 failed, 1 pending, 8 passed)
-    100 steps (2 failed, 6 skipped, 1 pending, 91 passed)
-    0m56.242s
+    2 scenarios (1 failed, 1 passed)
+    16 steps (3 failed, 13 passed)
+    0m37.438s
 
 La fin des messages est explicite : vous avez désormais un scénario qui échoue... Et il s'agit précisément de celui que vous avez ajouté. C'est normal... Rappelez vous du cours : vous venez de vous fixer un objectif de développement 👍 
 
