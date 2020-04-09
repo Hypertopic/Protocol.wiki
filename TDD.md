@@ -54,7 +54,7 @@ Une fois que cela fonctionne, créez un alias (sans l'option `retry`) :
 
     alias cucumber='docker run --rm --volume "$(pwd)":/app --tty --env APP_HOST="http://$(hostname):3000" benel/cucumber-capybara'
 
-## Expérimenter le cycle de développement guidé par les tests
+### 4. Expérimenter le cycle de développement guidé par les tests
 
 Maintenant que vous savez que tous les tests existants passent, commencez le processus de développement guidé par les tests : ajoutez un test qui échoue. Normalement, vous en avez préparé un : le scénario du fix #143.
 
