@@ -42,7 +42,7 @@ Normalement certaines étapes doivent prendre quelques secondes et passer au "ve
 
 Une fois que cela fonctionne, créez un alias (sans l'option `retry` afin de pouvoir la modifier) : 
 
-    alias cucumber='run --rm --volume "$(pwd)":/app --tty --env APP_HOST="http://192.168.99.1:3000" benel/cucumber-capybara'
+    alias cucumber='docker run --rm --volume "$(pwd)":/app --tty --env APP_HOST="http://192.168.99.1:3000" benel/cucumber-capybara'
 
 #### Vous utilisez un docker plus "standard" ?
 
