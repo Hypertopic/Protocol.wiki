@@ -31,6 +31,6 @@ Maintenant que vous avez bien compris le cycle du TDD, nous pouvons nous en éca
    - Il n'y a pas d'étape synonyme... Par contre l'ajout d'une rubrique ressemble un peu à l'ajout d'un attribut. Copiez l'étape et adaptez la.
    - Lancez le test. Ça semble fonctionner cependant faites le test à la main. À quelle étape, vous arrêtez-vous ?
    - Corrigez le `Alors` en étant plus précis. Vérifiez que le test échoue.
-   - Ajoutez une action à votre test. Vérifiez que le test réussit.
+   - Ajoutez une action à votre scénario. Vérifiez que le test réussit.
    - Bravo ! Faites de votre test une contribution, publiez la et demandez son intégration.
    - Vous pouvez comparer votre solution avec le [corrigé fourni](https://github.com/Hypertopic/Porphyry/commit/f278736d9977d547091da4d8b625fbae27aee607).
