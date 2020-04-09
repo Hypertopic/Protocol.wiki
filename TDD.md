@@ -22,7 +22,7 @@ Laissez de côté vos contributions, revenez à la branche maître (`v7`) et met
 
       npm start
 
-   Il s'agit d'un serveur. Tant que vous souhaitez vous en servir, le terminal ne doit pas être fermé ni la commande interrompue (avec ^C ou avec un kill).
+   Il s'agit d'un serveur. Tant que vous souhaitez vous en servir, le terminal ne doit pas être fermé ni la commande interrompue (avec `^C` ou `kill`).
 
 ### 3. Mettre en place son environnement de test
 
