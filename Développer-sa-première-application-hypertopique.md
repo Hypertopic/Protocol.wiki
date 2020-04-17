@@ -1,7 +1,5 @@
 # Paquetages, fonctions fléchées et promesses
 
-🧙🏿‍♂️🧙🏼‍♀️
-
 1. Sur www.npmjs.org : 
    1. Cherchez le paquetage `hypertopic`.
    2. Choisissez de le tester en ligne ("Test hypertopic in your browser").
