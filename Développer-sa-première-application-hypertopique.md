@@ -9,10 +9,10 @@
    4. Étudiez le deuxième traitement de la chaîne. Que fait cette fonction mais surtout quand et à partir de quelles données ? Qu'en déduisez-vous sur ce que l'on pourra qualifier de "promesse" ?
 4. À partir du code permettant d'obtenir le contenu des points de vue et des corpus d'un utilisateur.
    1. Étudiez le second traitement de la chaîne ? Comment comprenez-vous cette nouvelle notation "fléchée" ? Que fait exactement cette fonction ? Simplifiez la pour avoir en bout de chaîne uniquement le contenu des corpus (et plus des points de vue).
-   2. Adaptez l'URI pour demander les attributs de ces mêmes corpus (en se basant sur le [protocole](https://github.com/Hypertopic/Protocol#attributes-by-corpus)). Dans le résulat, quel attribut correspond au lieu ?
+   2. Adaptez l'URI pour demander les attributs de ces mêmes corpus (en se basant sur le [protocole](https://github.com/Hypertopic/Protocol#attributes-by-corpus)). Dans le résultat, quel attribut correspond au lieu ?
    3. Adaptez l'URI pour demander les valeurs de cet attribut (en se basant sur le [protocole](https://github.com/Hypertopic/Protocol#attribute)).
 5. Traitez les données (en une ou plusieurs étapes) : 
-   1. pour n'avoir que le second niveau des données (avec [`Object.values()`](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object/values) du futur ES 2017),
+   1. pour n'avoir que le second niveau des données (avec [`Object.values()`](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object/values) d'ES 2017),
    2. pour n'avoir que le troisième niveau (celui des lieux),
    3. pour ne garder que les clefs (avec [`Object.keys()`](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object/keys)  d'ES 2015),
    4. pour que les listes de lieux soient fusionnées (avec `concat` et [`reduce`](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce#Aplatir_une_liste_de_listes) d'ES 2011),
