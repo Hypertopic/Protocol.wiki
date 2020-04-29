@@ -23,13 +23,9 @@
 
 **Pré-requis** : Avoir une version [à jour](https://nodejs.org/fr/) de Node sur son poste. 
 
-1. Installez React en ligne de commande : 
+1. Toujours en ligne de commande, créez votre projet (si possible sur le bureau) : 
 
-        npm install -g create-react-app
-
-2. Toujours en ligne de commande, créez votre projet (si possible sur le bureau) : 
-
-        create-react-app vitraux-a-troyes
+                npx create-react-app vitraux-a-troyes
 
 3. Faites ensuite ce que l'écran vous suggère de faire.
 4. En gardant le navigateur ouvert, suivez les instructions pour remplacer le message d'accueil de votre application par `Où voir des vitraux à Troyes ?`. Que se passe-t-il quand vous enregistrez cette modification ?
