@@ -3,7 +3,7 @@
 1. Sur www.npmjs.org : 
    1. Cherchez le paquetage `hypertopic`.
    2. Choisissez de le tester en ligne ("Test hypertopic in your browser").
-3. À partir d'éléments de code glanés dans la documentation (à droite), interrogez les serveurs pour avoir la liste des corpus de l'utilisateur `vitraux`.
+3. À partir d'éléments de code glanés dans la documentation (à droite), interrogez les serveurs (les vrais : enlevez `test` dans l'URI) pour avoir la liste des corpus de l'utilisateur `vitraux`.
    1. Lors de la construction de l'objet Hypertopic, pourquoi y a-t-il plusieurs serveurs ?
    3. D'après vous que fait le premier traitement de la chaîne (`getView`) ? Combien de fois ?
    4. Étudiez le deuxième traitement de la chaîne. Que fait cette fonction mais surtout quand et à partir de quelles données ? Qu'en déduisez-vous sur ce que l'on pourra qualifier de "promesse" ?
