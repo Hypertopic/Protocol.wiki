@@ -25,7 +25,7 @@
 
 1. Toujours en ligne de commande, créez votre projet (si possible sur le bureau) : 
 
-                npx create-react-app vitraux-a-troyes
+       npx create-react-app vitraux-a-troyes
 
 3. Faites ensuite ce que l'écran vous suggère de faire.
 4. En gardant le navigateur ouvert, suivez les instructions pour remplacer le message d'accueil de votre application par `Où voir des vitraux à Troyes ?`. Que se passe-t-il quand vous enregistrez cette modification ?
