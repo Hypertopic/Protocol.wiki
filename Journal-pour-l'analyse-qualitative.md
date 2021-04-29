@@ -3,7 +3,7 @@ Avant de commencer
 * Assurez-vous que vous disposez du navigateur approprié. Un navigateur est un programme permettant de surfer sur Internet. Le navigateur par défaut sous PC est Internet Explorer; sous Mac, c'est Safari. En plus de ce navigateur par défaut, vous aurez besoin de Firefox. Vérifiez dans le menu Aide (ou ?), item "à propos" de Firefox que vous utilisez une version comprise entre 10 et 56. Si ce n'est pas le cas, [installez Firefox Extended Support Release](https://www.mozilla.org/firefox/organizations/all/).
 * Il n'est pas nécessaire de disposer d'un compte sur nos serveurs pour visualiser un journal de bord sur Cassandre. Un tel compte est par contre nécessaire pour en créer un. Si vous souhaitez en limiter l'accès, un nom de connexion et un mot de passe seront nécessaire. Si vous n'en disposez pas encore, adressez-vous à la personne qui encadre les travaux pratiques. Celle-ci montrera à une personne par équipe comment créer un compte (cette personne pourra alors créer les autres comptes).
 * Le journal de bord de Cassandre tire ses principes du 
-[Manuel d'analyse qualitative](http://www.deboecksuperieur.com/ouvrage/9782801117491-manuel-danalyse-qualitative) publié chez De Boeck en 2014. La consultation de ce manuel est vivement conseillée.
+[Manuel d'analyse qualitative](https://www.deboecksuperieur.com/ouvrage/9782807323582-manuel-d-analyse-qualitative) publié chez De Boeck en 2014. La consultation de ce manuel est vivement conseillée.
 
 Créer un journal de bord
 ========================
@@ -29,7 +29,7 @@ Vous pouvez créer les comptes-rendus suivants à partir du champ de saisie et d
 | ![Schématisation de codage axial](https://github.com/Hypertopic/Cassandre/blob/master/app/_attachments/graph.svg) | Graphe | Schématisation de codage sélectif |
 | ![Compte-rendu de scénario](https://github.com/Hypertopic/Cassandre/blob/master/app/_attachments/storyline.svg) | Scénario | Résultats utilisés lors d'une restitution ou d'une publication |
 
-Reportez-vous au [Manuel d'analyse qualitative](http://www.deboecksuperieur.com/ouvrage/9782801117491-manuel-danalyse-qualitative) pour plus de précision sur la visée et la fonction de chaque type de comptes-rendus.
+Reportez-vous au [Manuel d'analyse qualitative](https://www.deboecksuperieur.com/ouvrage/9782807323582-manuel-d-analyse-qualitative) pour plus de précision sur la visée et la fonction de chaque type de comptes-rendus.
 
 Gérer les accès
 ===============
